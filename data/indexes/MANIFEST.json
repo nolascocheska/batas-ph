@@ -1,0 +1,116 @@
+{
+  "general-orders": {
+    "label": "General Orders (incl. martial-law era)",
+    "records": 85,
+    "source_total": 85,
+    "latest_date": "2017-05-30",
+    "built": "2026-12-01"
+  },
+  "republic-acts": {
+    "label": "Republic Acts (1946-present) and their IRRs",
+    "records": 12073,
+    "source_total": 12073,
+    "latest_date": "2026-11-12",
+    "built": "2026-12-01"
+  },
+  "acts": {
+    "label": "Acts of the Philippine Commission / Legislature (1900-1935)",
+    "records": 4279,
+    "source_total": 4279,
+    "latest_date": "1935-11-14",
+    "built": "2026-12-01"
+  },
+  "commonwealth-acts": {
+    "label": "Commonwealth Acts (1935-1946)",
+    "records": 733,
+    "source_total": 733,
+    "latest_date": "1946-07-03",
+    "built": "2026-12-01"
+  },
+  "batas-pambansa": {
+    "label": "Batas Pambansa (1978-1985)",
+    "records": 891,
+    "source_total": 891,
+    "latest_date": "1986-12-18",
+    "built": "2026-12-01"
+  },
+  "presidential-decrees": {
+    "label": "Presidential Decrees (Marcos Sr., 1972-1986)",
+    "records": 1698,
+    "source_total": 1698,
+    "latest_date": "1984-03-29",
+    "built": "2026-12-01"
+  },
+  "executive-orders": {
+    "label": "Executive Orders",
+    "records": 5904,
+    "source_total": 5904,
+    "latest_date": "2026-11-12",
+    "built": "2026-12-01"
+  },
+  "administrative-orders": {
+    "label": "Administrative Orders (Office of the President)",
+    "records": 2858,
+    "source_total": 2858,
+    "latest_date": "2026-09-30",
+    "built": "2026-12-01"
+  },
+  "memorandum-orders": {
+    "label": "Memorandum Orders (Office of the President)",
+    "records": 2439,
+    "source_total": 2439,
+    "latest_date": "2026-11-12",
+    "built": "2026-12-01"
+  },
+  "memorandum-circulars": {
+    "label": "Memorandum Circulars (Office of the President)",
+    "records": 2269,
+    "source_total": 2269,
+    "latest_date": "2026-11-23",
+    "built": "2026-12-01"
+  },
+  "proclamations": {
+    "label": "Presidential Proclamations",
+    "records": 14040,
+    "source_total": 14040,
+    "latest_date": "2026-11-26",
+    "built": "2026-12-01"
+  },
+  "jurisprudence": {
+    "label": "Supreme Court decisions and resolutions (1901-present)",
+    "records": 67001,
+    "source_total": 67001,
+    "latest_date": "2026-08-26",
+    "built": "2026-12-01"
+  },
+  "lawphil-other": {
+    "label": "Static Lawphil sections: SC issuances, Bar matters, COMELEC resolutions, agency issuances, treaties, UN/WTO",
+    "records": 1110,
+    "source_total": null,
+    "latest_date": "2026-04-12",
+    "latest_by_section": {
+      "Agency Issuances": "1975-01-06",
+      "Bar Bulletins": "2022-12-15",
+      "Bar Exam Questions": "2022-11-20",
+      "Bar Matters": "2023-02-28",
+      "COMELEC Resolutions": "2025-05-05",
+      "House of Representatives": "2026-04-12",
+      "International Cases": "2001-01-31",
+      "SC Administrative Circulars": "2008-01-25",
+      "SC Administrative Matters": "2016-02-01",
+      "SC Administrative Orders": "2008-09-29",
+      "SC Administrative Supervision of Courts Circulars": "1997-03-31",
+      "SC Circulars": "1999-04-15",
+      "SC Memorandum Circulars": "1992-12-03",
+      "SC Memorandum Orders": "2001-03-15",
+      "SC Revised ASC Circulars": "1988-01-28",
+      "SC Revised Administrative Circulars": "1995-05-16",
+      "SC Revised Circulars": "1994-02-08",
+      "SC Rules & Issuances": "2026-01-28",
+      "SC Supervisory Circulars": "1985-10-22",
+      "Senate": "2010-05-10"
+    },
+    "built": "2026-12-01",
+    "note": "Coverage is whatever Lawphil has posted; e.g. COMELEC resolutions run only to May 2025."
+  }
+}
