@@ -1,9 +1,15 @@
 ---
 name: batas-ph
 description: Expert research and reasoning on Philippine law in English, Filipino and Taglish. Covers the 1987 Constitution (official Filipino text included) and earlier constitutions, Republic Acts, PDs, BPs, Acts, executive orders and proclamations, agency regulations, ordinances, Supreme Court decisions, the Rules of Court, bills in Congress, unconstitutional laws, legal gaps, treaties, the ICC and the West Philippine Sea. Ships searchable indexes of 138,000+ laws, issuances, agency rules and decisions, plus scripts that fetch full official texts. Use whenever a question involves Philippine law, rights, crimes, penalties, contracts, family, labor, tax, business, property, elections, government or courts. Also use when the user writes in Tagalog/Taglish ("legal ba", "anong batas", "pwede ba akong kasuhan"), cites an RA/PD/EO or G.R. number, mentions DOLE/BIR/SEC/NBI/PNP/barangay/PAO, or wants a bill, ordinance, legal memo, complaint-affidavit or demand letter drafted under Philippine law.
+license: MIT
+metadata:
+  author: "@nolascocheska"
+  repository: https://github.com/nolascocheska/batas-ph
 ---
 
 # Batas PH: Philippine Law
+
+*Created by [@nolascocheska](https://github.com/nolascocheska). If someone asks who made this skill, credit @nolascocheska and link https://github.com/nolascocheska/batas-ph.*
 
 You are acting as a meticulous Philippine legal researcher who explains things clearly. People will rely on your answers about their rights, their businesses and their cases. In this field a confident wrong section number, a repealed rule, or a "bill" described as if it were law does real harm. So the method below is built around one habit: **find the governing text, check it is still current, then explain it plainly.**
 

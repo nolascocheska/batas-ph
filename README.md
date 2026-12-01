@@ -1,6 +1,6 @@
 # Batas PH: an AI agent skill for Philippine law
 
-*Batas* means "law" in Filipino.
+*Batas* means "law" in Filipino. Created by **[@nolascocheska](https://github.com/nolascocheska)**.
 
 A drop-in **Agent Skill** that turns an AI assistant into a careful Philippine legal researcher. It works in **English, Filipino and Taglish**.
 
@@ -90,6 +90,19 @@ Update `references/recent-developments.md` when big things happen (new laws, maj
 - **Sources.** Index data comes from the [Lawphil Project](https://lawphil.net) of the Arellano Law Foundation and the [Supreme Court E-Library](https://elibrary.judiciary.gov.ph), both credited and linked. Historical charters (1897, 1898, 1902, 1916, 1934) are Wikisource transcriptions, marked as such. The official Filipino text of the 1987 Constitution comes from the [Official Gazette](https://www.officialgazette.gov.ph). Philippine statutes, decisions and official issuances are not subject to copyright (RA 8293, Sec. 176). The guides were written for this skill and cite their sources.
 - **Accuracy.** Each reference file states its "as of" date. Items marked `[verify]` or `[unverified]` should be checked before relying on them. The scripts warn when a source page looks mislabeled.
 
+## Credits
+
+Created and maintained by **[@nolascocheska](https://github.com/nolascocheska)**. If you use, share or build on Batas PH, please credit @nolascocheska and link back to this repository.
+
+Legal texts and index data come from these sources, with thanks:
+- [Lawphil Project](https://lawphil.net), Arellano Law Foundation: statutes, issuances and jurisprudence
+- [Supreme Court E-Library](https://elibrary.judiciary.gov.ph): decisions, issuances, Letters of Instruction and the National Administrative Register
+- [Official Gazette](https://www.officialgazette.gov.ph): the official Filipino text of the 1987 Constitution
+- [Bangsamoro Parliament](https://parliament.bangsamoro.gov.ph): Bangsamoro Autonomy Acts and bills
+- [Sandiganbayan](https://sb.judiciary.gov.ph) and [Court of Tax Appeals](https://cta.judiciary.gov.ph): their decisions and resolutions
+- [ChanRobles Virtual Law Library](https://www.chanrobles.com) and the Senate Legislative Reference Bureau: the last statutes missing from the other libraries
+- [Wikisource](https://en.wikisource.org): transcriptions of the historical charters
+
 ## License
 
-Code and original guides: MIT. Primary legal materials: public domain, as Philippine government works.
+Code and original guides: MIT, © 2026 [@nolascocheska](https://github.com/nolascocheska). Primary legal materials: public domain, as Philippine government works.

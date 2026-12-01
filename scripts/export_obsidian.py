@@ -22,6 +22,8 @@ import zipfile
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 REPO = "https://github.com/nolascocheska/batas-ph"
+AUTHOR = "@nolascocheska"
+AUTHOR_URL = "https://github.com/nolascocheska"
 SMALL = {"of", "and", "the", "in", "on", "for", "to", "a"}
 SPECIAL = {"ph": "PH", "sc": "SC", "ra": "RA", "concon": "ConCon", "concom": "ConCom"}
 
@@ -87,7 +89,8 @@ def const_name(fn):
 def front(tags, title, source):
     today = datetime.date.today().isoformat()
     t = ", ".join(tags)
-    return f"---\ntitle: \"{title}\"\ntags: [{t}]\nsource: {source}\nexported: {today}\n---\n\n"
+    return (f"---\ntitle: \"{title}\"\ntags: [{t}]\nsource: {source}\nauthor: \"{AUTHOR}\"\n"
+            f"exported: {today}\n---\n\n")
 
 
 def link_rewriter(names):
@@ -141,6 +144,7 @@ def main():
     # Hub note
     lines = [front(["batas-ph", "philippine-law", "moc"], "Batas PH - Start Here", REPO),
              "# Batas PH: Philippine Law Notes", "",
+             f"*Created by [{AUTHOR}]({AUTHOR_URL}).*", "",
              "*Batas* means law. These notes are the human-readable side of the **Batas PH** AI skill: expert "
              "guides to Philippine law, the full texts of every Philippine constitution and founding charter, and "
              "the research method the AI follows. The searchable indexes of 138,000+ laws, issuances, agency rules and decisions, "
@@ -161,7 +165,8 @@ def main():
     lines.append("## Constitutions and founding charters (chronological)")
     lines += [f"- [[{names[f]}]]" for f in consts] + [""]
     lines += ["## About", "- [[How the Batas PH Skill Works]]: the AI's research playbook",
-              "- [[About Batas PH]]: installing the skill", "- [[Coverage and Known Gaps]]", ""]
+              "- [[About Batas PH]]: installing the skill", "- [[Coverage and Known Gaps]]",
+              f"- Created by [{AUTHOR}]({AUTHOR_URL}) · {REPO}", ""]
     with open(os.path.join(vault, "Batas PH - Start Here.md"), "w", encoding="utf-8") as f:
         f.write("\n".join(lines))
 
