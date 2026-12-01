@@ -21,7 +21,7 @@ Search for more cases with `python3 scripts/search.py <party or subject> --type 
 | Case | G.R. No. | Date | Doctrine |
 |---|---|---|---|
 | Angara v. Electoral Commission | L-45081 | Jul 15, 1936 | Judicial review ("judicial supremacy" in allocating constitutional powers). The Electoral Commission has exclusive jurisdiction over election contests of legislators. |
-| Calalang v. Williams | 47800 **[unverified — not on Lawphil]** | Dec 2, 1940 **[unverified]** | Police power to regulate traffic upheld. Classic definition of social justice ("humanization of laws and the equalization of social and economic forces"). |
+| Calalang v. Williams | 47800 **[unverified — not on Lawphil; secondary copies only]** | Dec 2, 1940 **[unverified — official text (70 Phil. 726) unread]** | Police power to regulate traffic upheld. Classic definition of social justice ("humanization of laws and the equalization of social and economic forces"). |
 | Ichong v. Hernandez | L-7995 | May 31, 1957 | Retail Trade Nationalization Law upheld. Police power prevails over treaty obligations, and the alien/citizen classification is reasonable. |
 | Javellana v. Executive Secretary | L-36142 | Mar 31, 1973 | Ratification Cases: no further judicial obstacle to the 1973 Constitution being in force (political question). |
 | Tañada v. Tuvera | L-63915 | Apr 24, 1985 (Dec 29, 1986) | Laws, PDs and EOs of general application must be published in full before they take effect. "Unless otherwise provided" refers to the date of effectivity, not to publication itself. |

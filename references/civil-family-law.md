@@ -211,7 +211,7 @@ Scope: private law under the Civil Code (RA 386, effective Aug. 30, 1950) and th
 **Illegitimate children:**
 - Filiation is proved the same way. But an action based on open and continuous possession or other evidence must be brought **during the alleged parent's lifetime** (Art. 175).
 - **Rights:** support; **legitime = 1/2 of a legitimate child's** (Art. 176); the mother's parental authority.
-- **Surname (RA 9255, Feb. 24, 2004):** the child uses the mother's surname, but **may** use the father's if he expressly recognized filiation in the birth record or in a public document or private handwritten instrument. In practice this is done through the Affidavit to Use the Surname of the Father under PSA rules **[verify current PSA AO]**. "May" is permissive: the father **cannot compel** use of his surname, and the child's choice and best interest govern (*Grande v. Antonio*, G.R. No. 206248, Feb. 18, 2014).
+- **Surname (RA 9255, Feb. 24, 2004):** the child uses the mother's surname, but **may** use the father's if he expressly recognized filiation in the birth record or in a public document or private handwritten instrument. In practice this is done through the Affidavit to Use the Surname of the Father under PSA rules (PSA AO No. 1, s. 2016, Revised IRR of RA 9255, Rules 2–5: the AUSF is registered with the LCRO of the place of birth). "May" is permissive: the father **cannot compel** use of his surname, and the child's choice and best interest govern (*Grande v. Antonio*, G.R. No. 206248, Feb. 18, 2014).
 
 **Legitimation (Arts. 177–182 as amended by RA 9858, Dec. 20, 2009):**
 - **Who:** children conceived and born outside marriage to parents who, at conception, had **no impediment to marry** each other, **or whose only impediment was being under 18**.
@@ -296,7 +296,7 @@ Scope: private law under the Civil Code (RA 386, effective Aug. 30, 1950) and th
   - Standard deduction **₱5,000,000** (resident or citizen). Family home deduction up to **₱10,000,000**.
   - Return due **within 1 year** of death. Installment payment within 2 years is allowed.
   - The BIR **eCAR** is required before the Register of Deeds transfers title.
-  - **Estate tax amnesty** (RA 11213 as extended by RA 11569 and RA 11956) ended **June 14, 2025**. A further amnesty bill passed the House and is pending in the Senate (`recent-developments.md`) **[verify before advising]**.
+  - **Estate tax amnesty** (RA 11213 as extended by RA 11569 and RA 11956) ended **June 14, 2025**. A further amnesty bill passed the House and is pending in the Senate (`recent-developments.md`) **[verify before advising]** (House passage not confirmed; no amnesty RA through RA 12327).
 
 ## 10. Obligations and contracts
 
@@ -393,7 +393,7 @@ Scope: private law under the Civil Code (RA 386, effective Aug. 30, 1950) and th
 |---|---|
 | Coverage (Sec. 5) | Residential units renting **₱1–₱10,000/month in NCR and HUCs**, **₱1–₱5,000** elsewhere |
 | Increase cap (Sec. 4) | Originally **7%/year** for the same lessee through 2013. When a unit is vacated, the lessor may set new rent. Dorms and bedspaces: one increase a year |
-| Extensions (Sec. 6) | HUDCC/NHSB (now DHSUD) extends regulation and sets caps by resolution. **Current coverage and cap for 2026: [verify latest NHSB resolution]** |
+| Extensions (Sec. 6) | HUDCC/NHSB (now DHSUD) extends regulation and sets caps by resolution. **Current coverage and cap for 2026:** units renting **₱10,000/month or less**, same lessee, increase **≤ 1%** in 2026 (2.3% in 2025); vacant units may be re-priced; new units built after the resolution are exempt. Regulation runs to **Dec. 31, 2026** (NHSB Res. No. 2024-01) |
 | Advance and deposit (Sec. 7) | At most **1 month advance and 2 months deposit**. The deposit is kept in a bank, and interest is returned to the lessee |
 | Subleasing (Sec. 8) | Prohibited without the owner's written consent |
 | Grounds for ejectment (Sec. 9) | Unauthorized sublease; **3 months' arrears** (consignation if the lessor refuses payment); the owner's legitimate need for family use, after the lease term, with **3 months' notice** and no re-lease for 1 year; necessary repairs under a condemnation order; expiry of the lease |
@@ -429,8 +429,8 @@ Scope: private law under the Civil Code (RA 386, effective Aug. 30, 1950) and th
   - Unliquidated claims: 6% from when the amount is reasonably established, usually the trial court judgment.
 - **Lender regulation:**
   - Truth in Lending Act (RA 3765): disclose finance charges.
-  - Lending Company Regulation Act (RA 9474) and Financing Company Act (RA 8556), with SEC caps on small short-term loans **[verify current SEC MC caps]**.
-  - Credit cards: RA 10870 and BSP caps **[verify]**.
+  - Lending Company Regulation Act (RA 9474) and Financing Company Act (RA 8556), with SEC caps on small short-term loans (SEC MC No. 14, s. 2025, for loans entered, renewed or restructured from Apr. 1, 2026: principal ≤ ₱10,000 and term ≤ 4 months; nominal interest ≤ 6% a month, effective rate ≤ 12% a month, penalties ≤ 5% a month, total cost ≤ 100% of principal; GMA News, Dec. 11, 2025).
+  - Credit cards: RA 10870 and BSP caps (BSP Circ. No. 1165, s. 2023: 3% a month or 36% a year from Feb 10, 2023; installment add-on 1% a month; later reviews not checked).
   - **Online lending harassment and contact-list shaming:** SEC rules on unfair debt collection and the Data Privacy Act (RA 10173). Complaints go to the SEC and the National Privacy Commission.
 
 **Credit transactions and security:**
@@ -494,7 +494,7 @@ Scope: private law under the Civil Code (RA 386, effective Aug. 30, 1950) and th
   - A foreign spouse cannot claim land bought with his money in the Filipino spouse's name, and cannot recover it (*Matthews v. Taylor*, G.R. No. 164584, June 22, 2009).
   - **Former natural-born Filipinos** (Art. XII Sec. 8): residential land up to **1,000 sq m urban or 1 ha rural** (BP 185, 1982); for business, up to **5,000 sq m urban or 3 ha rural** (RA 7042 Sec. 10 as amended by RA 8179). At most 2 lots in different municipalities. **Dual citizens under RA 9225** own land as Filipinos.
   - **Condominium units:** up to 40% foreign (RA 4726).
-  - **Leases:** foreign investors with registered investments may lease private land for up to **99 years** in aggregate (RA 7652 as amended by **RA 12252, Sept. 3, 2025**; formerly 50 + 25). Other aliens' leases follow the Civil Code and older caps (25 + 25 under PD 471) **[verify]**.
+  - **Leases:** foreign investors with registered investments may lease private land for up to **99 years** in aggregate (RA 7652 as amended by **RA 12252, Sept. 3, 2025**; formerly 50 + 25). Other aliens' leases follow the Civil Code and older caps (25 + 25 by mutual agreement under PD 471 Sec. 1).
 
 ## 17. Which court or office
 
@@ -505,7 +505,7 @@ Scope: private law under the Civil Code (RA 386, effective Aug. 30, 1950) and th
 | Clerical errors, first name, day/month of birth, sex (clerical) | Local civil registrar or consul (RA 9048/10172) |
 | Civil actions up to **₱2,000,000**; real actions with assessed value up to **₱400,000**; probate with gross estate up to ₱2M; ejectment | **MTC/MeTC** (BP 129 as amended by RA 11576, 2021) |
 | Above those amounts; actions incapable of pecuniary estimation | RTC |
-| Money claims up to **₱1,000,000**, no lawyers | MTC **small claims** (Rules on Expedited Procedures in the First Level Courts, 2022) **[verify effectivity and threshold]** |
+| Money claims up to **₱1,000,000**, no lawyers | MTC **small claims** (Rules on Expedited Procedures in the First Level Courts, A.M. No. 08-8-7-SC, effective **Apr. 11, 2022**; small claims up to ₱1,000,000 per the SC's official edition of the Rules) |
 | Subdivision and condo disputes | DHSUD / HSAC |
 | Disputes between individuals in the same city or municipality | **Barangay conciliation first** (LGC Secs. 408–412) |
 | Muslim personal law | Shari'a courts (PD 1083) |
@@ -561,7 +561,7 @@ Scope: private law under the Civil Code (RA 386, effective Aug. 30, 1950) and th
 10. **I paid 3 years on a condo, then stopped. The developer cancelled and kept everything. Legal?** No. With 2+ years paid, you are owed a **cash surrender value of at least 50%** of total payments. Cancellation takes effect only 30 days after a **notarial** notice **and** payment of that refund (RA 6552 Sec. 3). If the developer failed to develop, you may get a full refund with interest (PD 957 Sec. 23). File with DHSUD/HSAC.
 11. **Pinapaalis ako ng landlord dahil ibinenta na raw ang bahay. Tama ba?** Kung sakop ka ng Rent Control (renta ₱10,000 pababa sa NCR o HUC, ₱5,000 pababa sa iba), **hindi ground** ang pagbebenta o pagsangla (RA 9653 Sec. 10). Ang mga ground ay nasa Sec. 9: 3 buwang hindi bayad, sublease nang walang pahintulot, kailangan ng may-ari (3 buwang abiso), paayos dahil sa condemnation order, o tapos na ang kontrata. Kailangan pa ring dumaan sa korte; bawal ang padlock o pagputol ng kuryente. Ang deposito ay hanggang 2 buwan lang, at 1 buwan ang advance (Sec. 7).
 12. **Utang na walang kasulatan: ilang taon bago mag-prescribe?** **6 na taon** para sa oral contract (Art. 1145); **10 taon** kung nakasulat (Art. 1144). Naaantala (interrupted) ang prescription kapag may **written demand** ka, kapag sumulat ang umutang na umaamin sa utang, o kapag nag-file ka sa korte (Art. 1155). Kung ₱1M pababa, pwede sa **small claims**, walang abogado. Dumaan muna sa barangay kung parehong indibidwal sa iisang lungsod o bayan.
-13. **An online lending app charges 1% a day and texts my contacts. Legal?** Rates that high are likely **unconscionable** and reducible by courts (*Medel*; Art. 1229). SEC rules cap small-loan charges and prohibit harassment and contact-list shaming **[verify current SEC caps]**. Shaming may violate the Data Privacy Act (RA 10173). Complain to the SEC and the NPC.
+13. **An online lending app charges 1% a day and texts my contacts. Legal?** Rates that high are likely **unconscionable** and reducible by courts (*Medel*; Art. 1229). SEC rules cap small-loan charges and prohibit harassment and contact-list shaming (SEC MC No. 14, s. 2025: from Apr. 1, 2026, loans ≤ ₱10,000 for ≤ 4 months are capped at 12% a month effective, about 0.4% a day). Shaming may violate the Data Privacy Act (RA 10173). Complain to the SEC and the NPC.
 14. **Do we need to go to court to divide our late parents' estate?** Not if there is **no will and no debts** and all heirs agree: execute an extrajudicial settlement (public instrument), publish it once a week for 3 weeks, pay the 6% estate tax, get the BIR eCAR, and register with the RD (Rule 74 Sec. 1). If there is a will, **probate is mandatory** (Art. 838).
 15. **Is a handwritten will valid?** Yes, if **entirely handwritten, dated and signed** by the testator (Art. 810). No witnesses or notary are needed. It must still be probated, with 1 handwriting witness if uncontested or 3 if contested (Art. 811).
 16. **I'm married. Do I have to use my husband's surname?** No. It is optional (Art. 370; *Remo*, 2010). If your passport already uses his surname, reverting requires a legal ground such as nullity, annulment or death.
@@ -575,8 +575,8 @@ As of December 2026; see `recent-developments.md` §3 for bill numbers.
 
 - **Absolute divorce:** refiled in the 20th Congress; House committee/TWG stage in 2026. Not enacted. The 19th Congress House bill died in the Senate.
 - **SOGIESC equality bill:** House committee substitute moving to plenary (Nov. 2026). Not enacted. No same-sex marriage or civil union law (*Falcis*, 2019).
-- **Discriminatory family-law clauses:** "husband's/father's decision prevails" (FC Arts. 96, 124, 211, 225) and adultery/concubinage asymmetry (RPC). Repeal bills recur **[verify status]**.
-- **Psychological incapacity:** *Tan-Andal* eased proof. Bills to give civil effect to **church annulments** and to codify the new standard have been filed in past Congresses **[verify]**.
+- **Discriminatory family-law clauses:** "husband's/father's decision prevails" (FC Arts. 96, 124, 211, 225) and adultery/concubinage asymmetry (RPC). Repeal bills recur (20th Congress: HB 1042, filed July 1, 2025, on FC Arts. 96, 124, 211, 225; HB 2258, filed July 24, 2025, on RPC Arts. 333–334). None enacted through RA 12327.
+- **Psychological incapacity:** *Tan-Andal* eased proof. Bills to give civil effect to **church annulments** have been filed in past Congresses (e.g., HB 6779, passed by the House 203–0 in Jan 2018; GMA News, Jan 30, 2018). The 20th Congress HB 4667 (filed Sept. 18, 2025) cites *Tan-Andal*, expands the grounds for nullity, and would recognize church nullity decrees. No bill that only codifies the *Tan-Andal* standard was found.
 - **Iron curtain (Art. 992):** narrowed by *Aquino* (2021) for direct ascendants. Collateral succession is still barred; a legislative fix is pending in commentary.
 - **Estate tax amnesty:** expired June 14, 2025. Extension bill pending in the Senate.
 - **Outdated peso figures:**
@@ -585,7 +585,7 @@ As of December 2026; see `recent-developments.md` §3 for bill numbers.
   - Statute of frauds sale of goods at ₱500 (Art. 1403).
   - Partnership registration at ₱3,000 (Art. 1772).
   - Art. 225 bond at ₱50,000.
-- **Rent control:** depends on year-to-year NHSB extensions **[verify 2026 status]**.
+- **Rent control:** depends on year-to-year NHSB extensions. NHSB Res. No. 2024-01 covers 2025–2026 (1% cap in 2026) and lapses Dec. 31, 2026; a 2027 extension **[verify]** (none found as of Dec 2026).
 - **Foreign ownership:** economic charter-change resolutions (RBH No. 1, 20th Congress) have seen no action. RA 12252 (2025) liberalized long-term leases instead.
 - **Lending:** no statutory usury ceiling since 1982. Unconscionability is decided case by case, and regulator caps cover only some lenders.
 - **Child marriage:** RA 11596 bans it, but implementation among Muslim and IP communities ran through a transition. Watch for PD 1083 harmonization.

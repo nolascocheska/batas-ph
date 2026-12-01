@@ -14,10 +14,12 @@ Examples:
 
 Every word must appear (AND). Use "a|b" inside one word for OR, e.g. "tax|taxation".
 Types (comma-separated; default all):
-  name ra act ca bp pd loi loim eo ao mo mc proc go juris scrules nar const other
+  name ra act ca bp pd loi loim eo ao mo mc proc go juris sb cta scrules nar const barmm other
   loi/loim = Letters of Instruction / of Implementation; scrules = SC rules (A.M.s) from the E-Library;
   nar = National Administrative Register (agency rules 1941-2019: BIR, SEC, POEA, DOLE...);
-  const = constitutions + 1934-35 ConCon and 1986 ConCom records. Rows from the Supreme Court
+  const = constitutions + 1934-35 ConCon and 1986 ConCom records; barmm = Bangsamoro Autonomy
+  Acts and Bangsamoro Parliament bills; sb = Sandiganbayan decisions (2001-2024); cta = Court of
+  Tax Appeals decisions/resolutions. Court of Appeals decisions are not indexed (no bulk access). Rows from the Supreme Court
   E-Library are tagged [E-Lib].
 "name" is a curated table of popular/short/Filipino names ("Data Privacy Act", "Batas Kasambahay",
 "Bawal Bastos Law") mapped to official numbers; those matches are listed first.
@@ -36,11 +38,11 @@ INDEX = os.path.join(os.path.dirname(HERE), "data", "indexes")
 # both is shown once (the Lawphil row), so the E-Library mainly fills gaps.
 FILES = {
     "name": ["popular-names.tsv"],
-    "ra": ["republic-acts.tsv", "elib-republic-acts.tsv"],
+    "ra": ["republic-acts.tsv", "elib-republic-acts.tsv", "supplement-republic-acts.tsv"],
     "act": ["acts.tsv", "elib-acts.tsv"],
     "ca": ["commonwealth-acts.tsv", "elib-commonwealth-acts.tsv"],
     "bp": ["batas-pambansa.tsv", "elib-batas-pambansa.tsv"],
-    "pd": ["presidential-decrees.tsv", "elib-presidential-decrees.tsv"],
+    "pd": ["presidential-decrees.tsv", "elib-presidential-decrees.tsv", "supplement-presidential-decrees.tsv"],
     "loi": ["elib-letters-of-instruction.tsv"],
     "loim": ["elib-letters-of-implementation.tsv"],
     "eo": ["executive-orders.tsv", "elib-executive-orders.tsv"],
@@ -54,13 +56,16 @@ FILES = {
     "nar": ["elib-national-administrative-register.tsv"],
     "const": ["elib-constitutions.tsv", "elib-concon-1934.tsv", "elib-concom-1986.tsv",
               "elib-draft-constitution-1986.tsv"],
+    "barmm": ["bangsamoro-autonomy-acts.tsv", "bangsamoro-bills.tsv"],
+    "sb": ["sandiganbayan-decisions.tsv"],
+    "cta": ["cta-decisions.tsv"],
     "other": ["lawphil-other.tsv"],
 }
 TAIL = re.compile(r"(\d+(?:\s*-\s*[A-Za-z0-9]+)?)\s*$")
 
 
 def dedupe_key(t, number, date):
-    if t in ("name", "other", "nar", "const", "scrules"):
+    if t in ("name", "other", "nar", "const", "scrules", "barmm", "sb", "cta"):
         return None
     if t == "juris":
         m = re.search(r"(\d{3,6})", number)

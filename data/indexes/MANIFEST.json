@@ -292,5 +292,37 @@
     "latest_date": "2026-08-26",
     "source": "elibrary.judiciary.gov.ph",
     "built": "2026-12-01"
+  },
+  "bangsamoro-autonomy-acts": {
+    "label": "Bangsamoro Parliament: Bangsamoro Autonomy Act No.s",
+    "records": 94,
+    "source_total": 94,
+    "latest_date": "2026-08-20",
+    "source": "parliament.bangsamoro.gov.ph",
+    "built": "2026-12-01"
+  },
+  "bangsamoro-bills": {
+    "label": "Bangsamoro Parliament: Parliament Bill No.s",
+    "records": 213,
+    "source_total": 213,
+    "latest_date": "2026-01-22",
+    "source": "parliament.bangsamoro.gov.ph",
+    "built": "2026-12-01"
+  },
+  "sandiganbayan-decisions": {
+    "label": "Sandiganbayan decisions and resolutions (PDFs in sb.judiciary.gov.ph media library)",
+    "records": 3963,
+    "source_total": 5680,
+    "latest_date": "2024-12-23",
+    "source": "sb.judiciary.gov.ph",
+    "built": "2026-12-01"
+  },
+  "cta-decisions": {
+    "label": "Court of Tax Appeals decisions and resolutions (cta.judiciary.gov.ph)",
+    "records": 18378,
+    "source_total": null,
+    "latest_date": "2026-11",
+    "source": "cta.judiciary.gov.ph",
+    "built": "2026-12-01"
   }
 }

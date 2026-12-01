@@ -90,12 +90,12 @@ Section numbers are NIRC sections unless stated. Items that change over time are
   - **13th month pay and other benefits up to ₱90,000** (Sec. 32(B)(7)(e)).
   - Employee share of SSS/GSIS, PhilHealth, Pag-IBIG and union dues (Sec. 32(B)(7)(f)).
   - Gains on redemption of mutual fund and UITF units where the underlying final taxes were withheld (Sec. 32(B)(7)(h), CMEPA).
-- **De minimis benefits** are exempt and do not count toward the ₱90,000 cap. RR 11-2018 ceilings [verify for any later RR adjustment]:
-  - Rice subsidy ₱2,000/month; uniform and clothing ₱6,000/yr; laundry ₱300/month.
-  - Medical cash allowance to dependents ₱1,500/semester; actual medical assistance ₱10,000/yr.
-  - Achievement awards ₱10,000/yr; Christmas and anniversary gifts ₱5,000/yr.
-  - OT or night-shift meal allowance up to 25% of the regional basic minimum wage.
-  - CBA and productivity incentives ₱10,000/yr combined; monetized unused VL up to 10 days (private sector).
+- **De minimis benefits** are exempt and do not count toward the ₱90,000 cap. Ceilings from **Jan. 6, 2026** (RR 29-2025, amending RR 2-98 and replacing the RR 11-2018 figures; Grant Thornton Tax Notes):
+  - Rice subsidy ₱2,500/month (or one 50-kg sack); uniform and clothing ₱8,000/yr; laundry ₱400/month.
+  - Medical cash allowance to dependents ₱2,000/semester; actual medical assistance ₱12,000/yr.
+  - Achievement awards ₱12,000/yr; Christmas and anniversary gifts ₱6,000/yr.
+  - OT or night-shift meal allowance up to 30% of the regional basic minimum wage.
+  - CBA and productivity incentives ₱12,000/yr combined; monetized unused VL up to 12 days (private sector).
 - **Fringe benefits** of managerial and supervisory employees: **35%** FBT on the grossed-up monetary value, paid by the employer (Sec. 33).
 - **Returns:** annual ITR due **April 15** (Sec. 51(C)). Quarterly returns for self-employed (Sec. 74). Spouses with non-compensation income file jointly but compute separately (Sec. 51(D)).
 
@@ -107,7 +107,7 @@ Section numbers are NIRC sections unless stated. Items that change over time are
 |---|---|---|
 | Basic compensation | 60,000 × 12 | 720,000 |
 | 13th month + other benefits | 60,000 + 40,000 = 100,000; exempt up to 90,000 | **+10,000** taxable |
-| Rice subsidy | 24,000, de minimis (≤ 2,000/month) | 0 |
+| Rice subsidy | 24,000, de minimis (≤ 2,500/month from 2026) | 0 |
 | Less SSS (employee 5% of MSC, capped at ₱35,000 MSC) | 1,750 × 12 | (21,000) |
 | Less PhilHealth (2.5% employee share of 5%) | 1,500 × 12 | (18,000) |
 | Less Pag-IBIG (2%, fund salary capped at ₱10,000) | 200 × 12 | (2,400) |
@@ -182,7 +182,7 @@ Section numbers are NIRC sections unless stated. Items that change over time are
   - FIRB-approved (Sec. 296-A): ITH 4–7 years, then SCIT or EDR for **20 years**, or a maximum of 24–27 years.
   - Bonuses: **+2 years** for projects in conflict or disaster areas; **+3 years** for full relocation out of NCR. Extensions require the project to keep **10,000 direct local employees**.
 - **Local sales by RBEs** are subject to 12% VAT unless exempt or zero-rated. The **buyer** remits the VAT (Sec. 295 as amended by RA 12066).
-- **Pre-CREATE incentives:** Sec. 311 as amended by RA 12066 §29 governs RBEs still on the old 5% gross income tax. It sets sunset dates (the text gives Dec. 31, 2034 for post-ITH availers) [verify dates against the official copy].
+- **Pre-CREATE incentives:** Sec. 311 as amended by RA 12066 §29 governs RBEs still on the old 5% gross income tax. It sets sunset dates. The signed copy gives **Dec. 31, 2034** for post-ITH availers (B), current 5% GIE availers (C), and duty/VAT import and zero-rating incentives (D), with registered export enterprises continuing after that (RA 12066 official copy, lawphil PDF; the lawphil HTML misprints (C) and (D) as 2024).
 - **President's power** (Sec. 301): may modify the incentive mix for highly desirable projects, on FIRB recommendation.
 
 ## 7. VAT, including digital services
@@ -213,7 +213,7 @@ Section numbers are NIRC sections unless stated. Items that change over time are
   - An e-marketplace that controls key aspects of the supply is liable for VAT on nonresident sellers' transactions.
   - **B2B:** reverse charge. The VAT-registered Philippine buyer withholds and remits the VAT within **10 days after the month-end** (Sec. 114(D)).
   - Enforcement: the CIR may order **blocking** of non-compliant DSPs through the DICT/NTC (Sec. 115). Notices may be sent by email.
-  - Timing: nonresident DSPs became liable **120 days after the IRR took effect** (RA 12023 §14). The IRR is RR No. 3-2025, and the start date was in early June 2025 [verify exact date].
+  - Timing: nonresident DSPs became liable **120 days after the IRR took effect** (RA 12023 §14). The IRR is RR No. 3-2025, and the start date was **June 2, 2025** (KPMG Special InTax, May 2025; registration deadline moved to June 1, 2025 by RR 14-2025, per PwC Tax Alert No. 9).
 
 ## 8. Percentage tax and withholding
 
@@ -247,7 +247,7 @@ Section numbers are NIRC sections unless stated. Items that change over time are
 | Return / payment | Within **1 year** of death (Sec. 90(B)). CPA-certified statement if gross estate is over ₱5M. Installments up to **2 years** without civil penalty or interest if cash is insufficient (Sec. 91(C)) | Within **30 days** after the gift (Sec. 103(B)) |
 | Bank deposits | The bank may allow withdrawals from the decedent's deposits after withholding a 6% final tax (Sec. 97) | — |
 
-- **Estate tax amnesty** (RA 11213, extended by RA 11569 and RA 11956) covered estates of decedents who died **on or before May 31, 2022**, with availment up to **June 14, 2025**. No later extension was found in the index [verify before advising any late availment].
+- **Estate tax amnesty** (RA 11213, extended by RA 11569 and RA 11956) covered estates of decedents who died **on or before May 31, 2022**, with availment up to **June 14, 2025**. No later extension was found in the index (no amnesty RA through RA 12327, Nov. 12, 2026).
 
 ## 10. DST and excise taxes
 
@@ -303,7 +303,7 @@ Section numbers are NIRC sections unless stated. Items that change over time are
   - LGUs must update SMVs within **2 years** of effectivity, then regularly (Sec. 19).
   - The approved SMV is the single base for RPT, local transfer tax and other property taxes. For national internal revenue taxes, the CIR uses **the SMV or the actual gross selling price, whichever is higher** (Sec. 18). Until SMVs are approved, the CIR uses existing SMVs, zonal values or actual price, whichever is highest (Sec. 29).
   - **First-year cap:** any RPT increase under a new SMV is limited to **6%** over the prior RPT, for each kind of levy (Sec. 29).
-  - **RPT amnesty** covered penalties, surcharges and interest on RPT unpaid before effectivity, payable in one go or in installments within **2 years from effectivity** (Sec. 30). The window ran to mid-2026 [verify exact closing date per LGU ordinance and BLGF guidance].
+  - **RPT amnesty** covered penalties, surcharges and interest on RPT unpaid before effectivity, payable in one go or in installments within **2 years from effectivity** (Sec. 30). The window closed **July 5, 2026** (two years from the July 5, 2024 effectivity; Talisay City amnesty notice). No extension law appears through RA 12327.
 
 ## 12. Tax remedies
 
@@ -437,7 +437,7 @@ Section numbers are NIRC sections unless stated. Items that change over time are
 Status as of December 2026. Bill status could not be fully verified. Check congress.gov.ph and legacy.senate.gov.ph, and the DOF priority list.
 
 - **Enacted 2025–2026:** CMEPA (RA 12214), the mining fiscal regime (RA 12253), denatured alcohol (RA 12235), the POGO ban and repeal of the POGO tax (RA 12312), and fuel excise suspension authority (RA 12316). The 2026 GAA is RA 12314.
-- **Proposals in the 20th Congress** [verify status of each]:
+- **Proposals in the 20th Congress** (none enacted: no matching RA in the statute index through RA 12327, Nov. 12, 2026; committee stages not checked):
   - Cutting VAT, or exempting electricity and fuel from VAT.
   - Raising the ₱90,000 13th-month and benefits exemption cap.
   - Excise on single-use plastics and on junk food or high-sodium products.

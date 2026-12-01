@@ -116,7 +116,7 @@ Scope: who is a Filipino (1987 Constitution Art. IV; natural-born vs naturalized
 | **13(a) spouse of a Filipino** | Sec. 13 as amended | Non-quota permanent residency for the legal spouse (and unmarried children) of a Filipino, with **reciprocity** required. Probationary for 1 year, then permanent (BI practice). A void (e.g., bigamous) marriage voids the basis: *Djumantan v. Domingo*, G.R. No. 99358, Jan. 30, 1995 (admission is a privilege the BI may revisit). |
 | 13(b), 13(c), 13(d), 13(e), 13(g) | Sec. 13 as amended | Children born after the parent's visa; children born during a resident mother's temporary visit abroad; women who lost citizenship by marriage; returning residents; former natural-born Filipinos naturalized abroad, with family. Check the current BI letter assignments. |
 | **Quota immigrant** | Sec. 13 | Limited per nationality per year (originally 500; now **50** as amended, per BI). |
-| **SRRV** (retiree) | EO 1037 (July 4, 1985); Philippine Retirement Authority | Indefinite stay, multiple entry; requires a PRA deposit. Age and deposit tiers were revised by the PRA [verify current amounts]. SRRV holders are exempt from the ECC and re-entry permit (MO 116, 1987). |
+| **SRRV** (retiree) | EO 1037 (July 4, 1985); Philippine Retirement Authority | Indefinite stay, multiple entry; requires a PRA deposit. Age and deposit tiers were revised by the PRA. Now 40 and older; SRRV Classic deposit US$15,000 (pensioner, 50+), US$25,000 (pensioner, 40–49), US$30,000 (non-pensioner, 50+), US$50,000 (non-pensioner, 40–49). Pension proof is at least US$800/month single or US$1,000 with dependents (pra.gov.ph/srrvisa, read Dec. 2026). SRRV holders are exempt from the ECC and re-entry permit (MO 116, 1987). |
 | **SIRV** (investor) | EO 226 (Omnibus Investments Code, July 16, 1987) | Indefinite residence for an investment of at least **US$75,000** in qualified enterprises, as long as it is maintained. |
 | **SVEG** | EO 758 (Oct. 20, 2008) | Special Visa for Employment Generation: for foreigners who employ **≥ 10** full-time Filipinos. |
 | **Sec. 47(a)(2) special visas** | CA 613 Sec. 47 | Presidential authority to grant special non-immigrant visas (e.g., PEZA/BOI enterprises, treaty or ODA projects). Separate SEZ visas exist (PEZA, Subic, Clark). |
@@ -125,8 +125,8 @@ Scope: who is a Filipino (1987 Constitution Art. IV; natural-born vs naturalized
 
 ## 6. Work authorization for foreigners
 
-- **AEP** (Alien Employment Permit) from the **DOLE** is required for foreigners employed in the Philippines (Labor Code Art. 40). The labor-market test (publication) asks whether a competent, able and willing Filipino is available. There are exemptions and exclusions, e.g., certain treaty personnel and corporate officers elected per by-laws. AEP rules are in DOLE department orders, revised in the 2020s [verify current DO]. Constitutional and statutory nationality limits on professions and the Foreign Investment Negative List still apply (13th Regular FINL, **EO 113**, Apr. 13, 2026).
-- **BI permits:** **9(g) visa** for long-term work. **Special Work Permit (SWP)** for short engagements, about 6 months maximum (3 months, extendible once) [verify]. **Provisional Work Permit (PWP)** while a 9(g) is pending. Working on a 9(a) without an SWP is a ground for deportation (Sec. 37(a)(7)).
+- **AEP** (Alien Employment Permit) from the **DOLE** is required for foreigners employed in the Philippines (Labor Code Art. 40). The labor-market test (publication) asks whether a competent, able and willing Filipino is available. There are exemptions and exclusions, e.g., certain treaty personnel and corporate officers elected per by-laws. AEP rules are in DOLE department orders, revised in the 2020s: DO 248, s. 2025 (KPMG, 2025), supplemented by DO 248-A, s. 2025. DO 248-B, s. 2026 (published June 11, 2026) centralized all AEP functions in the Bureau of Local Employment (KPMG Flash Alert 2026-163). Constitutional and statutory nationality limits on professions and the Foreign Investment Negative List still apply (13th Regular FINL, **EO 113**, Apr. 13, 2026).
+- **BI permits:** **9(g) visa** for long-term work. **Special Work Permit (SWP)** for short engagements, about 6 months maximum (3 months, extendible once) (BI MC No. AFF-05-001, 2005, Sec. 2; later BI issuances not checked). **Provisional Work Permit (PWP)** while a 9(g) is pending. Working on a 9(a) without an SWP is a ground for deportation (Sec. 37(a)(7)).
 - **Anti-POGO Act of 2025**, RA 12312 (Oct. 23, 2025): bans offshore gaming operations and repeals RA 11590. All AEPs, visas and work permits tied to POGO work are cancelled (Sec. 6). Alien offenders are summarily deported after serving sentence and permanently barred.
 
 ## 7. Alien registration, exclusion, deportation, blacklist
@@ -142,7 +142,7 @@ Scope: who is a Filipino (1987 Constitution Art. IV; natural-born vs naturalized
 | Claims of citizenship | The BI proceeds unless the evidence of citizenship is conclusive. Courts intervene only then: *Go v. Ramos*, G.R. No. 167569, Sept. 4, 2009. | |
 | Nature | Deportation is administrative and preventive, not penal. Summary deportation is used for overstayers and undocumented aliens. The President also has inherent and Administrative Code power to deport. | |
 | Blacklist / watchlist | The BI enters excluded, deported or undesirable aliens in its blacklist (bars re-entry). Lifting is by petition to the Commissioner or Board. Payment of fines does not automatically lift it. | BI Operations Orders |
-| Review | MR to the Board of Commissioners → appeal to the Secretary of Justice → OP / CA under Rule 43 [verify path for the specific order]. | |
+| Review | MR to the Board of Commissioners → appeal to the Secretary of Justice → OP → CA under Rule 43. A direct Rule 43 appeal to the CA is allowed only if an exhaustion exception applies; Rule 65 certiorari only on jurisdictional grounds (*Tze Sun Wong v. Wong*, G.R. No. 180364, Dec. 3, 2014). | |
 
 ## 8. Passports and the right to travel
 
@@ -163,13 +163,13 @@ Scope: who is a Filipino (1987 Constitution Art. IV; natural-born vs naturalized
 
 - **Right to travel** (Art. III, Sec. 6) may be impaired only in the interest of national security, public safety or public health, **as provided by law**. DOJ Circular No. 41 (2010, watchlist and hold-departure orders) was struck down: *Genuino v. De Lima*, G.R. No. 197930, Apr. 17, 2018.
 - Courts may issue HDOs and Precautionary HDOs (A.M. No. 18-07-05-SC).
-- BI/IACAT departure screening of Filipino travelers ("offloading") is contested; check the current IACAT guidelines [verify].
+- BI/IACAT departure screening of Filipino travelers ("offloading") is contested; check the current IACAT guidelines. The 2023 Revised Guidelines on Departure Formalities were suspended by the IACAT on Sept. 2, 2023, before taking effect (Manila Bulletin, Sept. 2, 2023). Later guidelines [verify] (no post-2023 issuance found).
 
 ## 9. Civil registry
 
 | Need | Route | Source |
 |---|---|---|
-| Register a birth late (beyond 30 days) | LCR of the place of birth: affidavit of delayed registration plus supporting documents (baptismal, school, medical records). PSA endorsement. | Act 3753 (Nov. 26, 1930); PSA AO No. 1, s. 1993 [verify current requirements] |
+| Register a birth late (beyond 30 days) | LCR of the place of birth: affidavit of delayed registration plus supporting documents (baptismal, school, medical records). PSA endorsement. | Act 3753 (Nov. 26, 1930); PSA AO No. 1, s. 1993 [verify current requirements] (later PSA circulars reported, texts not read) |
 | Correct a **clerical or typographical error** (misspelled name or place, etc.) | **Administrative**: verified petition with the LCR where the record is kept (or of residence, as a migrant petition), or the **Philippine consul** if abroad. Posting 10 days; decision within 5 working days. | **RA 9048** (Mar. 22, 2001), Secs. 1, 3, 5–6 |
 | **Change first name or nickname** | Administrative. Grounds (Sec. 4): (1) ridiculous, dishonorable, or hard to write or pronounce; (2) habitually and continuously used and publicly known by another first name; (3) avoids confusion. **Published once a week for 2 consecutive weeks**; police and NBI clearances. | RA 9048 Secs. 4–5 |
 | Correct **day/month of birth** or **sex** (patently clerical) | Administrative. Needs the earliest school record, medical or baptismal records. For sex, a **certification from an accredited government physician** that the petitioner has not undergone sex change or transplant. Published for 2 weeks. | **RA 10172** (Aug. 15, 2012) |
@@ -290,7 +290,7 @@ As of December 2026 (details in `recent-developments.md`):
 - **Gaps:**
   - CA 473 Sec. 15 is gender-asymmetric (wives only).
   - No statutory legal gender recognition.
-  - No statelessness determination statute: the procedure rests on DOJ issuances [verify]. The Philippines is party to the 1954 Statelessness Convention.
+  - No statelessness determination statute: the procedure rests on DOJ issuances (DOJ Dept. Circ. No. 058, s. 2012, creating the RSPPU; institutionalized by EO 163, s. 2022). The Philippines is party to the 1954 Statelessness Convention.
   - Foundling implementation (RA 11767 IRR) depends on LSWDO capacity.
   - Offloading and departure-screening rules lack a clear statutory basis (right to travel, *Genuino v. De Lima*).
   - Work-permit rules are split between the DOLE (AEP) and the BI (9(g), SWP).

@@ -11,6 +11,7 @@ Scope:
 As of December 1, 2026. A URL follows each fact. `[unverified]` marks items to re-check before relying on them. The local index (`data/indexes/lawphil-other.tsv`, section "Treaties & International Agreements") links full texts of about 85 treaties on Lawphil. Run `python3 scripts/search.py <treaty words> --type other`.
 
 > Verification note from research: icc-cpi.int, pca-cpa.org, dfa.gov.ph, asean.org and ldr.senate.gov.ph blocked automated reading. ICC, PCA and DFA facts below come from court-record mirrors, the PCA press release, UN Treaty Collection status pages, and reputable news. Open the official pages in a browser when precision matters.
+> Verification pass of Dec 1, 2026: markers confirmed from a page actually read were removed; those left carry a short reason.
 
 ## 1. How international law enters Philippine law
 
@@ -60,7 +61,7 @@ As of December 1, 2026. A URL follows each fact. `[unverified]` marks items to r
 | Pangilinan v. Cayetano | 238875, 239483, 240954; 16 Mar 2021 (Leonen) | ICC-withdrawal petitions dismissed as moot; guidelines on treaty withdrawal (see 1.4) | https://lawphil.net/judjuris/juri2021/mar2021/gr_238875_2021.html |
 | Bayan Muna (Ocampo, Casiño) v. Macapagal-Arroyo | 182734, 10 Jan 2023 (Gaerlan) | Tripartite Joint Marine Seismic Undertaking (PH–China–Vietnam) "UNCONSTITUTIONAL and VOID" under Art. XII §2: it was exploration, and it fit no allowed mode of foreign participation | https://lawphil.net/judjuris/juri2023/jan2023/gr_182734_2023.html |
 
-- Saguisag motion-for-reconsideration resolution (26 Jul 2016): `[unverified]`.
+- Saguisag motion for reconsideration: **denied** by resolution of 26 Jul 2016 (G.R. Nos. 212426 & 212444). https://lawphil.net/judjuris/juri2016/jul2016/gr_212426_2016.html
 
 ### 1.4 Pangilinan v. Cayetano (2021): withdrawal guidelines
 Source for all points: https://lawphil.net/judjuris/juri2021/mar2021/gr_238875_2021.html
@@ -76,10 +77,12 @@ Source for all points: https://lawphil.net/judjuris/juri2021/mar2021/gr_238875_2
 - **Dela Rosa v. ICC warrant (TRO).** On 20 May 2026 the SC voted 9-5-1 to deny the senator's request for a TRO against arrest on the ICC warrant.
   - The ruling is interim: other issues in his petition are not yet resolved. https://www.aljazeera.com/news/2026/5/20/philippines-top-court-rejects-bid-to-block-arrest-of-senator-wanted-by-icc
   - Vote count: https://en.wikipedia.org/wiki/Attempts_to_arrest_Ronald_dela_Rosa
-  - G.R. No.: `[unverified]`.
+  - G.R. No.: `[unverified: not in coverage or local index]`.
+  - **Update (Nov 2026):** his camp renewed its petition, seeking reversal of the TRO denial; no new ruling was reported as of 3 Nov 2026. https://tribune.net.ph/2026/11/03/dela-rosa-icc-case-stalled-until-arrest
 - **Duterte habeas corpus petitions** (filed 12 Mar 2025 by Paolo, Sebastian and Veronica Duterte) were still pending as of 17 Sep 2026, per the SC spokesperson. https://tribune.net.ph/2026/09/17/sc-yet-to-rule-on-duterte-habeas-petitions
   - The OSG argues a PH habeas writ cannot be enforced abroad. https://tribune.net.ph/2026/09/17/sc-yet-to-rule-on-duterte-habeas-petitions
-  - G.R. Nos. 278763, 278768, 278798: `[unverified]`.
+  - **Update:** decided **11 Nov 2026** (released 24 Nov): dismissed as **moot**, 9-4 (one justice on official business; ponente Dimaampao), expressly not a ruling on the arrest's legality. The family will move for reconsideration. https://www.philstar.com/headlines/2026/11/26/2572719/dutertes-appeal-sc-ruling-arrest
+  - G.R. Nos. 278763, 278768, 278798: `[unverified: not in coverage or local index]`.
 - Other 2023–2026 SC decisions on treaties: `[not searched — search budget exhausted]`.
 
 ---
@@ -104,7 +107,8 @@ Source for all points: https://lawphil.net/judjuris/juri2021/mar2021/gr_238875_2
 ### 2.2 Situation in the Philippines ("war on drugs" investigation)
 - **Temporal scope:** alleged crimes between 1 Nov 2011 and 16 Mar 2019. https://lagen.nu/icc/ICC-01_21-01_25-77
 - **Investigation opened:** Sep 2021. https://hrw.org/news/2023/07/18/philippines-icc-affirms-prosecutors-inquiry
-  - Exact authorisation date 15 Sep 2021 and request date 24 May 2021 are from ICC press-release snippets: `[unverified]`.
+  - Authorised by PTC I on **15 Sep 2021**. https://www.amnesty.org/en/latest/news/2021/09/icc-launches-probe-philippines-war-on-drugs-duterte/
+  - Prosecutor's request dated 24 May 2021: `[unverified: ICC pages block fetching]`.
 - **Deferral and resumption:** PH sought an Art. 18(2) deferral. Pre-Trial Chamber (PTC) I authorised the investigation to resume on 26 Jan 2023. https://lagen.nu/icc/ICC-01_21-01_25-77
 - **Appeals Chamber, 18 Jul 2023 (ICC-01/21-77):** confirmed the resumption by majority. https://lagen.nu/icc/ICC-01_21-01_25-77
   - Judges Perrin de Brichambaut and Lordkipanidze dissented: they would have held that the Court cannot exercise jurisdiction because the investigation was not "initiated" before the withdrawal took effect.
@@ -119,21 +123,22 @@ Case number source: https://lagen.nu/icc/ICC-01_21-01_25-326
 | 7 Mar 2025 | PTC I issues the warrant under seal ("Secret") | https://kohenavocats.com/en/duterte-fit-stand-trial-icc-october-decision-november-trial-2026/ |
 | 11 Mar 2025 | Warrant made public; Duterte arrested in Manila on return from Hong Kong; charge: "murder as a crime against humanity" | https://www.aljazeera.com/news/2025/3/12/icc-takes-custody-of-former-philippines-president-rodrigo-duterte |
 | 12 Mar 2025 | Transferred to ICC custody in The Hague | https://www.aljazeera.com/news/2025/3/12/icc-takes-custody-of-former-philippines-president-rodrigo-duterte |
-| 14 Mar 2025 | Initial appearance by video link `[unverified exact date]` | https://kohenavocats.com/en/duterte-fit-stand-trial-icc-october-decision-november-trial-2026/ |
+| 14 Mar 2025 | Initial appearance by video link | https://www.aljazeera.com/news/2025/3/14/philippines-ex-leader-duterte-to-make-first-icc-appearance |
 | 18 Aug 2025 | Defence asks for indefinite adjournment, claiming unfitness | https://www.philstar.com/headlines/2025/09/08/2471410/icc-postpones-duterte-confirmation-charges-hearing |
 | 8 Sep 2025 | PTC I (2-1, Judge Flores Liera dissenting) postpones the confirmation hearing set for 23 Sep 2025 to assess fitness | https://www.philstar.com/headlines/2025/09/08/2471410/icc-postpones-duterte-confirmation-charges-hearing |
 | 26 Sep 2025 | PTC I denies interim release (ICC-01/21-01/25-282-Red) | https://lagen.nu/icc/ICC-01_21-01_25-326 |
-| 23 Oct 2025 | PTC I rejects the defence jurisdiction challenge `[date unverified: from an ICC press-release snippet]` | — |
+| 23 Oct 2025 | PTC I unanimously rejects the defence jurisdiction challenge (32-page ruling released Thu., 23 Oct) | https://www.philstar.com/headlines/2025/10/25/2482347/icc-affirms-jurisdiction-over-duterte-case/amp/ |
 | 28 Nov 2025 | Appeals Chamber unanimously confirms denial of interim release (judges below) | https://lagen.nu/icc/ICC-01_21-01_25-326 |
 | 26 Jan 2026 | PTC I finds Duterte fit to take part in pre-trial proceedings and rejects indefinite adjournment | https://www.aljazeera.com/news/2026/1/26/icc-judges-find-former-philippine-president-duterte-fit-to-stand-trial |
 | 23–27 Feb 2026 | Confirmation-of-charges hearing, held in Duterte's absence after his waiver was granted | https://kohenavocats.com/en/duterte-fit-stand-trial-icc-october-decision-november-trial-2026/ |
-| 6 Mar 2026 | Appeals Chamber confirms PTC I detention-review decision `[unverified: ICC press-release snippet only]` | — |
+| 6 Mar 2026 | Appeals Chamber unanimously confirms PTC I's 26 Jan 2026 detention-review decision (announced Fri., 6 Mar) | https://www.philstar.com/headlines/2026/03/07/2512664/icc-keeps-duterte-detention-appeals-chamber-junks-new-bid |
 | 22 Apr 2026 | Appeals Chamber upholds jurisdiction (details below) | https://www.philstar.com/headlines/2026/04/23/2522828/four-grounds-appeal-how-icc-rejected-dutertes-dismissal-pleas |
 | **23 Apr 2026** | **PTC I unanimously confirms all charges and commits Duterte to trial** (details below) | https://www.hrw.org/news/2026/04/23/icc-court-sends-duterte-case-to-trial |
-| 24 Apr 2026 | Presidency constitutes Trial Chamber III (an ICC press release is dated 29 Apr 2026: `[unverified]`) | https://kohenavocats.com/en/duterte-fit-stand-trial-icc-october-decision-november-trial-2026/ |
+| 24 Apr 2026 | Presidency constitutes Trial Chamber III (its five-page decision is dated 24 Apr; GMA reported it 28 Apr). The ICC press release is dated 29 Apr `[unverified: ICC site blocks fetching]` | https://kohenavocats.com/en/duterte-fit-stand-trial-icc-october-decision-november-trial-2026/ ; https://www.gmanetwork.com/news_duplicate/topstories/nation/985636/icc-sets-up-court-judges-for-rodrigo-duterte-trial/story/ |
 | 27 May 2026 | Trial Chamber III sets trial opening for 30 Nov 2026 at its first status conference | https://www.philstar.com/headlines/2026/05/27/2530939/icc-sets-duterte-trial-open-november-30 |
 | 28 Sep 2026 (public 8 Oct 2026) | Trial Chamber III finds Duterte fit to stand trial, with adapted sitting hours and continuous medical monitoring | https://kohenavocats.com/en/duterte-fit-stand-trial-icc-october-decision-november-trial-2026/ |
-| **30 Nov 2026** | **Trial opens; Duterte pleads not guilty to all three counts**, then prosecution opening statements | https://www.manilatimes.net/2026/11/30/news/duterte-pleads-not-guilty-to-crimes-against-humanity-at-icc-trial/2479869 |
+| **30 Nov 2026** | **Trial opens; Duterte, in court in person, pleads not guilty to all three counts**, then prosecution opening statements | https://www.manilatimes.net/2026/11/30/news/duterte-pleads-not-guilty-to-crimes-against-humanity-at-icc-trial/2479869 ; https://www.manilatimes.net/2026/12/01/news/duterte-pleads-not-guilty-as-trial-opens/2479998 |
+| 1 Dec 2026 | Day 2: defence opening (Peter Haynes, Kate Gibson), then first prosecution witness, expert P-1302 | https://www.manilatimes.net/2026/12/01/news/prosecution-to-call-first-witness-as-duterte-defense-opens-on-day-2-of-icc-trial/2480621 |
 
 **Detail on key rows**
 - **Appeals Chamber on interim release (28 Nov 2025):** panel Ibáñez Carranza (presiding), Akane, Bossa, Lordkipanidze, Damdin. https://lagen.nu/icc/ICC-01_21-01_25-326
@@ -148,7 +153,8 @@ Case number source: https://lagen.nu/icc/ICC-01_21-01_25-326
   - In May 2026 the prosecution planned 60–70 witnesses (about 31 insiders). https://www.philstar.com/headlines/2026/05/27/2530939/icc-sets-duterte-trial-open-november-30
 - **Trial opening (30 Nov 2026):**
   - Counts cover 1 Nov 2011 – 16 Mar 2019, with Duterte charged as an indirect co-perpetrator. https://www.manilatimes.net/2026/11/30/news/duterte-pleads-not-guilty-to-crimes-against-humanity-at-icc-trial/2479869
-  - Prosecutor Julian Nicholls gave the opening; CBS reports the charges cite 84 murders and 2 attempted murders and that prosecutors expect 70–100 witnesses. This differs from the 49/78 figures at confirmation, so the incident list may have grown `[reconcile]`. https://www.cbsnews.com/news/philippines-rodrigo-duterte-goes-trial-icc-mass-killing/
+  - Prosecutor Julian Nicholls gave the opening; CBS reports the charges cite 84 murders and 2 attempted murders and that prosecutors expect 70–100 witnesses. https://www.cbsnews.com/news/philippines-rodrigo-duterte-goes-trial-icc-mass-killing/
+  - **Reconciled:** the Manila Times breaks the counts down as Count 1, at least 19 murders in nine Davao City incidents (2013–Jun 2016); Count 2, at least 14 murders of high-value targets (Jul 2016–Jul 2017); Count 3, 43 murders and 2 attempted murders in barangay clearance operations (Jul 2016–Sep 2018). That is at least 76 murders and 2 attempts, i.e. **78 victims, matching the confirmation figure**, so CBS's "84" looks like an outlier. Up to about 100 prosecution witnesses (about 150 hours). https://www.manilatimes.net/2026/12/01/news/duterte-pleads-not-guilty-as-trial-opens/2479998
   - The ICC will monitor his health throughout the trial. https://www.manilatimes.net/2026/11/30/news/icc-to-monitor-dutertes-health-throughout-trial/2479779
 
 **Status at 1 Dec 2026:** trial under way before Trial Chamber III. Duterte remains in ICC detention. The defence maintains the killings are not crimes against humanity and that he is too frail, despite the fitness findings. https://www.cbsnews.com/news/philippines-rodrigo-duterte-goes-trial-icc-mass-killing/
@@ -163,8 +169,8 @@ Case number source: https://lagen.nu/icc/ICC-01_21-01_25-326
   - 21 May: DOJ ordered his arrest. https://en.wikipedia.org/wiki/Attempts_to_arrest_Ronald_dela_Rosa
   - 22 May: the government applied for an Interpol red notice. https://en.wikipedia.org/wiki/Attempts_to_arrest_Ronald_dela_Rosa
 - **Status:** listed as a fugitive. https://en.wikipedia.org/wiki/Ronald_dela_Rosa
-  - Any arrest or surrender after May 2026: `[unverified]`.
-  - Reported ₱50M reward (Oct 2026): `[unverified]`.
+  - **Update (Nov 2026): no arrest or surrender.** He was still at large as of 6–7 Nov 2026, and the ICC case cannot advance until he is surrendered. https://tribune.net.ph/2026/11/03/dela-rosa-icc-case-stalled-until-arrest ; https://mindanews.com/top-stories/2026/11/dela-rosa-a-year-after-arrest-warrant-was-issued-by-the-icc-a-year-of-absence-from-the-senate/
+  - **₱50M bounty** confirmed. On 23 Oct 2026 Interior Sec. Jonvic Remulla declared him "armed and dangerous" and gave him a week to surrender. Same sources.
 
 ### 2.5 Rejoining the ICC; cooperation
 - **10 Mar 2026:** Palace (PCO Usec. Claire Castro): "The President's stance has not changed. For now, we will still not rejoin the ICC." https://tribune.net.ph/amp/story/2026/03/10/marcos-we-will-not-rejoin-icc
@@ -172,7 +178,7 @@ Case number source: https://lagen.nu/icc/ICC-01_21-01_25-326
 - **13–14 Jul 2026:** the US (Sec. Rubio) urged states to leave the Rome Statute. https://tribune.net.ph/2026/07/14/malacañang-shrugs-off-trumps-move-vs-icc
   - The Palace said US policy does not apply to PH, that rejoining is not being considered, and that PH has cooperated with the ICC and Interpol on Duterte and on serving the dela Rosa warrant.
 - **HRW (23 Apr 2026)** urged President Marcos Jr. to begin rejoining. https://www.hrw.org/news/2026/04/23/icc-court-sends-duterte-case-to-trial
-- **Not verified:** a DFA review of ICC cooperation (Jul 2026), and House Res. Nos. 809 and 1056. `[unverified]`
+- **Not verified:** a DFA review of ICC cooperation (Jul 2026), and House Res. Nos. 809 and 1056. `[unverified: not searched this pass]`
 
 ### 2.6 RA 9851 — Philippine Act on Crimes Against IHL, Genocide and Other Crimes Against Humanity (approved 11 Dec 2009)
 Source for all points: https://lawphil.net/statutes/repacts/ra2009/ra_9851_2009.html
@@ -192,7 +198,7 @@ Source for all points: https://lawphil.net/statutes/repacts/ra2009/ra_9851_2009.
 - **Case number:** cited in RA 12064 §14. https://lawphil.net/statutes/repacts/ra2024/ra_12064_2024.html
 - **Forum:** UNCLOS Annex VII tribunal; the PCA was Registry. https://cil.nus.edu.sg/wp-content/uploads/2016/12/Eleventh-Press-Release-12072016-English.pdf
 - **Timeline** (all from the PCA press release unless noted): https://cil.nus.edu.sg/wp-content/uploads/2016/12/Eleventh-Press-Release-12072016-English.pdf
-  - Commenced January 2013. The exact date, 22 Jan 2013, is `[unverified]`.
+  - Commenced January 2013. The exact date, 22 Jan 2013, is `[unverified: PCA release gives month only]`.
   - Tribunal constituted 21 Jun 2013.
   - Jurisdiction hearing July 2015; Award on Jurisdiction and Admissibility 29 Oct 2015.
   - Merits hearing 24–30 Nov 2015.
@@ -217,7 +223,7 @@ Source for all points: https://lawphil.net/statutes/repacts/ra2009/ra_9851_2009.
 
 ### 3.2 RA 12064 — Philippine Maritime Zones Act (approved 7 Nov 2024)
 Source for all points: https://lawphil.net/statutes/repacts/ra2024/ra_12064_2024.html
-- **Passage:** Senate 19 Aug 2024, House 20 Aug 2024 (SB 2492 / HB 7819). The public signing ceremony was 8 Nov 2024 `[unverified]`.
+- **Passage:** Senate 19 Aug 2024, House 20 Aug 2024 (SB 2492 / HB 7819). Marcos signed RA 12064 and RA 12065 at a Malacañang ceremony on 8 Nov 2024 (Lawphil gives 7 Nov as the approval date). https://philstar.com/nation/2024/11/09/2398754/president-marcos-signs-laws-asserting-philippines-sea-rights-sovereignty
 - **§2 zones:** internal and archipelagic waters, territorial sea, contiguous zone, EEZ, continental shelf. "West Philippine Sea" covers the Luzon Sea plus the territorial seas of Bajo de Masinloc and the Kalayaan Island Group (KIG).
 - **§3 baselines:** archipelagic baselines per RA 9522 (UNCLOS Art. 47); normal or straight baselines for other territories.
 - **§4:** foreign vessels have no navigation rights in internal waters without authorization.
@@ -244,22 +250,25 @@ Source for all points: https://lawphil.net/statutes/repacts/ra2024/ra_12065_2024
 
 ### 3.4 New legal actions, 2024–2026
 - **No second arbitration filed.** As of 16 Jun 2026 no filing was reported. Ex-SolGen Jardeleza backs a damages-focused second case and said Marcos was reportedly "not inclined." https://www.manilatimes.net/2026/06/16/news/national/jardeleza-backs-second-ph-arbitration-case/2365847
-  - Venue options (PCA or ICJ), the 2025 National Maritime Council "foolproof" statements, and a September 2026 DFA hint: `[unverified]`.
+  - **Update (1 Dec 2026): still no filing.** Searches through 1 Dec 2026 found no filing or PCA docket entry; the latest official word (Sep 2026, below) is that no decision has been made. In June 2026 Jay Batongbacal said the idea was being pushed by academe, not the government. https://www.gmanetwork.com/news/topstories/nation/991475/ph-has-big-chances-if-2nd-west-philippine-sea-arbitration-case-filed-jardeleza/story/
+  - **May 2025:** the National Maritime Council (spokesperson Usec. Alexander Lopez) said a new case was under study, possibly on environmental grounds, and would be filed only when "foolproof" and all evidence was ready. https://tribune.net.ph/2025/05/15/nmc-plans-new-arbitration-over-chinas-wps-violations
+  - **Sep 2026:** Foreign Sec. Ma. Theresa Lazaro said another case "can be discussed, further discussed and studied", possibly over environmental damage, but no decision had been made. https://bnc.bilyonaryo.com/dfa-open-to-another-arbitration-case-vs-china/news/
+  - Venue options (PCA or ICJ): `[unverified: not named in sources read]`.
 - The same article mentions Chinese sanctions against Defense Sec. Teodoro (2026). https://www.manilatimes.net/2026/06/16/news/national/jardeleza-backs-second-ph-arbitration-case/2365847
 
 ### 3.5 ITLOS / ICJ advisory proceedings with PH participation
 - **ITLOS Case No. 31** (COSIS climate change advisory opinion): PH gave an oral statement on 19 Sep 2023 (Amb. Carlos D. Sorreta). https://www.itlos.org/fileadmin/itlos/documents/cases/31/Oral_proceedings/ITLOS_PV23_C31_12_E.pdf
-  - Opinion delivered 21 May 2024, and the DFA said it cited the 2016 Award: `[unverified — DFA page blocked]`.
+  - Opinion delivered 21 May 2024, and the DFA said it cited the 2016 Award: `[unverified: DFA page blocked; date not re-read]`.
 - **ICJ, *Obligations of States in respect of Climate Change***: advisory opinion 23 Jul 2025; hearings 2–13 Dec 2024. https://www.icj-cij.org/case/187
   - PH filings: written statement 21 Mar 2024; written comments 15 Aug 2024; reply to judges' questions 20 Dec 2024. https://www.icj-cij.org/case/187/written-proceedings
-- **PH has never been a party to an ITLOS contentious case** `[unverified]`.
+- **PH has never been a party to an ITLOS contentious case** (checked against the ITLOS list of cases, Nos. 1–37). https://www.itlos.org/en/main/cases/list-of-cases/
 
 ---
 
 ## 4. International Court of Justice
 - **Contentious cases:** no ICJ case title names the Philippines as a party (checked against the ICJ list of all cases). https://www.icj-cij.org/list-of-all-cases
 - **Pulau Ligitan/Sipadan (Indonesia/Malaysia):** PH applied to intervene on 13 Mar 2001. The Court rejected the application by judgment of 23 Oct 2001. https://www.icj-cij.org/case/102
-  - Vote count: `[unverified]`.
+  - Vote count: `[unverified: 14-1 (Oda dissenting) seen only in snippet]`.
 - **Optional-clause declaration (Art. 36(2)):** dated 18 Jan 1972 (signed at Manila 23 Dec 1971); in force until notice of termination. https://www.icj-cij.org/declarations/ph
   - It excludes disputes:
     - settled by other agreed means;
@@ -323,7 +332,7 @@ Ratification dates from UNTC; entry-into-force (EIF) dates from OHCHR (https://t
 | Geneva Conventions I–IV (1949) | 8 Dec 1949 | 6 Oct 1952 | https://hrlibrary.umn.edu/research/ratification-philippines.html |
 | Additional Protocol I (1977) | — | 30 Mar 2012 | https://hrlibrary.umn.edu/research/ratification-philippines.html |
 | Additional Protocol II (1977) | — | 11 Dec 1986 | https://hrlibrary.umn.edu/research/ratification-philippines.html |
-| Additional Protocol III (2005) | — | 22 Aug 2006 `[unverified]` | — |
+| Additional Protocol III (2005) | — | 22 Aug 2006 `[unverified: ICRC database page unreadable]` | — |
 | Ottawa (anti-personnel mines) Convention | 3 Dec 1997 | 15 Feb 2000 | https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-5&chapter=26&clang=_en |
 | CTBT | 24 Sep 1996 | 23 Feb 2001 | https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-4&chapter=26&clang=_en |
 | Convention on Cluster Munitions | 3 Dec 2008 | 3 Jan 2019 | https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-6&chapter=26&clang=_en |
@@ -356,7 +365,7 @@ Ratification dates from UNTC; entry-into-force (EIF) dates from OHCHR (https://t
 | Hague Apostille Convention | Acceded 12 Sep 2018; in force for PH 14 May 2019 | https://www.hcch.net/en/instruments/conventions/status-table/?cid=41 |
 | RCEP | Senate concurred 21 Feb 2023 (20 votes in favor; Hontiveros no; Imee Marcos abstained) | https://philstar.com/business/2023/02/22/2246581/senate-cements-philippines-membership-rcep-trade-deal |
 | — RCEP entry into force for PH | 2 Jun 2023 | https://www.miti.gov.my/miti/resources/Preferential%20Certificate%20of%20Origin/Announcement/RCEP_ANNOUNCEMENT_for_PHILIPPINES_on_2_JUNE_2023.pdf |
-| ICSID Convention | `[unverified]` | — |
+| ICSID Convention | `[unverified: ICSID list unreadable; snippets suggest EIF 17 Dec 1978]` | — |
 
 **WIPO-administered treaties: in force for PH** (source for all rows: https://www.wipo.int/wipolex/en/members/profile/PH)
 
@@ -385,46 +394,47 @@ Ratification dates from UNTC; entry-into-force (EIF) dates from OHCHR (https://t
   - Findings against Thai customs valuation, VAT discrimination (GATT III) and lack of independent review (Art. X:3(b)).
   - Two Art. 21.5 compliance reports (circulated 12 Nov 2018 and 12 Jul 2019) were appealed into the non-functioning AB (Jan and Sep 2019).
   - PH filed an Art. 22 request (Feb 2020). The parties signed an "Understanding on Agreed Procedures Towards a Comprehensive Settlement" on 7 Jun 2022, followed by a facilitator report on 5 Jul 2022.
-  - Developments after 2022: `[unverified]`.
+  - Developments after 2022: `[unverified: WTO page last updated Aug 2022]`. The WTO page dates the facilitator's second report 30 Jun 2022.
 - **DS396 / DS403 Philippines – Taxes on Distilled Spirits.** https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds396_e.htm
   - Excise tax found to discriminate against imported spirits (GATT III:2, first and second sentences). Panel report 15 Aug 2011; AB report 21 Dec 2011; both adopted 20 Jan 2012.
   - Reasonable period of time expired 8 Mar 2013.
-  - Implemented by the excise-tax restructuring law approved 19 Dec 2012, notified 17 Jan 2013. The WTO page does not name it; that it is RA 10351 is `[unverified]`.
+  - Implemented by the excise-tax restructuring law approved 19 Dec 2012, notified 17 Jan 2013. The WTO page does not name it, but RA 10351 (Sin Tax Reform, restructuring alcohol and tobacco excise) was approved on that date (local Lawphil index), so it is RA 10351.
 
 ### 5.6 Defense and security agreements
 | Agreement | Signed | Concurrence / ratification | Entry into force / notes | Source |
 |---|---|---|---|---|
 | PH–US Mutual Defense Treaty | 30 Aug 1951, Washington | — | EIF 27 Aug 1952. Art. IV: an armed attack in the Pacific on either party is met per constitutional processes. Art. V: covers metropolitan and Pacific island territories, armed forces, public vessels and aircraft | https://avalon.law.yale.edu/20th_century/phil001.asp |
 | PH–US Visiting Forces Agreement (VFA) | 10 Feb 1998, Manila | Ratified by Estrada 5 Oct 1998; Senate Res. No. 18, 27 May 1999 (18-5) | EIF 1 Jun 1999 by exchange of notes; upheld in Bayan v. Zamora | https://lawphil.net/judjuris/juri2000/oct2000/gr_138570_2000.html |
-| RP–US Non-Surrender (Art. 98) Agreement | Exchange of notes (2003 `[unverified]`) | Executive agreement; no Senate concurrence | Upheld in Bayan Muna v. Romulo | https://lawphil.net/judjuris/juri2011/feb2011/gr_159618_2011.html |
+| RP–US Non-Surrender (Art. 98) Agreement | Exchange of notes: US Embassy Note No. 0470 (9 May 2003), accepted by RP E/N BFO-028-03 (13 May 2003) | Executive agreement; no Senate concurrence | Upheld in Bayan Muna v. Romulo | https://lawphil.net/judjuris/juri2011/feb2011/gr_159618_2011.html |
 | PH–US Enhanced Defense Cooperation Agreement (EDCA) | 28 Apr 2014 | Ratified by Aquino 6 Jun 2014; executive agreement | Notes exchanged June 2014 as the last act before EIF; upheld in Saguisag | https://lawphil.net/judjuris/juri2016/jan2016/gr_212426_2016.html |
 | PH–Australia Status of Visiting Forces Agreement (SOVFA) | 31 May 2007, Canberra | Senate concurred 24 Jul 2012 (17-1) | EIF 28 Sep 2012 | https://en.wikipedia.org/wiki/Philippines%E2%80%93Australia_Status_of_Visiting_Forces_Agreement |
 | PH–Australia Defence Cooperation Arrangement (updated) | 15 Nov 2026, Manila (Teodoro; Amb. Innes-Brown; PM Albanese present) | — | Updates a decades-old memorandum | https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/15/philippines-australia-sign-updated-defence-agreement |
 | PH–Japan Reciprocal Access Agreement (RAA) | 8 Jul 2024 (date from a linked AJ article URL) | Senate concurred mid-Dec 2024 | **EIF 11 Sep 2025** | https://www.aljazeera.com/news/2024/12/17/philippines-ratifies-new-military-defence-pact-with-japan ; https://www.philstar.com/headlines/2025/09/11/2471973/philippines-japan-defense-agreement-enters-force-today |
-| PH–New Zealand SOVFA | 30 Apr 2025, Malacañang (Teodoro / Collins) | Senate Res. No. 549 (19-0-0), reported 12 Aug 2026 | EIF `[unverified]` | https://www.philstar.com/headlines/2025/04/30/2439523/philippines-new-zealand-sign-visiting-forces-agreement ; https://www.gmanetwork.com/news/topstories/nation/998259/senate-ratifies-visiting-forces-deals-with-canada-new-zealand/story/ |
-| PH–Canada SOVFA | 2 Nov 2025, Manila (McGuinty / Teodoro) | Senate Res. No. 548 (19-0-0), reported 12 Aug 2026 | EIF `[unverified]` | https://www.canada.ca/en/department-national-defence/news/2025/11/canada-and-the-philippines-sign-a-status-of-visiting-forces-agreement.html ; https://www.gmanetwork.com/news/topstories/nation/998259/senate-ratifies-visiting-forces-deals-with-canada-new-zealand/story/ |
-| PH–France SOVFA | 26 Mar 2026, Paris (Teodoro / Vautrin) | Senate concurrence `[unverified]` | France is the first European SOVFA partner | https://www.philstar.com/headlines/2026/03/27/2517216/philippines-france-sign-visiting-forces-agreement-paris |
+| PH–New Zealand SOVFA | 30 Apr 2025, Malacañang (Teodoro / Collins) | Senate Res. No. 549 (19-0-0; Committee Report No. 73), reported 12 Aug 2026 | EIF `[unverified: no EIF report found by 1 Dec 2026]` | https://www.philstar.com/headlines/2025/04/30/2439523/philippines-new-zealand-sign-visiting-forces-agreement ; https://www.gmanetwork.com/news/topstories/nation/998259/senate-ratifies-visiting-forces-deals-with-canada-new-zealand/story/ |
+| PH–Canada SOVFA | 2 Nov 2025, Manila (McGuinty / Teodoro) | Senate Res. No. 548 (19-0-0; Committee Report No. 72), reported 12 Aug 2026 | Not yet in force as of the 2 Jul 2026 leaders' statement, which "look[ed] forward" to EIF; a Mutual Logistics Support Arrangement was signed in Ottawa on 11 Jun 2026. Later EIF `[unverified: no EIF report found by 1 Dec 2026]`. https://canadianfilipino.net/news/philippines-canada-military-cooperation-enters-new-era | https://www.canada.ca/en/department-national-defence/news/2025/11/canada-and-the-philippines-sign-a-status-of-visiting-forces-agreement.html ; https://www.gmanetwork.com/news/topstories/nation/998259/senate-ratifies-visiting-forces-deals-with-canada-new-zealand/story/ |
+| PH–France SOVFA | 26 Mar 2026, Paris (Teodoro / Vautrin) | **Senate concurred by Senate Res. No. 650 (DND welcomed it 8 Oct 2026)** | France is the first European SOVFA partner. DND "look[s] forward to the entry into force"; not yet in force as of 8 Oct 2026 | https://www.philstar.com/headlines/2026/03/27/2517216/philippines-france-sign-visiting-forces-agreement-paris ; https://tribune.net.ph/2026/10/08/dnd-welcomes-senate-approval-of-ph-france-sovfa |
 | PH–UK SOVFA | Under negotiation (as of Mar 2026) | — | — | https://www.philstar.com/headlines/2026/03/27/2517216/philippines-france-sign-visiting-forces-agreement-paris |
 
 - **RAA dates:** the Senate concurred on the Monday before 17 Dec 2024, i.e. 16 Dec 2024 (inferred).
-- **Australia SOVFA:** presidential ratification on 23 Dec 2010 is `[unverified]`.
-- **EDCA sites:** four new sites designated Feb 2023 (nine in total), with locations named Apr 2023 `[unverified]`.
+- **Australia SOVFA:** presidential ratification on 23 Dec 2010 is `[unverified: not searched this pass]`.
+- **EDCA sites:** four new sites were announced in Feb 2023 (nine in total), and their locations (in Isabela, Cagayan and Palawan) were named on 3 Apr 2023. https://www.aljazeera.com/news/2023/4/3/philippines-announces-locations-of-4-bases-to-be-used-by-us-army
 
 ### 5.7 ASEAN and regional
 - **ASEAN Charter:** signed 20 Nov 2007, Singapore. PH ratified 7 Oct 2008 and deposited its instrument 12 Nov 2008. The Charter entered into force December 2008. https://en.wikipedia.org/wiki/ASEAN_Charter
   - An ASEAN release gives the deposit as 3 Nov 2008 `[unverified; asean.org blocked]`.
 - **RCEP:** see 5.5.
 - **PH is 2026 ASEAN Chair:** the November 2026 leaders' meeting was in Manila. https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/15/philippines-australia-sign-updated-defence-agreement
-  - The "49th ASEAN Summit" label and the status of ASEAN–China Code of Conduct talks are `[unverified]`.
+  - It was the **49th ASEAN Summit**, held 15–17 Nov 2026 at the PICC, Manila. https://aa.com.tr/en/asia-pacific/explainer-asean-summit-in-philippines-who-is-attending-whats-on-agenda/4124900
+  - **Code of Conduct talks:** on 15 Nov the DFA put provisional agreement at about 80% of the draft; Marcos said 85–90% two days later. The talks were unfinished when PH's chairmanship ended and continue in 2027 under Singapore. https://manilatimes.net/2026/11/29/news/national/asean-flags-scs-dangers-as-talks-with-china-resume/2479484
 - Treaty of Amity and Cooperation, 2002 DOC, ASEAN Human Rights Declaration (2012), ACTIP: `[not verified this pass]`.
 
 ---
 
 ## 6. Where to look things up
 - **UN Treaty Collection:** `https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=<ID>&chapter=<n>&clang=_en`. Overview: https://treaties.un.org/Pages/ParticipationStatus.aspx?clang=_en
-  - UNTC has no single country page. A per-country "participation" view exists, but its URL is `[unverified]`.
+  - UNTC has no single country page. A per-country "participation" view exists, but its URL is `[unverified: not checked this pass]`.
 - **OHCHR ratification status, Philippines (human-rights treaties and complaint procedures):** https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=137&Lang=EN
-- **DFA treaty database ("Philippine Treaties Online" / Treaty Matrix):** exact URL `[unverified]`; dfa.gov.ph blocks automated access.
+- **DFA treaty database ("Philippine Treaties Online" / Treaty Matrix):** exact URL `[unverified: dfa.gov.ph blocks automated access]`.
   - The Senate's Legislative Digital Resources (ldr.senate.gov.ph) holds concurrence resolutions; it was also blocked.
 - **Supreme Court E-Library** (decisions, plus a treaties collection): https://elibrary.judiciary.gov.ph/
   - LawPhil mirrors decisions and statutes at `https://lawphil.net/judjuris/...` and `https://lawphil.net/statutes/repacts/...`.
@@ -441,10 +451,10 @@ Ratification dates from UNTC; entry-into-force (EIF) dates from OHCHR (https://t
 ---
 
 ## 7. Open items and items to re-verify
-1. Exact dates of: PTC I jurisdiction decision (23 Oct 2025?); Trial Chamber III constitution (24 vs 29 Apr 2026); initial appearance (14 Mar 2025?); ICC investigation authorisation (15 Sep 2021?).
-2. The incident and victim count at trial (49/78 at confirmation vs 84 murders + 2 attempts reported at opening).
-3. Dela Rosa status after May 2026, and the G.R. numbers for his SC petition and for the Duterte habeas cases.
-4. Entry into force of the PH–NZ and PH–Canada SOVFAs; Senate action on the PH–France SOVFA.
-5. Whether PH has filed a second WPS case (none found through mid-2026).
+1. ICC dates now confirmed (Dec 1, 2026): PTC I jurisdiction 23 Oct 2025; TC III constituted 24 Apr 2026; initial appearance 14 Mar 2025; authorisation 15 Sep 2021. Still open: the 24 May 2021 request date and the 29 Apr 2026 ICC release date.
+2. Victim count reconciled: 76+ murders and 2 attempts (78 victims) per the Manila Times; CBS's "84" is an outlier.
+3. Dela Rosa still at large (Nov 2026; ₱50M bounty). Still open: the G.R. numbers for his SC petition and for the Duterte habeas cases (habeas dismissed as moot, 11 Nov 2026).
+4. Entry into force of the PH–NZ, PH–Canada and PH–France SOVFAs (France: Senate concurred, SR 650, Oct 2026).
+5. Second WPS case: none filed as of 1 Dec 2026 (the DFA said in Sep 2026 that no decision had been made).
 6. DFA Treaty Matrix URL; AP III ratification date; ICSID; ASEAN instruments.
 7. Other 2023–2026 SC rulings on treaties and international law (not searched).

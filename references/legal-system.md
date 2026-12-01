@@ -174,7 +174,7 @@ Periods and fees are in `rules-of-court.md`. Respect the **hierarchy of courts**
 
 - **Regulation.** The Supreme Court admits lawyers through the Bar examinations and disciplines them. The Integrated Bar of the Philippines (IBP) is the mandatory bar association.
 - **Code of conduct.** The **Code of Professional Responsibility and Accountability** (CPRA, A.M. No. 22-09-01-SC, 2023) replaced the 1988 Code. Lawyers must complete Mandatory Continuing Legal Education (MCLE).
-- **Notarization** is governed by the 2004 Rules on Notarial Practice as amended (check for newer SC rules on electronic or remote notarization). A notarized document is a public document.
+- **Notarization** is governed by the 2004 Rules on Notarial Practice as amended, and, for electronic notarization, by the **Rules on Electronic Notarization (A.M. No. 24-10-14-SC)**. These took effect in March 2025, went live nationwide on Oct. 19, 2026, and repealed the 2020 remote-notarization rules. A notarized document is a public document.
 - **Free legal help:**
   - **Public Attorney's Office (PAO):** for indigent clients who pass the indigency test (RA 9406). Coverage is criminal, civil, labor and administrative.
   - **IBP legal aid chapters.**

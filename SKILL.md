@@ -20,6 +20,9 @@ data/indexes/*.tsv            ← index rows from two libraries:
                                   and adds Letters of Instruction/Implementation, the National
                                   Administrative Register (agency rules 1941-2019), recent SC rules
                                   (A.M.s), 1934-35 ConCon and 1986 ConCom records
+                                Bangsamoro Parliament: all 94 Bangsamoro Autonomy Acts + regional bills
+                                Courts: Sandiganbayan (~4,000, 2001-2024) and CTA decisions
+                                supplement-*.tsv: the last RAs/PDs neither library had (mostly GAAs)
                                 popular-names.tsv: short and Filipino names mapped to numbers
 data/indexes/MANIFEST.json    ← record counts + build date (your "knowledge freshness" line)
 data/constitutions/           ← full text: 1987 (English + official Filipino), 1986 Freedom,
@@ -32,6 +35,8 @@ scripts/verify_citations.py   ← check G.R. Nos. (with years) and RA numbers in
 scripts/build_index.py        ← refresh the indexes from Lawphil
 scripts/crawl_lawphil_static.py ← refresh SC issuances, COMELEC, treaties, etc.
 scripts/build_elibrary_index.py ← refresh the SC E-Library indexes
+scripts/build_bangsamoro_index.py, build_courts_index.py ← refresh BARMM laws, SB and CTA decisions
+scripts/coverage_report.py    ← regenerate COVERAGE.md (exact gaps, sources, known errors)
 scripts/export_obsidian.py    ← export guides + constitutions as linked Obsidian notes
 ```
 
@@ -73,6 +78,8 @@ All scripts need only Python 3 (standard library). Run them from the skill's roo
    python3 scripts/search.py BIR revenue regulations 1998 --type nar   # agency rules, 1941-2019
    python3 scripts/search.py notarization --type scrules  # recent SC rules (A.M. Nos.)
    python3 scripts/search.py "right to information" --type const    # ConCon/ConCom records
+   python3 scripts/search.py shari'ah --type barmm      # Bangsamoro Autonomy Acts and bills
+   python3 scripts/search.py binay --type sb            # Sandiganbayan; --type cta for tax court
    ```
 4. **Read the operative text.**
    ```bash
@@ -84,6 +91,7 @@ All scripts need only Python 3 (standard library). Run them from the skill's roo
    python3 scripts/fetch.py ra 12254 --irr                             # the law's IRR, if hosted
    python3 scripts/fetch.py ra 11232 --out /tmp/rcc.txt                # whole text to a file
    python3 scripts/fetch.py loi 474                                    # Letters of Instruction (loim = of Implementation)
+   python3 scripts/fetch.py baa 13                                     # Bangsamoro Autonomy Act (BAA 13 = Bangsamoro Administrative Code)
    python3 scripts/fetch.py <URL from search.py --urls>                # agency rules, SC rules, ConCom records
    ```
    - Lawphil is tried first. If Lawphil lacks the number, the Supreme Court E-Library copy is used, and its rows are tagged `[E-Lib]` in search results.

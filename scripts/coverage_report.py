@@ -21,11 +21,11 @@ TAIL = re.compile(r"(\d+)(?:\s*-\s*[A-Za-z0-9]+)?\s*$")
 
 # label, Lawphil file, E-Library file, expected highest number (None = use what's indexed)
 SERIES = [
-    ("Republic Acts (1946–)", "republic-acts.tsv", "elib-republic-acts.tsv", None),
+    ("Republic Acts (1946–)", "republic-acts.tsv", "elib-republic-acts.tsv", None, "supplement-republic-acts.tsv"),
     ("Acts (1900–1935)", "acts.tsv", "elib-acts.tsv", None),
     ("Commonwealth Acts (1935–1946)", "commonwealth-acts.tsv", "elib-commonwealth-acts.tsv", None),
     ("Batas Pambansa (1978–1986)", "batas-pambansa.tsv", "elib-batas-pambansa.tsv", None),
-    ("Presidential Decrees (1972–1986)", "presidential-decrees.tsv", "elib-presidential-decrees.tsv", 2036),
+    ("Presidential Decrees (1972–1986)", "presidential-decrees.tsv", "elib-presidential-decrees.tsv", 2036, "supplement-presidential-decrees.tsv"),
 ]
 
 
@@ -75,11 +75,13 @@ def main():
          "- the **Supreme Court E-Library** (`elib-*` files), which fills Lawphil's gaps and adds collections Lawphil lacks.", "",
          "Index rows hold the number, date, title and a link. Full texts are fetched on demand with `scripts/fetch.py`.", "",
          "## Numbered series: completeness", "",
-         "| Series | Lawphil | E-Library | Combined | Highest no. | Missing (combined) |", "|---|---|---|---|---|---|"]
+         "| Series | Lawphil | E-Library | Combined (+ supplements) | Highest no. | Missing (combined) |", "|---|---|---|---|---|---|"]
     gaps = []
-    for label, lf, ef, expect in SERIES:
+    for label, lf, ef, expect, *extra in SERIES:
         a, b = numbers(lf), numbers(ef)
         u = a | b
+        for x in extra:  # supplementary sources (ChanRobles, Senate records) for the last few
+            u |= numbers(x)
         hi = expect or max(u)
         miss = sorted(set(range(1, hi + 1)) - u)
         L.append(f"| {label} | {len(a):,} | {len(b):,} | {len(u):,} | {hi:,} | {len(miss):,} ({100 * len(miss) / hi:.1f}%) |")

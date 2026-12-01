@@ -80,8 +80,8 @@ Use Part 1 when someone asks whether a law is "valid", "illegal", "unlawful" or 
 | Articles of Impeachment against VP Sara Duterte (Feb 2025) | Duterte v. House, 278353 & 278359, Jul 25, 2025 (MR denied Jan 28, 2026) | Art. XI §3(5) one-year bar; due process; void ab initio. |
 
 ### 1C. Items asked about but not confirmed
-- **PD 1866 (illegal firearms):** no SC decision voiding any PD 1866 provision was found. **[unverified / likely none]**
-- **"Sec. 19 RA 9006":** no ruling found. The verified RA 9006 ruling is SWS (§5.4). In *Quinto v. COMELEC* the Dec 1, 2009 decision struck the deemed-resigned rules for appointive officials (OEC §66, RA 9369 §13 proviso, Res. 8678 §4(a) **[details unverified]**), but it was **reversed on MR, Feb 22, 2010 (G.R. 189698)**, so those rules stand.
+- **PD 1866 (illegal firearms):** no SC decision voiding any PD 1866 provision was found. **[unverified / likely none — negative claim; challenges rejected]** (*Misolas v. Panga*, G.R. No. 83341, Jan. 30, 1990; *Baylosis v. Chavez*, G.R. No. 95136, Oct. 3, 1991)
+- **"Sec. 19 RA 9006":** no ruling found. The verified RA 9006 ruling is SWS (§5.4). In *Quinto v. COMELEC* the Dec 1, 2009 decision struck the deemed-resigned rules for appointive officials (OEC §66, RA 9369 §13 proviso, Res. 8678 §4(a); dispositive of G.R. No. 189698, Dec. 1, 2009), but it was **reversed on MR, Feb 22, 2010 (G.R. 189698)**, so those rules stand.
 - **RA 9337 (EVAT II):** nothing was struck. *Abakada Guro v. Ermita*, 168056 (Sep 1, 2005): "RA 9337 not being unconstitutional… petitions DISMISSED."
 - **Kida v. Senate**, 196271 (2011): RA 10153 (postponing the ARMM election) was **upheld**. It is not a nullification case.
 - **Other 2020–2026 nullifications** may exist that are not on Lawphil (e.g., any Maharlika Fund or later ATA rulings). **[not found]**
@@ -112,20 +112,20 @@ A **legal gap** exists when conduct or a problem is not addressed by any statute
 | 4 | **Freedom of Information** statute | EO No. 2, s. 2016 (executive branch only); Const. Art. III, Sec. 7 is self-executing for public concerns (*Legaspi v. CSC*, 1987) | People's FOI / RTI bills passed both houses in 2026; bicam outcome to verify |
 | 5 | **Artificial intelligence** regulation | No statute. **EO 131 (Nov. 12, 2026)** adopts an AI Governance Framework and creates a National AI Council (coordination, not binding private-sector rules). The Data Privacy Act, consumer, IP and anti-discrimination laws apply to AI uses | AI bills in Congress; COMELEC rules on AI in campaigns |
 | 6 | **Deepfakes / disinformation** | Piecemeal tools: cyberlibel (RA 10175), Safe Spaces Act online harassment, voyeurism (RA 9995), OSAEC/CSAEM (RA 11930, which covers synthetic child abuse material), Data Privacy Act, election laws | HB 9465 (Digital Media Anti-False Information Act) passed the House in June 2026 amid free-speech objections; pending Senate |
-| 7 | **Gig and platform workers / freelancers** | The four-fold test decides employee status case by case; SSS coverage as self-employed; some LGU freelancer ordinances | Freelancers' protection bills [verify] |
-| 8 | **Security of tenure / "endo"** | Labor Code Arts. 294–295 [279–280], DOLE DO 174-17 (bans labor-only contracting); the 2019 security of tenure bill was vetoed | Refiled bills [verify] |
+| 7 | **Gig and platform workers / freelancers** | The four-fold test decides employee status case by case; SSS coverage as self-employed; some LGU freelancer ordinances | Freelancers' protection bills (e.g. HB 1988, Freelance Workers Protection Act, 20th Congress, filed July 16, 2025; https://docs.congress.hrep.online/legisdocs/basic_20/HB01988.pdf) |
+| 8 | **Security of tenure / "endo"** | Labor Code Arts. 294–295 [279–280], DOLE DO 174-17 (bans labor-only contracting); the 2019 security of tenure bill was vetoed | Refiled bills (e.g. HB 4507, Security of Tenure and End of Endo Act, 20th Congress, filed Sept. 10, 2025; https://docs.congress.hrep.online/legisdocs/basic_20/HB04507.pdf) |
 | 9 | **Hate speech / hate crimes** (general) | No general law. RPC (threats, libel), Safe Spaces Act, IPRA and Magna Carta for Disabled Persons anti-discrimination clauses; aggravating circumstances only where defined | — |
 | 10 | **Comprehensive cybersecurity law** | EO 58 (2024) adopts the National Cybersecurity Plan 2023–2028; Cybercrime Act; DICT and NPC circulars; SIM Registration Act | Cybersecurity Act is a CLA item pending in committee |
-| 11 | **Whistleblower protection** (general) | Witness Protection Act (RA 6981); sector-specific protections only | Whistleblower bills recurrent [verify] |
+| 11 | **Whistleblower protection** (general) | Witness Protection Act (RA 6981); sector-specific protections only | Whistleblower bills recurrent [verify — no 20th-Congress bill number found] |
 | 12 | **National land use** framework | Scattered laws (CARL, IPRA, NIPAS, LGC zoning); no national land-use code | National Land Use Act pending for decades (CLA item) |
-| 13 | **Gender asymmetry in adultery/concubinage** (RPC Arts. 333–334) | The law still distinguishes them; marital rape is penalized (RA 8353) | Bills to equalize marital infidelity offenses [verify] |
+| 13 | **Gender asymmetry in adultery/concubinage** (RPC Arts. 333–334) | The law still distinguishes them; marital rape is penalized (RA 8353) | Bills to equalize marital infidelity offenses (e.g. HB 1041, 20th Congress, filed July 1, 2025: gender-neutral "marital infidelity", repeals Art. 334; https://docs.congress.hrep.online/legisdocs/basic_20/HB01041.pdf) |
 | 14 | **Constitutional people's initiative** enabling law | *Santiago v. COMELEC* (1997) held RA 6735 inadequate for constitutional amendments | No enabling law yet |
-| 15 | **Cordillera autonomy** | Const. Art. X, Secs. 15–21 envisions it; two organic acts were rejected in plebiscites (1990, 1998) | Cordillera bills (e.g. HB 6981 [verify]) |
+| 15 | **Cordillera autonomy** | Const. Art. X, Secs. 15–21 envisions it; two organic acts were rejected in plebiscites (1990, 1998) | Cordillera bills (e.g. HB 6981, filed Dec. 18, 2025; Daily Tribune, Oct. 13, 2026) |
 | 16 | **Online gambling** (comprehensive) | POGOs banned (RA 12312, 2025); PAGCOR regulation; EO 9 (2022) on e-sabong | Online gambling bills pending |
 | 17 | **Single-use plastics** (national ban) | EPR Act (RA 11898) obligations on large enterprises; LGU plastic ordinances; Solid Waste Act | Plastics excise / ban bills pending |
 | 18 | **Rent and tenant protection** beyond low-rent units | The Rent Control Act's coverage is limited to units below a rent ceiling; the Civil Code governs the rest | — |
 | 19 | **Child support enforcement** machinery | Fam. Code support provisions, VAWC economic abuse (RA 9262 Sec. 5(e)), contempt; no child-support enforcement agency | — |
-| 20 | **Crypto / digital assets** statute | BSP VASP rules and SEC CASP rules (regulation, not statute) [verify current circulars] | — |
+| 20 | **Crypto / digital assets** statute | BSP VASP rules and SEC CASP rules (regulation, not statute) (SEC MC Nos. 4 and 5, s. 2025, newsbytes.ph, June 12, 2025; BSP moratorium on new VASP licenses extended indefinitely, GMA News, Aug. 29, 2025) | — |
 
 How to present a gap:
 1. Name it precisely, e.g. "No statute requires X" rather than "X is legal".

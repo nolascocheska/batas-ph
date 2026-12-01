@@ -310,7 +310,7 @@ Related statutes:
 
 | Forum | Jurisdiction / role | Source |
 |---|---|---|
-| **SEnA** (Single Entry Approach) | Mandatory **30-day** conciliation-mediation of most labor and employment issues before filing. Settlements are final. File a Request for Assistance at any DOLE regional or field office or the NLRC (walk-in or online), or call the DOLE hotline **1349** [verify]. **Practical rule:** don't count on a pending SEnA request to stop the prescriptive clock. If a 3- or 4-year deadline is near, ask the SEnA desk officer for an immediate referral and file the complaint | Art. 234 [228] as amended by RA 10396; DO 151-16 |
+| **SEnA** (Single Entry Approach) | Mandatory **30-day** conciliation-mediation of most labor and employment issues before filing. Settlements are final. File a Request for Assistance at any DOLE regional or field office or the NLRC (walk-in or online), or call the DOLE hotline **1349** (Philstar, Feb 27, 2019; Manila Bulletin, Nov 17, 2025). **Practical rule:** don't count on a pending SEnA request to stop the prescriptive clock. If a 3- or 4-year deadline is near, ask the SEnA desk officer for an immediate referral and file the complaint | Art. 234 [228] as amended by RA 10396; DO 151-16 |
 | **Labor Arbiter (NLRC)** | ULP; termination disputes; claims with reinstatement; damages from employer-employee relations; illegal strike cases; other money claims **over ₱5,000** regardless of reinstatement; OFW money claims | Art. 224 [217]; RA 8042 §10 |
 | **DOLE Regional Director** | Visitorial and enforcement power over labor standards through inspection, with no amount cap where an employer-employee relationship still exists (Art. 128 as amended by RA 7730). Small money claims of **₱5,000 or less per claimant**, no reinstatement (Art. 129). Kasambahay cases | Arts. 128–129; RA 10361 §37 |
 | **Voluntary Arbitrator / Panel** | CBA interpretation and implementation, personnel policies, and anything the parties submit | Arts. 274–276 [261–262-A] |
@@ -411,13 +411,13 @@ Status as of December 2026, based on reports available through October 2026. Re-
 - **Security of tenure / anti-"endo":**
   - The 18th Congress bill (SB 1826) was **vetoed on July 26, 2019**. No anti-endo statute has been enacted since.
   - 20th Congress: Sen. Villanueva refiled a Security of Tenure and End of Endo bill as a priority on June 30, 2025. Sen. Go filed a security-of-tenure bill for government contractual workers in Feb. 2026.
-  - No committee report or floor approval was found in available reports [verify current stage]. The governing rules remain Arts. 106–109 and 295 [280], DO 174-17 and EO 51 (2018).
+  - No committee report or floor approval was found in available reports [verify current stage] (no 2026 stage report found). Not enacted: no tenure law in the statute index through RA 12327. The governing rules remain Arts. 106–109 and 295 [280], DO 174-17 and EO 51 (2018).
 - **Legislated wage hike:**
   - 19th Congress: the Senate passed ₱100 (SB 2534, Feb. 2025) and the House passed ₱200 (HB 11376, June 2025). Congress adjourned sine die in June 2025 without a bicameral version, so both died.
-  - 20th Congress: ₱200 bills refiled (e.g., HB 88) and Senate ₱100 bills refiled. The House Labor Committee held its first hearing in June 2026. No enactment found [verify].
+  - 20th Congress: ₱200 bills refiled (e.g., HB 88) and Senate ₱100 bills refiled. The House Labor Committee held its first hearing in June 2026. No enactment found (no wage-hike RA in the statute index through RA 12327, Nov. 12, 2026).
 - **NCR-27 litigation:** whether RTCs may enjoin a wage order, and whether NCR-28 could issue within 12 months of NCR-27, are pending questions (Pasig RTC Br. 152, Navotas RTC Br. 287, and an SC petition filed Oct. 2026). Watch for the SC ruling on the ₱25 tranche.
 - **Gaps:**
-  - No statute on platform or gig workers (riders, freelancers). Status depends on the four-fold and economic-reality tests. Freelancer-protection bills have been filed in recent Congresses [verify status].
+  - No statute on platform or gig workers (riders, freelancers). Status depends on the four-fold and economic-reality tests. Freelancer-protection bills have been filed in recent Congresses (e.g., SB 1121, Gatchalian, received Aug. 7, 2025, 20th Congress). None enacted: no freelancer law in the statute index through RA 12327.
   - No general statutory paid sick or vacation leave beyond the 5-day SIL.
   - RTWPB exemptions leave many micro-enterprise workers below the minimum wage (BMBE exemption).
 - **Watch list:** PhilHealth premium adjustments under RA 11223; SSS rate (15% is the final step of the RA 11199 schedule); DMW and NLRC rules implementing RA 12021 §59; DOLE rules on OSH and heat-stress advisories.

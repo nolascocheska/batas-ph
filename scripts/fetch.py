@@ -15,7 +15,7 @@ Document types (looked up in data/indexes/*.tsv):
     ra (Republic Act)  act  ca (Commonwealth Act)  bp (Batas Pambansa)  pd (Presidential Decree)
     loi (Letter of Instruction)  loim (Letter of Implementation)  eo (Executive Order)
     ao (Administrative Order)  mo (Memorandum Order)  mc (Memorandum Circular)  proc (Proclamation)
-    go (General Order)  gr (G.R. No. / A.M. No. decision)
+    go (General Order)  gr (G.R. No. / A.M. No. decision)  baa (Bangsamoro Autonomy Act)
 Lawphil is tried first; if it lacks the number, the Supreme Court E-Library index is used.
 For anything else in the indexes (agency rules, SC rules, constitutional records), pass the URL
 that scripts/search.py --urls prints.
@@ -41,11 +41,11 @@ CACHE = os.path.join(tempfile.gettempdir(), "ph-law-cache")
 
 # Lawphil index first; the Supreme Court E-Library index (elib-*) fills numbers Lawphil lacks.
 TYPES = {
-    "ra": ["republic-acts.tsv", "elib-republic-acts.tsv"],
+    "ra": ["republic-acts.tsv", "elib-republic-acts.tsv", "supplement-republic-acts.tsv"],
     "act": ["acts.tsv", "elib-acts.tsv"],
     "ca": ["commonwealth-acts.tsv", "elib-commonwealth-acts.tsv"],
     "bp": ["batas-pambansa.tsv", "elib-batas-pambansa.tsv"],
-    "pd": ["presidential-decrees.tsv", "elib-presidential-decrees.tsv"],
+    "pd": ["presidential-decrees.tsv", "elib-presidential-decrees.tsv", "supplement-presidential-decrees.tsv"],
     "loi": ["elib-letters-of-instruction.tsv"],
     "loim": ["elib-letters-of-implementation.tsv"],
     "eo": ["executive-orders.tsv", "elib-executive-orders.tsv"],
@@ -55,6 +55,7 @@ TYPES = {
     "proc": ["proclamations.tsv", "elib-proclamations.tsv"],
     "go": ["general-orders.tsv", "elib-general-orders.tsv"],
     "gr": ["jurisprudence-*.tsv", "elib-sc-decisions.tsv"],
+    "baa": ["bangsamoro-autonomy-acts.tsv"],
 }
 
 BLOCK = {"p", "div", "br", "tr", "li", "h1", "h2", "h3", "h4", "h5", "h6", "blockquote",
@@ -121,7 +122,15 @@ def to_text(raw_html, url=""):
         h = re.sub(r"<a[^>]*showdocsfriendly[^>]*>.*?</a>", "", h, flags=re.S)
     p = Text()
     p.feed(h)
-    return p.text()
+    t = p.text()
+    if "chanrobles.com" in url:  # drop site chrome and the inline watermark tokens
+        m = re.search(r"(REPUBLIC\s+ACT|PRESIDENTIAL\s+DECREE|COMMONWEALTH\s+ACT|BATAS\s+PAMBANSA|EXECUTIVE\s+ORDER|ACT)\s+NO", t)
+        if m:
+            t = t[m.start():]
+        t = t.split("Back to Home")[0]
+        t = re.sub(r"\s*chan\s?robles\s?virtual\s?(?:law\s?)?library\s*", " ", t, flags=re.I)
+        t = re.sub(r"[ \t]+", " ", t).strip()
+    return t
 
 
 def get(url):
@@ -282,6 +291,13 @@ def main():
         print(f"PDF only. Downloaded to: {path}\nOpen it with your PDF reader tool (e.g. Read). Source: {url}")
         return
     data, ctype = get(url)
+    if "pdf" in (ctype or "").lower() or data[:5] == b"%PDF-":  # e.g. CTA download links
+        os.makedirs(CACHE, exist_ok=True)
+        path = os.path.join(CACHE, re.sub(r"[^A-Za-z0-9._-]", "_", url.rsplit("/", 1)[-1]) + ".pdf")
+        with open(path, "wb") as f:
+            f.write(data)
+        print(f"PDF document. Downloaded to: {path}\nOpen it with your PDF reader tool (e.g. Read). Source: {url}")
+        return
     text = to_text(decode(data), url)
     # Lawphil occasionally files a document under the wrong number; warn when the page disagrees.
     if a.number and a.what.lower() in ("ra", "pd", "bp", "ca", "act", "eo", "loi", "loim") and not a.irr:

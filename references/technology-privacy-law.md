@@ -69,7 +69,7 @@ The IRR took effect in 2016. The National Privacy Commission (NPC) is attached t
 | (f) **Legitimate interests** of the PIC or a third party, unless overridden by the data subject's fundamental rights | (f) Protection of lawful rights in court proceedings; establishment, exercise or defense of legal claims; or provision to a government or public authority |
 
 - **Legitimate interest is not available for SPI.** For sensitive data, consent or a specific Sec. 13 ground is needed.
-- **Consent** must be freely given, specific, informed, and evidenced by written, electronic or recorded means (Sec. 3(b)). NPC guidelines on consent (NPC Circular 2023-04 [verify]) call for granular, unbundled consent and bar pre-ticked boxes.
+- **Consent** must be freely given, specific, informed, and evidenced by written, electronic or recorded means (Sec. 3(b)). NPC guidelines on consent (NPC Circular 2023-04, Nov. 7, 2023; chambers.com/articles/navigating-the-privacy-landscape-a-closer-look-at-consent-guidelines-in-the-philippines-6) call for granular, unbundled consent and bar pre-ticked boxes.
 - **General principles (Sec. 11).** Transparency, legitimate purpose and proportionality. Data must be collected for declared, specified purposes, be accurate, be adequate and not excessive, and be kept only as long as necessary. Further processing must be compatible with the original purpose.
 
 ### 1.3 Data subject rights (Secs. 16–19)
@@ -92,14 +92,14 @@ The IRR took effect in 2016. The National Privacy Commission (NPC) is attached t
 - **Deadline.** **Within 72 hours** of knowledge or reasonable belief of the breach (IRR Sec. 38; **NPC Circular 16-03**, Personal Data Breach Management, Dec. 15, 2016). Circular 16-03 also requires breach response teams, documentation and annual incident reports.
 - **Delay or exemption.** Notice may be delayed only as long as needed to determine scope, prevent further disclosure or restore integrity. The NPC may exempt or postpone notification, for example where it would hinder a criminal investigation.
 - **Concealment** of a breach involving SPI is a crime (Sec. 30).
-- **Security standards.** NPC Circular 2023-06 on the security of personal data in government and the private sector replaced the 2016 government-only circular [verify].
+- **Security standards.** NPC Circular 2023-06 on the security of personal data in government and the private sector replaced the 2016 government-only circular (Cir. 16-01 repealed; effective Mar. 30, 2024; NPC FAQ, privacy.gov.ph/wp-content/uploads/2024/12/v12-19-2024_FAQ-NPC-Circular-2023-06_NNJ_JDN.pdf).
 
 ### 1.5 Accountability, outsourcing, data sharing, cross-border transfers
 - **Accountability (Sec. 21).** The PIC stays responsible for data it transfers, **including abroad**. It must use contractual or other means to ensure a comparable level of protection, and must designate accountable individuals (a **DPO**, under IRR Sec. 26 and NPC Advisory 2017-01).
 - **Subcontracting (Sec. 14).** Outsourcing is allowed, but the PIC must ensure safeguards. The IRR requires a written outsourcing agreement.
-- **Data sharing.** NPC Circular 2020-03 sets the content and recommended use of **data sharing agreements**. Government sharing needs a legal basis [verify current requirements].
+- **Data sharing.** NPC Circular 2020-03 sets the content and recommended use of **data sharing agreements**. Government sharing needs a legal basis. NPC Advisory 2025-01 (June 26, 2025) clarified that any sharing needs a Sec. 12 or 13 basis, and that DSAs are encouraged but not mandatory and need no NPC approval (connectontech.bakermckenzie.com/philippines-data-sharing-agreement-not-mandatory-per-the-npc).
 - **Cross-border transfers.**
-  - The Philippines has **no adequacy or whitelist regime**. Transfers rest on Sec. 21 accountability plus contractual safeguards. The Philippines participates in the Global CBPR framework [verify current status of NPC guidance on model contractual clauses].
+  - The Philippines has **no adequacy or whitelist regime**. Transfers rest on Sec. 21 accountability plus contractual safeguards. The Philippines participates in the Global CBPR framework. NPC Advisory 2024-01 (May 30, 2024) recognizes the voluntary use of model contractual clauses, such as the ASEAN MCCs and EU SCCs (privacy.gov.ph/wp-content/uploads/2024/06/Published-NPC-Advisory-No.-2024-01-Contractual-Clauses-for-Cross-Border-Transfers_30May24.pdf).
   - **Government data** has a separate regime under EO 119, s. 2026 (see §2).
 - **Government agencies (Secs. 22–24).** Agency heads are responsible for SPI security. Off-site and online access to SPI is restricted. Government contractors are bound by the same duties.
 
@@ -109,11 +109,11 @@ The IRR took effect in 2016. The National Privacy Commission (NPC) is attached t
   - Banning processing that harms national security or public interest.
   - Recommending prosecution to the DOJ.
   - Imposing administrative fines under NPC rules.
-- **Procedure.** NPC Circular 2021-01 (Rules of Procedure, as amended [verify]). Complaints generally require prior notice to the PIC first.
+- **Procedure.** NPC Circular 2021-01 (Rules of Procedure, as amended by NPC Circular 2024-01, Jan. 26, 2024; privacy.gov.ph/?p=45265). Complaints generally require prior notice to the PIC first.
 - **Registration.**
   - Under IRR Sec. 47, a PIC or PIP with **250 or more employees**, or one processing **SPI of at least 1,000 individuals**, or whose processing is likely to pose a risk to data subjects or is not occasional, must register its data processing systems.
-  - NPC Circular 2022-04 governs registration, DPO designation, notice of automated decision-making, and the Seal of Registration [verify current thresholds, sector-specific mandatory registration and renewal cycle].
-- **Administrative fines.** NPC Circular 2022-01 sets fines as a percentage of annual gross income for grave and major infractions, plus fixed amounts for others [verify bands and caps].
+  - NPC Circular 2022-04 governs registration, DPO designation, notice of automated decision-making, and the Seal of Registration. It took effect Jan. 11, 2023, keeps the 250-employee and 1,000-SPI-subject triggers (Sec. 5), and makes registration valid for 1 year, renewable within 30 days before expiry (legal500.com/intelligence/philippines/privacy/all-things-registration-national-privacy-commission-issues-new-rules-on-registration-of-data-processing-systems) [verify: sector-specific list; NPC site blocks access].
+- **Administrative fines.** NPC Circular 2022-01 sets fines as a percentage of annual gross income for grave and major infractions, plus fixed amounts for others: grave 0.5%–3%, major 0.25%–2%, other infractions ₱50k–₱200k, capped at ₱5M per act or omission; effective Aug. 27, 2022 (globalcompliancenews.com/2022/08/23/philippines-administrative-fines-for-data-privacy-infractions-to-be-imposed-starting-27-august-2022-160822/).
 - **Key issuances** (confirm on privacy.gov.ph, which blocks automated fetching):
 
 | Issuance | Subject | Status note |
@@ -122,13 +122,13 @@ The IRR took effect in 2016. The National Privacy Commission (NPC) is attached t
 | NPC Advisory 2017-01 / 2017-03 | DPO designation / Privacy Impact Assessments | Core |
 | NPC Circular 2020-01 | **Loan-related transactions**: online lenders may not harvest phone contacts or photos, or use them for collection | Core (online lending) |
 | NPC Circular 2020-03 | Data sharing agreements | Core |
-| NPC Circular 2021-01 | Rules of procedure | [verify amendments] |
-| NPC Circular 2022-01 | Administrative fines | [verify] |
-| NPC Circular 2022-04 | Registration and DPO | [verify] |
-| NPC Circular 2023-04 | Consent | [verify] |
-| NPC Circular 2023-06 | Security of personal data (government and private) | [verify] |
-| NPC Circular 2024-02 | **CCTV** systems: notice and signage, purpose limits, retention, access requests | [verify number/date] |
-| NPC Advisory 2024-04 (Dec. 2024) | **AI systems** processing personal data: transparency, accountability, fairness, data minimization, human oversight, rights over automated decisions | [verify number/date] |
+| NPC Circular 2021-01 | Rules of procedure | Amended by NPC Cir. 2024-01, effective Feb. 10, 2024 (privacy.gov.ph/?p=45265) |
+| NPC Circular 2022-01 | Administrative fines | Core; effective Aug. 27, 2022 (globalcompliancenews.com, Aug. 23, 2022) |
+| NPC Circular 2022-04 | Registration and DPO | Core; issued Dec. 5, 2022, effective Jan. 11, 2023 (legal500.com, SyCip summary) |
+| NPC Circular 2023-04 | Consent | Core; issued Nov. 7, 2023 (digitalpolicyalert.org/change/5865) |
+| NPC Circular 2023-06 | Security of personal data (government and private) | Core; effective Mar. 30, 2024; repealed Cir. 16-01 (NPC FAQ on Cir. 2023-06) |
+| NPC Circular 2024-02 | **CCTV** systems: notice and signage, purpose limits, retention, access requests | Dated Aug. 9, 2024 (privacy.gov.ph/wp-content/uploads/2024/08/NPC-Circular-No.-2024-02-CCTV-Systems.pdf) |
+| NPC Advisory 2024-04 (Dec. 2024) | **AI systems** processing personal data: transparency, accountability, fairness, data minimization, human oversight, rights over automated decisions | Dated Dec. 19, 2024 (privacy.gov.ph/wp-content/uploads/2024/12/Advisory-2024.12.19-Guidelines-on-Artificial-Intelligence-w-SGD.pdf) |
 
 ### 1.7 Criminal penalties (Secs. 25–37)
 | Offense | Personal information | SPI | Sec. |
@@ -167,7 +167,7 @@ The IRR took effect in 2016. The National Privacy Commission (NPC) is attached t
     - **Top Secret** data must stay in Philippine territory, including embassies.
     - **Confidential** data stays in the Philippines unless the **Joint Oversight Committee for Data Classification (JOC-DC)**, co-chaired by DICT and NSC, gives prior approval.
     - **Restricted** and open data may go on secure cloud platforms regardless of location, subject to encryption and cybersecurity requirements.
-    - The text does not expressly assign Secret data to a tier [verify implementing guidelines].
+    - The text does not expressly assign Secret data to a tier [verify: JOC-DC guidelines (due ~Nov. 2026) not found].
   - **Cross-border transfer** of government personal data requires DPA-comparable protection (Sec. 8).
   - **Timelines.** Full compliance within **3 years**, phased: inventory in year 1, Top Secret and Secret data in year 2 (Sec. 15).
 - **PhilSys Act (RA 11055, Aug. 6, 2018).**
@@ -238,13 +238,13 @@ Because Sec. 19 is void, there is **no general executive power to block websites
 - **Search and seizure (Sec. 15).**
 - **Custody (Sec. 16).** Data is deposited with the court within **48 hours** after the warrant period ends.
 - **Destruction (Sec. 17).**
-- **Rule on Cybercrime Warrants (A.M. No. 17-11-03-SC, effective Aug. 15, 2018 [verify date]).** It creates four warrants:
+- **Rule on Cybercrime Warrants (A.M. No. 17-11-03-SC, effective Aug. 15, 2018; SC Res. of July 3, 2018, oca.judiciary.gov.ph/wp-content/uploads/2022/09/A.M.-No.-17-11-03-SC-dtd-07.03.18.pdf).** It creates four warrants:
   - the **WDCD** (to disclose computer data);
   - the **WICD** (to intercept computer data);
   - the **WSSECD** (search, seizure and examination of computer data);
   - the **WECD** (to examine data on an already-seized device).
 
-  Warrants issue from the RTC where the offense was committed, or from designated cybercrime courts in Quezon City, Manila, Makati, Pasig, Cebu, Iloilo, Davao and Cagayan de Oro, enforceable nationwide. Warrants have a limited life, typically 10 days and extendible [verify exact periods].
+  Warrants issue from the RTC where the offense was committed, or from designated cybercrime courts in Quezon City, Manila, Makati, Pasig, Cebu, Iloilo, Davao and Cagayan de Oro, enforceable nationwide. Warrants have a limited life of up to 10 days from issuance, extendible on motion for up to 10 more days (A.M. No. 17-11-03-SC Secs. 2.2, 2.5).
 - **AFASA.** The BSP may apply for cybercrime warrants and issue Chapter IV orders in financial-account scam cases (RA 12010 Sec. 13).
 - **Anti-Wiretapping Law (RA 4200).** Recording a private conversation without the consent of **all** parties is illegal, even for a participant (*Ramirez v. CA*, G.R. No. 93833, Sept. 28, 1995). Such recordings are inadmissible. Text and chat messages are not "communications" under RA 4200; their admissibility turns on authentication and privacy rules (*Cadajas*).
 
@@ -255,7 +255,7 @@ Because Sec. 19 is void, there is **no general executive power to block websites
   - Data messages and electronic documents get legal recognition (Secs. 6–7). An **electronic signature** is equivalent to a handwritten one when a prescribed, non-alterable procedure identifies the signer and shows their approval (Sec. 8), and presumptions apply (Sec. 9).
   - Electronic originals (Sec. 10) and authentication (Sec. 11).
   - Electronic contracts are valid.
-  - **Penalties (Sec. 33).** Hacking and **piracy** carry a fine of at least ₱100,000 (up to the amount of the damage) and 6 months–3 years [verify exact figures]. Consumer Act violations through electronic means get the Consumer Act penalties.
+  - **Penalties (Sec. 33).** Hacking and **piracy** carry a fine of at least ₱100,000 (up to the amount of the damage) and 6 months–3 years (RA 8792 Sec. 33(a)–(b), lawphil.net/statutes/repacts/ra2000/ra_8792_2000.html). Consumer Act violations through electronic means get the Consumer Act penalties.
 - **Rules on Electronic Evidence (A.M. No. 01-7-01-SC, effective Aug. 1, 2001, later extended to criminal cases).**
   - Electronic documents are the functional equivalent of paper.
   - Under the best evidence rule, a printout or output shown to accurately reflect the data is an "original" (Rule 4).
@@ -266,9 +266,8 @@ Because Sec. 19 is void, there is **no general executive power to block websites
   - See also the 2019 Amendments to the Revised Rules on Evidence (A.M. No. 19-08-15-SC).
 - **Notarization.**
   - The 2004 Rules on Notarial Practice (A.M. No. 02-8-13-SC) require **personal appearance**.
-  - The **2020 Interim Rules on Remote Notarization of Paper Documents** (A.M. No. 20-07-04-SC, July 14, 2020) allow remote notarization of paper documents by videoconference, with strict conditions on identity, location, and physical transmittal of the signed paper.
-  - **Electronic notarization:** the SC has promulgated the **Rules on Electronic Notarization** (**A.M. No. 24-10-14-SC**; listed in the SC E-Library dated Feb. 4, 2025). Read the rule text for its effectivity and its relation to the 2020 Interim Rules on Remote Notarization (`python3 scripts/search.py notarization --type scrules --urls`).
-  - Until confirmed, advise that most documents for registries (RD, LTO, SEC) still need a wet-ink, personally appeared notarization or a qualifying remote notarization.
+  - **Electronic notarization (current):** the **Rules on Electronic Notarization**, **A.M. No. 24-10-14-SC**, took effect in March 2025 and went live nationwide on Oct. 19, 2026. They **repealed** the 2020 Interim Rules on Remote Notarization of Paper Documents (A.M. No. 20-07-04-SC).
+  - Notarization is now either traditional, with personal appearance under the 2004 Rules on Notarial Practice as amended, or electronic under A.M. No. 24-10-14-SC. Check each registry's acceptance (RD, LTO, SEC, banks), and read the rule (`python3 scripts/search.py notarization --type scrules --urls`).
 
 ---
 
@@ -320,8 +319,8 @@ Because Sec. 19 is void, there is **no general executive power to block websites
 | Penalties | 4(a): 6–8 yrs or ₱100k–₱500k. 4(b): 10–12 yrs or ₱500k–₱1M. **4(c): life imprisonment** or ₱1M–₱5M. Sec. 5: 4–6 yrs or ₱100k–₱200k. Malicious reporting: 1–5 yrs. | 16 |
 | Victims of trafficking | Exempt from liability for acts done as a direct result of being trafficked | 20 |
 
-- **IRR.** The BSP issued implementing rules [verify circular number].
-- **Practical steps for victims.** Report immediately to the bank or e-wallet; this triggers the hold and coordinated verification. Then go to the BSP Consumer Assistance Mechanism, the PNP-ACG or NBI-CCD, and the CICC (hotline 1326 [verify]).
+- **IRR.** The BSP issued implementing rules: Circulars 1213 (IT risk management, Sec. 6), 1214 (BSP account inquiry) and 1215 (temporary holding and coordinated verification), all s. 2025 (resourcehub.bakermckenzie.com, Philippines "Key data and cybersecurity laws").
+- **Practical steps for victims.** Report immediately to the bank or e-wallet; this triggers the hold and coordinated verification. Then go to the BSP Consumer Assistance Mechanism, the PNP-ACG or NBI-CCD, and the CICC (Inter-Agency Response Center hotline 1326; technology.inquirer.net/138441).
 - **Access devices.** The Access Devices Regulation Act (RA 8484, as amended by RA 11449) still covers card fraud.
 
 ---
@@ -331,7 +330,7 @@ Because Sec. 19 is void, there is **no general executive power to block websites
 |---|---|---|
 | **Anti-Photo and Video Voyeurism Act (RA 9995, Feb. 15, 2010)** | Taking photos or video of sexual acts or private areas without consent, and copying, selling, distributing, publishing or broadcasting them. **Consent to the recording is not consent to sharing.** | **3–7 years** and ₱100k–₱500k (Sec. 5) |
 | **Safe Spaces Act (RA 11313, Apr. 17, 2019), Secs. 12–14** | **Gender-based online sexual harassment:** threats, unwanted sexual, misogynistic, transphobic or homophobic remarks, uploading or sharing photos or videos without consent, impersonation, cyberstalking | *Prisión correccional* (medium period) or **₱100k–₱500k**, or both (Sec. 14) |
-| **Anti-OSAEC and Anti-CSAEM Act (RA 11930, lapsed into law July 30, 2022)** | Criminalizes online sexual abuse and exploitation of children and child sexual abuse or exploitation materials. **Internet intermediaries** must block or take down CSAEM **within 24 hours** of notice, report to the DOJ within **3 days**, and preserve data (subscriber and traffic data for 6 months, extendible). Duties extend to ISPs, platforms, payment providers and others. | Heavy penalties, including life imprisonment for some acts [verify per offense] |
+| **Anti-OSAEC and Anti-CSAEM Act (RA 11930, lapsed into law July 30, 2022)** | Criminalizes online sexual abuse and exploitation of children and child sexual abuse or exploitation materials. **Internet intermediaries** must block or take down CSAEM **within 24 hours** of notice, report to the DOJ within **3 days**, and preserve data (subscriber and traffic data for 6 months, extendible). Duties extend to ISPs, platforms, payment providers and others. | Heavy penalties, including life imprisonment for some acts (RA 11930 Sec. 10: life imprisonment and at least ₱2M for Sec. 4(a)–(j); life and ₱5M–₱20M for Sec. 6) |
 | Anti-Child Pornography Act (RA 9775, 2009) | Largely overlaps with and is strengthened by RA 11930. RA 10175 Sec. 4(c)(2) adds one degree. | — |
 | Anti-VAWC (RA 9262) | Psychological violence includes harassment through electronic means against a woman or her child in a covered relationship | Per RA 9262 |
 | Anti-Wiretapping (RA 4200) | See §5 | 6 months–6 years |
@@ -353,7 +352,7 @@ Remedies for **non-consensual intimate images or deepfakes**:
   - Nonresident DSPs selling to non-VAT-registered consumers remit the VAT themselves. Platforms may be liable for nonresident sellers on their platform (Sec. 108-B).
 - **Registration.** Nonresident DSPs must register if sales exceed the **₱3,000,000** VAT threshold, through a simplified automated BIR system (Sec. 236).
 - **Enforcement.** The BIR can **block** a non-compliant DSP through the DICT and NTC (Sec. 115 as amended).
-- **Timing.** Nonresident DSPs became liable **120 days after the IRR took effect** (Sec. 14). The IRR is RR 3-2025, which made nonresident DSPs liable in mid-2025 [verify exact date].
+- **Timing.** Nonresident DSPs became liable **120 days after the IRR took effect** (Sec. 14). The IRR is RR 3-2025, which made nonresident DSPs liable from **June 2, 2025** (as confirmed by RR 14-2025; kpmg.com/ph/en/insights/2025/06/vat-registration-woes-again-for-nrdsps.html).
 - **Creative industries.** 5% of the incremental revenue goes to the creative industries for 5 years.
 - Details are in the tax file.
 
@@ -388,7 +387,7 @@ Remedies for **non-consensual intimate images or deepfakes**:
   - The DTI, DOST and DICT are the lead host agencies.
   - Benefits include startup grants, a venture fund, simplified registration, and startup visas and permits for foreign founders and employees.
   - Endorsed startups may be foreign-owned with a reduced **US$100,000** minimum (FIA Sec. 7 as amended by RA 11647).
-- **EO 86, s. 2025** authorizes a **digital nomad visa** [verify implementing rules].
+- **EO 86, s. 2025** authorizes a **digital nomad visa** [verify: DFA implementing rules not yet found].
 
 ## 13. AI governance, deepfakes, disinformation
 - **Elections:** COMELEC **Res. No. 11064** (Sept. 17, 2024) and **11064-A** (Nov. 13, 2024) regulate AI, deepfakes and social media in campaigns for the 2025 cycle. *Erice v. COMELEC* (G.R. No. 277608, July 8, 2025) limits COMELEC's power to disqualify by resolution and stresses free speech. Details are in `elections-local-government.md` §5.
@@ -396,17 +395,17 @@ Remedies for **non-consensual intimate images or deepfakes**:
 - **EO 131 (Nov. 12, 2026): AI Governance Framework and National AI Council (NAIC).**
   - It is the current AI governance instrument. It adopts a national AI governance framework that builds on the national AI strategy (NAIS-PH).
   - The framework's pillars include ethics and human-centric principles, and standards and assurance (risk-based toolkit, AI impact assessments, regulatory sandboxes, grievance mechanisms).
-  - The **NAIC** is an **inter-agency coordinating body, not a regulator**. Reported composition: chaired by the Executive Secretary, with the DEPDev Secretary as vice chair and secretariat, and members from DICT, DOST, DTI, DOF, DepEd, DOLE, DBM, CHED, TESDA and one private-sector representative [verify against the EO text; lawphil has only a PDF].
+  - The **NAIC** is an **inter-agency coordinating body, not a regulator**. Reported composition: chaired by the Executive Secretary, with the DEPDev Secretary as vice chair and secretariat, and members from DICT, DOST, DTI, DOF, DepEd, DOLE, DBM, CHED, TESDA and one private-sector representative (newsbytes.ph/?p=113077, Nov. 2026).
   - The framework is reviewed at least every 2 years. EO 131 imposes **no licensing, penalties or registration on private AI developers**.
-  - **Existing regulators keep their powers.** The NPC enforces the DPA on AI that processes personal data (NPC Advisory 2024-04 [verify]). The DTI enforces against unfair practices, the SEC and BSP oversee fintech AI, and IPOPHL handles IP.
+  - **Existing regulators keep their powers.** The NPC enforces the DPA on AI that processes personal data (NPC Advisory 2024-04, Dec. 19, 2024; see §1.6). The DTI enforces against unfair practices, the SEC and BSP oversee fintech AI, and IPOPHL handles IP.
 - **Laws that apply to AI harms today:**
   - **DPA:** a lawful basis for training data, transparency, rights over automated decisions (Sec. 16(c)(6)), and PIAs.
   - **Consumer Act and RA 11967** for deceptive AI claims.
   - **RA 8293** for copyright in training data and outputs. Fair use is case by case; there is no text-and-data-mining exception. Human authorship is presumed for protection.
   - **Cyberlibel and RPC** for defamatory deepfakes.
-  - **RA 9995, Safe Spaces Act, RA 11930** for sexual deepfakes. RA 11930 covers computer-generated CSAEM [verify definition].
+  - **RA 9995, Safe Spaces Act, RA 11930** for sexual deepfakes. RA 11930 covers computer-generated CSAEM (RA 11930 Sec. 3(a)(2), (c)).
   - **RA 10175 Sec. 4(b)(3)** for identity theft.
-  - **Election rules:** COMELEC guidelines on AI and deepfakes in campaigns [verify current resolution].
+  - **Election rules:** COMELEC guidelines on AI and deepfakes in campaigns (Res. No. 11064, as amended by 11064-A) [verify: no post-2025 resolution found].
 - **Pending in the 20th Congress (as of late 2026).**
   - AI regulation and AI-in-elections bills; deepfake bills.
   - The **Digital Media Anti-False Information Act (HB 9465)** passed the House on 3rd reading on June 3, 2026 and is pending in Senate committee. Critics cite vague definitions, 6–12 year penalties and takedown powers.
@@ -426,14 +425,14 @@ Remedies for **non-consensual intimate images or deepfakes**:
   - Bans recruitment for offshore gaming, treating it as a trafficking-type offense (Sec. 9).
   - Sets up a DOLE worker-transition program (Sec. 10) and an oversight committee (Sec. 11).
   - **Penalties (Sec. 13):**
-    - First offense: **6–8 years** and a fine of **at least ₱15M**, per the lawphil text [verify; some reports read ₱300k–₱15M].
+    - First offense: **6–8 years** and a fine of **at least ₱15M**, per the lawphil text [verify: news reports ₱300k–₱15M; signed text unseen].
     - Second offense: 8 yrs 1 day–10 yrs and ₱15M–₱30M.
     - Third offense: 10 yrs 1 day–12 yrs and ₱30M–₱50M.
     - Responsible officers are liable, aliens are deported, public officials get the maximum, and **probation is unavailable**.
   - Repealed the POGO tax law, **RA 11590** (Sec. 18).
 - **Domestic online gambling.**
   - PAGCOR-licensed e-games and online casinos for local players remain legal, but under scrutiny.
-  - **E-sabong** licensing remains barred under EO 9, s. 2022 [verify].
+  - **E-sabong** operations remain suspended nationwide under EO 9, s. 2022 (Sec. 1, lawphil.net/executive/execord/eo2022/eo_9_2022.html; still enforced per 2025 PAGCOR and DICT statements).
   - Bills to ban or tightly regulate online gambling (age limits, e-wallet delinking, advertising bans) are pending. See `recent-developments.md`.
 
 ---
@@ -442,7 +441,7 @@ Remedies for **non-consensual intimate images or deepfakes**:
 | Item | Number | Source |
 |---|---|---|
 | Breach notification to NPC and data subjects | 72 hours | DPA Sec. 20(f); IRR Sec. 38; NPC Cir. 16-03 |
-| Registration trigger (IRR) | 250+ employees, or SPI of 1,000+ individuals, or risky or non-occasional processing | IRR Sec. 47 [verify Cir. 2022-04 details] |
+| Registration trigger (IRR) | 250+ employees, or SPI of 1,000+ individuals, or risky or non-occasional processing | IRR Sec. 47; NPC Cir. 2022-04 Sec. 5 (250 / 1,000 / risk triggers) |
 | Large-scale aggravation | 100+ data subjects → maximum penalty | DPA Sec. 35 |
 | DPA penalty range | 6 months–7 years; ₱100k–₱5M | DPA Secs. 25–33 |
 | Combination of DPA offenses | 3–6 yrs; ₱1M–₱5M | DPA Sec. 33 |
@@ -467,25 +466,25 @@ Remedies for **non-consensual intimate images or deepfakes**:
 | Konektadong Pinoy cybersecurity certification | Within 2 years of NTC registration | RA 12234 Sec. 9 |
 | Spectrum import permit deemed approved | 7 days | RA 12234 Sec. 10(g) |
 | Critical infrastructure cap (non-reciprocating) | 50% | RA 11659 Sec. 25 |
-| Anti-POGO (1st offense) | 6–8 yrs; ≥ ₱15M [verify] | RA 12312 Sec. 13 |
+| Anti-POGO (1st offense) | 6–8 yrs and a fine of **at least ₱15M** (statute text; some early news reports said ₱300k–₱15M, which doesn't match Sec. 13) | RA 12312 Sec. 13 |
 | POGO cessation deadline | Dec. 31, 2024 | EO 74 Sec. 2(d) |
 | Startup FIA minimum | US$100,000 | FIA Sec. 7 (RA 11647) |
 
 ## 16. Common questions
 1. **Do we always need consent to process personal data?** No. Section 12 lists six bases, including contract, legal obligation and legitimate interest. **Sensitive** data under Sec. 13 needs specific consent or a listed exception, and legitimate interest cannot be used for it.
 2. **We had a breach. When must we report?** Within **72 hours** of knowing or reasonably believing it happened, to the NPC and the affected data subjects. This applies if SPI or information enabling identity fraud was likely acquired and serious harm is likely. Concealing a breach involving SPI is a crime (DPA Secs. 20(f), 30; NPC Cir. 16-03).
-3. **Do we have to register with the NPC?** Yes, if you have 250 or more employees, process SPI of 1,000 or more people, or do risky or non-occasional processing (IRR Sec. 47). Check NPC Circular 2022-04 for current mandatory categories [verify]. Even without registration, you need a DPO and must comply with the DPA.
-4. **Pwede ko bang i-post sa Facebook ang CCTV video ng nagnakaw sa tindahan ko?** Delikado. Personal information ang mukha sa CCTV. Ang pag-post sa publiko ay iba sa layuning panseguridad at maaaring lumabag sa DPA (Secs. 11, 25, 32). Puwede rin itong maging cyberlibel kung may paninirang-puri. Mas ligtas na ibigay ang footage sa pulis o barangay at gamitin bilang ebidensya. Sundin ang NPC guidelines sa CCTV (NPC Circular 2024-02 [verify]).
-5. **Na-scam ako sa e-wallet o bangko. Ano ang gagawin ko?** I-report agad sa bangko o e-wallet para ma-trigger ang **temporary holding ng pondo nang hanggang 30 araw** at ang coordinated verification sa ilalim ng AFASA (RA 12010 Secs. 7–8). Kung hindi nila hinold ang pondo kahit dapat, sila ang mananagot (Sec. 9). Magreklamo rin sa BSP, PNP-ACG o NBI, at sa CICC (1326 [verify]). Krimen sa AFASA ang money mule at social engineering.
+3. **Do we have to register with the NPC?** Yes, if you have 250 or more employees, process SPI of 1,000 or more people, or do risky or non-occasional processing (IRR Sec. 47). Check NPC Circular 2022-04 for current mandatory categories (Sec. 5; effective Jan. 11, 2023; registration renewed yearly). Even without registration, you need a DPO and must comply with the DPA.
+4. **Pwede ko bang i-post sa Facebook ang CCTV video ng nagnakaw sa tindahan ko?** Delikado. Personal information ang mukha sa CCTV. Ang pag-post sa publiko ay iba sa layuning panseguridad at maaaring lumabag sa DPA (Secs. 11, 25, 32). Puwede rin itong maging cyberlibel kung may paninirang-puri. Mas ligtas na ibigay ang footage sa pulis o barangay at gamitin bilang ebidensya. Sundin ang NPC guidelines sa CCTV (NPC Circular 2024-02, Aug. 9, 2024).
+5. **Na-scam ako sa e-wallet o bangko. Ano ang gagawin ko?** I-report agad sa bangko o e-wallet para ma-trigger ang **temporary holding ng pondo nang hanggang 30 araw** at ang coordinated verification sa ilalim ng AFASA (RA 12010 Secs. 7–8). Kung hindi nila hinold ang pondo kahit dapat, sila ang mananagot (Sec. 9). Magreklamo rin sa BSP, PNP-ACG o NBI, at sa CICC (hotline 1326 ng Inter-Agency Response Center). Krimen sa AFASA ang money mule at social engineering.
 6. **How long do I have to file a cyberlibel complaint?** **One year from discovery** of the post by you, the authorities or their agents (*Causing v. People*, G.R. No. 258524, Decision Oct. 11, 2023; En Banc Resolution Apr. 8, 2026). The 12- or 15-year theories are rejected. Keep proof of when you discovered the post.
 7. **Nag-share lang ako ng post na mapanirang-puri. Mananagot ba ako sa cyberlibel?** Ayon sa *Disini* (2014), ang orihinal na may-akda lang ang mananagot. Hindi saklaw ang mga "simply receive the post and react to it," gaya ng nag-like, nag-comment o nag-share. Pero kung may idinagdag kang sarili mong mapanirang paratang, puwede itong ituring na bagong publikasyon. Iwasan ito.
 8. **Can my employer monitor my work email and chats?** Generally yes, for legitimate purposes, if there is a clear, disclosed policy and the monitoring is proportionate (DPA Secs. 11–12(f); *Pollo v. Constantino-David*, 2011). Secretly recording voice calls is barred by RA 4200.
 9. **Can I secretly record a phone call I'm part of?** No. RA 4200 requires the consent of all parties, even for a participant (*Ramirez v. CA*, 1995), and the recording is inadmissible. Screenshots of chats are treated differently (*Cadajas*, 2021).
-10. **Are e-signatures valid on contracts?** Yes (RA 8792 Sec. 8; Rules on Electronic Evidence Rules 5–6). But documents that must be **notarized** still need personal appearance, or remote notarization under A.M. No. 20-07-04-SC, or e-notarization rules once confirmed [verify].
+10. **Are e-signatures valid on contracts?** Yes (RA 8792 Sec. 8; Rules on Electronic Evidence Rules 5–6). But documents that must be **notarized** still need personal appearance under the 2004 Notarial Rules, or electronic notarization (in person or remote) before a commissioned electronic notary under A.M. No. 24-10-14-SC. That rule took effect in March 2025, **repealed** the 2020 remote-notarization rules (A.M. No. 20-07-04-SC), and went live nationwide on Oct. 19, 2026 (A.M. No. 24-10-14-SC, Repealing Clause; newsbytes.ph/2026/10/19/sc-rolls-out-electronic-notarization-nationwide/).
 11. **An online seller didn't deliver. What are my options?** Use the platform's redress mechanism first; it is deemed exhausted after 7 days. Then file with the DTI, which can order compliance or takedown, or go to court. The seller is primarily liable, and the platform may be subsidiarily or solidarily liable in listed cases. You have 2 years to claim damages (RA 11967 Secs. 24–28).
 12. **Does the DPA apply to a foreign app with no Philippine office?** Yes, if it processes data of Filipinos or residents and has a Philippine link, such as targeting the market or a contract made in the Philippines (DPA Sec. 6). The ITA also reaches platforms that avail of the Philippine market (RA 11967 Sec. 5).
 13. **Why did my Netflix or cloud bill go up?** Under RA 12023, 12% VAT applies to digital services consumed in the Philippines, including services from nonresident providers.
-14. **Is there an AI law?** No statute yet. EO 131 (Nov. 12, 2026) sets an AI governance framework and a coordinating National AI Council, with no private licensing. The DPA, as applied by NPC Advisory 2024-04 [verify], plus consumer, IP and criminal laws cover AI harms.
+14. **Is there an AI law?** No statute yet. EO 131 (Nov. 12, 2026) sets an AI governance framework and a coordinating National AI Council, with no private licensing. The DPA, as applied by NPC Advisory 2024-04 (Dec. 19, 2024), plus consumer, IP and criminal laws cover AI harms.
 15. **May nag-circulate na deepfake na hubad ako. Ano ang kaso?** Puwedeng kasuhan sa ilalim ng RA 9995 (voyeurism), Safe Spaces Act Sec. 12 (online sexual harassment), at cyber aggravation sa RA 10175. Kung menor de edad ang biktima, RA 11930 (OSAEC/CSAEM) ang dapat. Puwede ring magreklamo sa NPC, humingi ng writ of habeas data, at mag-request ng takedown sa platform. Wala pang hiwalay na batas sa deepfake.
 16. **Can I start an ISP without a congressional franchise now?** Yes. Under the Konektadong Pinoy Act, data transmission providers register with the NTC. You still need NTC spectrum authorization and gateway or backbone authority, and ISO cybersecurity certification within 2 years (RA 12234 Secs. 8–9, 14).
 17. **Are POGOs still allowed?** No. EO 74 ended operations by Dec. 31, 2024, and RA 12312 now bans offshore gaming outright with 6–12-year penalties and no probation.
@@ -493,12 +492,12 @@ Remedies for **non-consensual intimate images or deepfakes**:
 ## 17. Reforms, pending bills and legal gaps (as of December 2026)
 - **AI.** No statute. EO 131 is coordination-only. AI and deepfake bills are pending, but there are no binding AI risk rules, no AI incident reporting, and no provenance or watermark mandates.
 - **Disinformation.** HB 9465 (Digital Media Anti-False Information Act) passed the House and is pending in the Senate. It raises free-speech concerns: vagueness and executive takedowns, especially after *Disini* voided Sec. 19.
-- **Libel decriminalization.** It is urged in concurring opinions in *Causing* (2026) and by bills [verify bill numbers]. Cyberlibel remains criminal.
-- **DPA amendment bills** (on the NPC's powers, fines and cross-border rules) recur [verify current bill numbers]. The NPC's administrative fines rest on circulars rather than express statutory fine schedules, which invites challenges.
+- **Libel decriminalization.** It is urged in concurring opinions in *Causing* (2026) and by bills: SB 250, 476 and 810, and HB 441, 1188 and 6187 (CHR statement, Jan. 28, 2026, chr.gov.ph/chr-supports-legislative-initiatives-to-decriminalize-libel-and-cyberlibel/). Cyberlibel remains criminal.
+- **DPA amendment bills** (on the NPC's powers, fines and cross-border rules) recur [verify: 20th Congress bill numbers not found]. The NPC's administrative fines rest on circulars rather than express statutory fine schedules, which invites challenges.
 - **Cybersecurity Act.** Pending. The current framework is EO 58, s. 2024, the RA 12254 CII provisions, and RA 11659 audits.
 - **Website blocking.** There is no general power since *Disini*. Sector-specific powers exist under RA 11967, RA 12023, RA 11930 and RA 12312. There is no anti-piracy site-blocking law (corporate file §13).
 - **Online gambling law** is pending. E-wallet delinking and advertising limits rest on regulator action.
-- **Electronic notarization** status needs confirmation [verify].
+- **Electronic notarization** is now available: A.M. No. 24-10-14-SC took effect in March 2025 (published Mar. 9, 2025, effective 15 days later) and went live nationwide on Oct. 19, 2026 through SC-accredited platforms (tribune.net.ph/2025/03/10/sc-greenlights-e-notarization-approves-landmark-rules; newsbytes.ph/2026/10/19/sc-rolls-out-electronic-notarization-nationwide/).
 - **Gaps.**
   - SIM registration has not stopped spoofing or scam texts.
   - AFASA depends on BSP rules for holds.

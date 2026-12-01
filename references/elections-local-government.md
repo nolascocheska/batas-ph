@@ -71,7 +71,7 @@
 | Election period | 90 days before to 30 days after election day, unless COMELEC fixes otherwise | OEC Sec. 3 |
 | Campaign: President, VP, Senators | 90 days | RA 7166 Sec. 5(a) |
 | Campaign: House, provincial, city, municipal | 45 days | RA 7166 Sec. 5(b) |
-| Campaign: barangay | 15 days under OEC Sec. 3. Recent COMELEC calendars used a shorter BSKE period [verify per COMELEC calendar] | OEC Sec. 3 |
+| Campaign: barangay | 15 days under OEC Sec. 3. Recent COMELEC calendars used a shorter BSKE period: 10 days for the 2023 BSKE (Oct. 19–28, 2023), citing RA 6679 Sec. 7 (COMELEC Res. No. 10905, May 3, 2023) | OEC Sec. 3 |
 | Excluded days | The day before and the day of the election. COMELEC may also exclude Maundy Thursday and Good Friday | OEC Sec. 3; RA 7166 Sec. 5 |
 
 - **Who is a "candidate".** A person who files a CoC within the COMELEC deadline "shall only be considered as a candidate at the start of the campaign period". Unlawful acts applicable to candidates take effect only from that start (RA 8436 Sec. 11 as amended by RA 9369 Sec. 13).
@@ -110,7 +110,7 @@
 - **Votes for a candidate disqualified by final judgment before the election** are not counted (RA 6646 Sec. 6). If there is no final judgment by election day, the case continues and COMELEC may suspend proclamation when evidence of guilt is strong (*ibid.*). The same procedure applies to Sec. 78 petitions (RA 6646 Sec. 7).
 - **Sec. 68 is administrative.** No prior criminal conviction is needed (*Ejercito v. COMELEC*, G.R. No. 212398, Nov. 25, 2014, overspending).
 - **Nuisance candidates (OEC Sec. 69).** The CoC was filed to mock the process, to confuse voters through similar names, or with no bona fide intent to run. COMELEC may act motu proprio or on a verified petition filed by a rival for the same office within **5 days** after the last day for filing CoCs (RA 6646 Sec. 5). Votes cast for a nuisance namesake are credited to the bona fide candidate, not treated as stray (*Dela Cruz v. COMELEC*, G.R. No. 192221, Nov. 13, 2012).
-- **Substitution (OEC Sec. 77).** Only for a party's official candidate who dies, withdraws or is disqualified. The substitute must belong to and be certified by the same party. COMELEC sets cut-offs; substitution for withdrawal now ends well before election day under COMELEC rules [verify per election].
+- **Substitution (OEC Sec. 77).** Only for a party's official candidate who dies, withdraws or is disqualified. The substitute must belong to and be certified by the same party. COMELEC sets cut-offs; substitution for withdrawal now ends well before election day under COMELEC rules (2025 elections: none for withdrawal after the Oct. 8, 2024 CoC deadline, only for death or disqualification; Philstar, May 16, 2024).
   - *Talaga v. COMELEC*, G.R. No. 196804, Oct. 9, 2012: a substitute for a candidate whose CoC was actually cancelled under Sec. 78 had no valid CoC to replace.
 - **Dual citizens.** RA 9225 Sec. 5(2) requires a sworn personal renunciation at the time of filing (see the constitutional file).
 
@@ -134,7 +134,7 @@
 - **Registration.** Continuing, at the Election Officer's office. No registration within **120 days before a regular election** or **90 days before a special election** (RA 8189 Sec. 8). Biometrics are mandatory, and "no bio, no boto" was upheld (RA 10367; *Kabataan Party-List v. COMELEC*, G.R. No. 221318, Dec. 16, 2015).
 - **Deactivation (RA 8189 Sec. 27).** Grounds: a final sentence of ≥ 1 year imprisonment (restored 5 years after service); final conviction for crimes against national security, firearms or rebellion-type offenses; insanity or incompetence; **failure to vote in two successive preceding regular elections** (SK elections are not counted); exclusion by court order; loss of citizenship. Reactivation is by application, outside the 120/90-day bans.
 - **Inclusion and exclusion cases.** Filed in the MTC; appeal to the RTC (RA 8189 Secs. 33–34).
-- **Overseas voting (RA 9189 as amended by RA 10590, 2013).** Filipinos abroad, including RA 9225 dual citizens, vote for President, VP, Senators and party-list during a 30-day period at posts. RA 10590 removed the affidavit-of-intent-to-return requirement for immigrants and permanent residents. Absentee voting was upheld in *Macalintal v. COMELEC*, G.R. No. 157013, July 10, 2003. COMELEC has piloted internet voting for overseas voters (2025) [verify scope].
+- **Overseas voting (RA 9189 as amended by RA 10590, 2013).** Filipinos abroad, including RA 9225 dual citizens, vote for President, VP, Senators and party-list during a 30-day period at posts. RA 10590 removed the affidavit-of-intent-to-return requirement for immigrants and permanent residents. Absentee voting was upheld in *Macalintal v. COMELEC*, G.R. No. 157013, July 10, 2003. COMELEC first deployed internet voting (the Online Voting and Counting System) for overseas voters in 2025, at 77 of 93 posts, not as a pilot (COMELEC Res. No. 11061, Sept. 13, 2024; International IDEA, *Online Overseas Voting: Key Insights from the 2025 Philippine Midterm Elections*).
 - **AES (RA 8436 as amended by RA 9369).** Requires minimum system capabilities, source code open for review, certification by a Technical Evaluation Committee, and a random manual audit. Voters must be given a receipt, i.e. a voter-verified paper audit trail (*Bagumbayan-VNP v. COMELEC*, G.R. No. 222731, Mar. 8, 2016).
 - **No pre-proclamation cases for President, VP, Senators or House Members** on matters relating to the preparation, transmission, receipt, custody or appreciation of returns and certificates of canvass. Only manifest errors may be corrected (RA 7166 Sec. 15).
 
@@ -176,8 +176,8 @@
 | Barangay, SK | MTC/MeTC/MCTC; appeal to COMELEC | 10 days after proclamation | 10 days after proclamation (OEC Sec. 253) |
 | Municipal | RTC; appeal to COMELEC | 10 days (OEC Sec. 251) | 10 days (OEC Sec. 253) |
 | Provincial, city, regional (incl. BARMM Parliament) | COMELEC (division, then en banc) | 10 days (OEC Sec. 250) | 10 days (OEC Sec. 253) |
-| House of Representatives (incl. party-list nominees) | HRET (3 SC Justices + 6 Members; "sole judge") | 15 days after proclamation (HRET Rules) [verify current rules] | 15 days [verify] |
-| Senate | SET | 15 days [verify current SET Rules] | [verify] |
+| House of Representatives (incl. party-list nominees) | HRET (3 SC Justices + 6 Members; "sole judge") | 15 days from June 30 of the election year, or from proclamation if later (2015 HRET Rules, Rule 17, as amended 2019; hret.gov.ph/hret-rules) | Same 15-day period; citizenship may be raised at any time during tenure (Rule 18, as amended 2018) |
+| Senate | SET | 15 days [verify — SET site blocks fetch; sources conflict] | [verify — reportedly 10 days; text unread] |
 | President, VP | SC en banc as PET (Const. Art. VII, Sec. 4(7)) | 30 days after proclamation (2010 PET Rules, Rule 15) | 10 days (PET Rules, Rule 16) |
 
 - **Who may file.** A protest is filed only by a candidate for the same office. Quo warranto may be filed by any voter.
@@ -195,14 +195,14 @@
 | RA 11462 (2019) | May 2020 BSKE moved to Dec. 5, 2022 |
 | RA 11935 (2022) | Dec. 2022 BSKE moved to Oct. 30, 2023. **Declared unconstitutional** but given operative-fact effect (*Macalintal v. COMELEC*, G.R. No. 263590, June 27, 2023). The 2023 BSKE proceeded, and the incumbents' term was deemed to have ended Dec. 31, 2022 |
 | *Macalintal* guidelines (2023) | Postponement is the exception. It must rest on important, substantial or compelling reasons tied to free and safe elections, the right of suffrage, other fundamental rights, or a genuine public emergency. "Election fatigue", divisiveness or short terms do not suffice |
-| RA 12232 (approved Aug. 13, 2025) | 4-year terms; barangay officials limited to 3 consecutive terms and SK officials to 1; BSKE moved from Dec. 1, 2025 to the first Monday of Nov. 2026; assumption of office on Dec. 1 following the election; holdover. Upheld by the SC in Nov. 2025 as a *term-setting* law whose rescheduling is merely incidental, so the *Macalintal* postponement standards do not apply (Const. Art. X, Sec. 8 leaves barangay terms to Congress) [G.R. No.: verify] |
+| RA 12232 (approved Aug. 13, 2025) | 4-year terms; barangay officials limited to 3 consecutive terms and SK officials to 1; BSKE moved from Dec. 1, 2025 to the first Monday of Nov. 2026; assumption of office on Dec. 1 following the election; holdover. Upheld by the SC in Nov. 2025 as a *term-setting* law whose rescheduling is merely incidental, so the *Macalintal* postponement standards do not apply (Const. Art. X, Sec. 8 leaves barangay terms to Congress) (*Macalintal v. Senate*, G.R. Nos. E-02002, E-02010, E-02142 & E-02276, Nov. 11, 2025) |
 | **RA 12326 (approved Sept. 24, 2026; effective upon publication)** | Amends RA 12232. **5-year term** for barangay and SK officials. **Barangay officials: max 2 consecutive terms; SK: 1 term.** Voluntary renunciation is not an interruption. **Next BSKE: second Monday of November 2028 (Nov. 13, 2028), then every 5 years.** Incumbents are "regarded as having completed one (1) term". Those serving their last term under the new 2-term rule are ineligible for the same post in Nov. 2028. SK vacancies (except chair) are filled by appointment by the city or municipal mayor; the chair is filled by succession. Unexpended BSKE funds go to 2028 NLE preparations |
-| SC on RA 12326 | Upheld Oct. 14, 2026 (reported 9-5-1; ponente Zalameda; dissents including Caguioa and Kho) in *Macalintal v. Office of the President* [G.R. No. reported as E-08557: verify]. Held to be a term-fixing law, not a postponement law, and the incumbents are holdovers, not legislative appointees. A motion for partial reconsideration was filed Nov. 10, 2026 and is **pending as of December 2026** [verify] |
+| SC on RA 12326 | Upheld Oct. 14, 2026 (reported 9-5-1; ponente Zalameda; dissents including Caguioa and Kho) in *Macalintal v. Office of the President* (G.R. No. E-08557, Oct. 14, 2026; SC press release, Nov. 6, 2026). Held to be a term-fixing law, not a postponement law, and the incumbents are holdovers, not legislative appointees. A motion for partial reconsideration was filed Nov. 10, 2026 and is **pending as of December 2026** (filing: Daily Tribune, Nov. 11, 2026; no resolution reported as of Dec. 1, 2026) |
 
 **Current position (as of December 2026)**
 - Barangay and SK officials elected Oct. 30, 2023 hold over until their successors, elected Nov. 13, 2028, assume office on Dec. 1, 2028. Assumption is set by RA 12232 Sec. 3, which RA 12326 did not amend.
 - Officials elected in 2028 will serve 5 years, until the 2033 BSKE (second Monday of Nov. 2033).
-- COMELEC implementing rules govern the counting of terms [verify how the transitory provision counts pre-2023 terms].
+- COMELEC implementing rules govern the counting of terms [verify how the transitory provision counts pre-2023 terms — no COMELEC IRR found yet].
 
 **SK (RA 10742 as amended by RA 11768)**
 - Katipunan ng Kabataan: residents aged 15–30.
@@ -215,9 +215,9 @@
 - **BARMM first parliamentary elections:**
   - RA 11593 (2021) reset the elections to 2025.
   - RA 12123 (Feb. 2025) set **Oct. 13, 2025**.
-  - The SC voided Bangsamoro districting laws BAA 77 (the redistribution after Sulu's exclusion) and BAA 58 (the original districting), held that no election can be held without a valid districting law, and ordered the elections reset (*Ali v. Bangsamoro Transition Authority*, G.R. Nos. E-02219 & E-02235, Sept. 30, 2025; MR denied Apr. 8, 2026 per reports [verify]).
+  - The SC voided Bangsamoro districting laws BAA 77 (the redistribution after Sulu's exclusion) and BAA 58 (the original districting), held that no election can be held without a valid districting law, and ordered the elections reset (*Ali v. Bangsamoro Transition Authority*, G.R. Nos. E-02219 & E-02235, Sept. 30, 2025; on Apr. 8, 2026 the Court denied the petitioners' partial MR with finality and partly granted the BTA's, only to confirm that Congress fixes the election date (Resolution, G.R. Nos. E-02219 & E-02235, Apr. 8, 2026)).
   - **RA 12317 (Mar. 2026)** set the **second Monday of September 2026 (Sept. 14, 2026)**. Members' terms run from noon of Oct. 30, 2026 to noon of June 30, 2031. Regular elections are synchronized with the NLE from **May 2031**, every 3 years. The BTA holds over until successors qualify.
-  - The election was **held Sept. 14, 2026**. All 80 seats were proclaimed by COMELEC, and reports describe a hung parliament with no party reaching 41 seats [verify final tallies]. The regular Parliament convened Oct. 30, 2026. Chief Minister selection and results: `references/recent-developments.md`.
+  - The election was **held Sept. 14, 2026**. All 80 seats were proclaimed by COMELEC, and reports describe a hung parliament with no party reaching 41 seats (party and district seats: BFP 33, UBJP 22, BARMM Grand Coalition 8, others 9; GMA News, Sept. 17, 2026; Al Jazeera, Sept. 15, 2026). The regular Parliament convened Oct. 30, 2026. Chief Minister selection and results: `references/recent-developments.md`.
 
 ## 12. LGC architecture and LGU creation
 
@@ -311,7 +311,7 @@
 
 | Office | Minimum age |
 |---|---|
-| Governor, vice-governor, SP member, HUC mayor, HUC vice-mayor, HUC sangguniang panlungsod member | 23 per the official text and long COMELEC practice. Lawphil's HTML of Sec. 39(b) reads "21" [verify against the Official Gazette] |
+| Governor, vice-governor, SP member, HUC mayor, HUC vice-mayor, HUC sangguniang panlungsod member | 23 per the official text and long COMELEC practice. Lawphil's HTML of Sec. 39(b) reads "21", a transcription error (SC E-Library text of Sec. 39(b): "twenty-three (23)", https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/53542) |
 | ICC, component city and municipal mayor and vice-mayor | 21 |
 | Sangguniang panlungsod/bayan member | 18 |
 | Punong barangay, sangguniang barangay member | 18 |
@@ -365,7 +365,7 @@
 |---|---|---|---|
 | Province, HUC, ICC, component city elective officials | Office of the President | President (province, HUC, ICC officials) or governor (component city officials) | OP decision is final (Sec. 67) |
 | Municipal elective officials | Sangguniang panlalawigan | Governor | To the OP within 30 days |
-| Barangay elective officials | Sangguniang panlungsod/bayan (final and executory under Sec. 61(c)) | Mayor | No administrative appeal; judicial review only, e.g. Rule 65 certiorari [verify proper mode] |
+| Barangay elective officials | Sangguniang panlungsod/bayan (final and executory under Sec. 61(c)) | Mayor | Appeal within 30 days to the SP (SB and component-city decisions) or the OP (HUC/ICC decisions). "Final and executory" means immediately executory, so Rule 65 does not lie while an appeal is available (LGC Secs. 67–68; *Don v. Lacsa*, G.R. No. 170810, Aug. 7, 2007) |
 
 - **Preventive suspension (Sec. 63).** Allowed only after issues are joined, when evidence of guilt is strong, and, given the gravity of the offense, continuance in office could influence witnesses or threaten records. **Max 60 days per suspension**, and max **90 days within a single year** on grounds existing and known at the first suspension. The case must end within 120 days of notice. No pay during suspension; back pay if exonerated (Sec. 64). **No investigation or preventive suspension within 90 days before a local election**; an existing suspension lifts automatically when that period starts (Sec. 62(c)).
 - **Penalties (Sec. 66).** Suspension: max **6 months per offense**, never beyond the unexpired term, and no bar to candidacy. **Removal:** only "by order of the proper court" (Sec. 60, last paragraph); the OP and sanggunians cannot remove (*Pablico v. Villapando*, G.R. No. 147870, July 31, 2002). Removal bars candidacy for any elective post (Sec. 66(c); Sec. 40(b)).
@@ -401,7 +401,7 @@
 
 | Feature | Rule | BOL source |
 |---|---|---|
-| Territory | Former ARMM provinces that voted yes, Cotabato City, and 63 barangays of Cotabato province (now organized as municipalities by Bangsamoro law [verify]). **Sulu is excluded** because it rejected the BOL | Art. III; *Province of Sulu v. Medialdea*, G.R. No. 242255, Sept. 9, 2024 (BOL constitutional) |
+| Territory | Former ARMM provinces that voted yes, Cotabato City, and 63 barangays of Cotabato province (now organized as eight municipalities by Bangsamoro Autonomy Act Nos. 41–48, ratified in the Apr. 13, 2024 plebiscite; Philstar, Apr. 15, 2024). **Sulu is excluded** because it rejected the BOL | Art. III; *Province of Sulu v. Medialdea*, G.R. No. 242255, Sept. 9, 2024 (BOL constitutional) |
 | Government | Parliamentary. 80-member Parliament: **50% party representatives** (proportional representation, closed lists of up to 40), **≤ 40% single-member districts**, **≥ 10% reserved and sectoral** seats (≥ 8, including non-Moro IPs, settlers, women, youth, traditional leaders, Ulama) | Art. VII, Secs. 6–7 |
 | Term | 3 years; max 3 consecutive terms; dissolution is not an interruption | Art. VII, Sec. 11 |
 | Executive | Chief Minister elected by a **majority of all Parliament members**. Wali is ceremonial. A 2/3 vote of no confidence leads to dissolution and a new election within 120 days | Art. VII, Secs. 4, 36 |
@@ -416,7 +416,7 @@
 **Cordillera.**
 - Art. X, Sec. 15 authorizes a Cordillera autonomous region. Two organic acts were rejected in plebiscites: RA 6766 in 1990, where only Ifugao voted yes (a lone province cannot form a region, *Ordillo v. COMELEC*), and RA 8438 in 1998.
 - 18th Congress: the House passed HB 7778 on 3rd reading in May 2022; the Senate did not act.
-- 20th Congress: **HB 6981** (Cordillera Autonomous Region) is pending. Advocacy groups contest its proviso allowing two or more provinces or cities that vote yes to form the region (as of Oct. 2026) [verify committee/plenary status].
+- 20th Congress: **HB 6981** (Cordillera Autonomous Region) is pending. Advocacy groups contest its proviso allowing two or more provinces or cities that vote yes to form the region (as of Oct. 2026; filed Dec. 18, 2025, Daily Tribune, Oct. 13, 2026) [verify committee/plenary status — not reported].
 - The administrative Cordillera Administrative Region (EO 220, 1987) continues.
 
 ## 23. Key numbers
@@ -470,7 +470,7 @@
 11. **Who handles election protests for a city mayor?** COMELEC (a division first), within 10 days after proclamation (OEC Sec. 250). A municipal mayor's protest goes to the RTC, and a barangay official's to the MTC.
 12. **Can I file a case against my neighbor directly in court?** Usually not, if you both live in the same city or municipality and the dispute is within the Lupon's authority. Barangay conciliation is a precondition (LGC Sec. 412). Exceptions include detention, urgent provisional remedies, and claims about to prescribe.
 13. **Kailan ang susunod na barangay at SK elections, at ilang taon ang termino?** Sa **Nobyembre 13, 2028** (ikalawang Lunes ng Nobyembre), at **limang (5) taon** na ang termino. Ang mga nakaupo ngayon ay mananatili hanggang Disyembre 1, 2028, kapag naupo na ang mga bagong halal (RA 12232 Sec. 3; RA 12326). Kinatigan ito ng Korte Suprema noong Oktubre 14, 2026; may nakabinbing motion for partial reconsideration (as of December 2026).
-14. **Pwede pa bang tumakbo ulit si Kapitan sa 2028?** Depende sa bilang ng sunod-sunod niyang termino. Sa RA 12326, hanggang **dalawang (2) magkasunod na termino** na lang ang barangay officials, at ang kasalukuyang termino ay ituturing na isang (1) termino. Kung ito ang huling termino niya ayon sa bagong 2-term limit, hindi na siya puwedeng tumakbo sa parehong posisyon sa Nobyembre 2028 (RA 12326 Secs. 1, 5). Ang eksaktong pagbilang ng mga terminong bago ang 2023 ay nakadepende sa IRR ng COMELEC [verify]. SK officials: isang (1) termino lang.
+14. **Pwede pa bang tumakbo ulit si Kapitan sa 2028?** Depende sa bilang ng sunod-sunod niyang termino. Sa RA 12326, hanggang **dalawang (2) magkasunod na termino** na lang ang barangay officials, at ang kasalukuyang termino ay ituturing na isang (1) termino. Kung ito ang huling termino niya ayon sa bagong 2-term limit, hindi na siya puwedeng tumakbo sa parehong posisyon sa Nobyembre 2028 (RA 12326 Secs. 1, 5). Ang eksaktong pagbilang ng mga terminong bago ang 2023 ay nakadepende sa IRR ng COMELEC [verify — no COMELEC IRR found yet]. SK officials: isang (1) termino lang.
 15. **Puwede bang i-recall ang mayor namin ngayong isang taon na lang bago ang eleksyon?** Hindi. Bawal ang recall sa loob ng isang (1) taon bago ang regular local election, at sa loob ng isang taon mula nang maupo ang opisyal. Isang beses lang din ito puwede sa bawat termino (LGC Sec. 74). Kailangan ng petisyon ng 10–25% ng mga botante, depende sa laki ng LGU (RA 9244).
 16. **Kailangan bang dumaan muna sa barangay bago magsampa ng kaso sa korte?** Oo, kung pareho kayong nakatira sa iisang lungsod o munisipyo at hindi kasama sa exceptions (halimbawa, krimeng may parusang higit 1 taon o multang higit P5,000, o kung gobyerno ang isang partido) (LGC Secs. 408, 412). Kapag walang Certificate to File Action, puwedeng ma-dismiss ang kaso for prematurity.
 17. **Is the BARMM now run by an elected parliament?** Yes. The first 80-member Parliament was elected Sept. 14, 2026 and took office Oct. 30, 2026 (RA 12317). Regular elections synchronize with the national elections from May 2031. For the Chief Minister and coalition outcome, see `references/recent-developments.md`.
@@ -479,13 +479,13 @@
 
 | Item | Status (as of December 2026) | Notes |
 |---|---|---|
-| Anti-political dynasty enabling law (Const. Art. II, Sec. 26) | **Not enacted.** House passed HB 8389 on June 3, 2026 (spouses and relatives to the 2nd degree; withdrawal or draw-lots mechanism). The Senate version (committee report Feb. 2026; also bars successive holding) was pending 2nd reading as of Sept. 2026 [verify]. **SC mandamus (decided Aug. 2026, announced Sept. 16, 2026):** Congress has a mandatory duty to enact the law "at the earliest opportunity"; 39 years of inaction is grave abuse; COMELEC cannot disqualify dynasty candidates without a law [G.R. Nos.: verify] | Only the SK has a statutory ban (RA 10742 Sec. 10). Until a law is enacted, no one is disqualified on dynasty grounds (*Pamatong*, 2004; 2026 ruling) |
-| Premature-campaigning gap | *Penera* leaves pre-campaign spending and "epal" ads largely unregulated; bills to penalize early campaigning and to move CoC filing closer to the campaign recur [verify current bill numbers] | — |
-| Party-list reform | Proposals to tighten *Atong Paglaum* (nominee qualifications, bar on dynasties and big business) [verify] | Requires amending RA 7941 |
+| Anti-political dynasty enabling law (Const. Art. II, Sec. 26) | **Not enacted.** House passed HB 8389 on June 3, 2026 (spouses and relatives to the 2nd degree; withdrawal or draw-lots mechanism). The Senate version (committee report Feb. 2026; also bars successive holding) was pending 2nd reading as of Sept. 2026 [verify — latest report found: June 2026]. **SC mandamus (decided Aug. 2026, announced Sept. 16, 2026):** Congress has a mandatory duty to enact the law "at the earliest opportunity"; 39 years of inaction is grave abuse; COMELEC cannot disqualify dynasty candidates without a law (*Kapatiran Party v. Congress*, G.R. Nos. 263934, 272370, 277747 & 279201, Aug. 26, 2026) | Only the SK has a statutory ban (RA 10742 Sec. 10). Until a law is enacted, no one is disqualified on dynasty grounds (*Pamatong*, 2004; 2026 ruling) |
+| Premature-campaigning gap | *Penera* leaves pre-campaign spending and "epal" ads largely unregulated; bills to penalize early campaigning and to move CoC filing closer to the campaign recur (e.g. HB 1121, 20th Congress, filed July 2, 2025: candidacy starts at CoC filing; https://docs.congress.hrep.online/legisdocs/basic_20/HB01121.pdf) [verify CoC-timing bill numbers — none found] | — |
+| Party-list reform | Proposals to tighten *Atong Paglaum* (nominee qualifications, bar on dynasties and big business) (e.g. HB 9906, New Party-list System Act, filed June 22, 2026 by Speaker Dy: bars relatives of sitting legislators to the 2nd degree and government contractors; Philstar, June 23, 2026) | Requires amending RA 7941 |
 | BSKE frequency | Repeated postponements and term extensions (2016, 2018, 2020→2022, 2022→2023, 2025→2026, 2026→2028). RA 12326 is upheld but under reconsideration | *Macalintal* (2023) standards apply only to "postponement" laws, per the 2025–2026 rulings |
 | BARMM | First Parliament seated Oct. 30, 2026. Open issues: Sulu's block-grant share and status; Special Geographic Area; normalization and decommissioning | `references/recent-developments.md` |
-| Cordillera autonomy | HB 6981 pending (20th Congress) [verify] | Requires a plebiscite; *Ordillo* bars a single-province region |
-| LGC amendments | Long-pending LGC revision bills (e.g. raising the NTA share, revisiting term limits and the barangay system) [verify] | — |
+| Cordillera autonomy | HB 6981 pending (20th Congress) (Daily Tribune, Oct. 13, 2026) | Requires a plebiscite; *Ordillo* bars a single-province region |
+| LGC amendments | Long-pending LGC revision bills (e.g. raising the NTA share, revisiting term limits and the barangay system) [verify — only piecemeal 20th-Congress amendments found] | — |
 | Fiscal equalization post-devolution | EO 103 directs a study and a recommendation to Congress for a fiscal equalization grant after FY 2028 | — |
 | Charter change | See `references/constitutional-administrative-law.md` §16 | — |
 
