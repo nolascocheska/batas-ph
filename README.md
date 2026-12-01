@@ -90,9 +90,20 @@ Update `references/recent-developments.md` when big things happen (new laws, maj
 - **Sources.** Index data comes from the [Lawphil Project](https://lawphil.net) of the Arellano Law Foundation and the [Supreme Court E-Library](https://elibrary.judiciary.gov.ph), both credited and linked. Historical charters (1897, 1898, 1902, 1916, 1934) are Wikisource transcriptions, marked as such. The official Filipino text of the 1987 Constitution comes from the [Official Gazette](https://www.officialgazette.gov.ph). Philippine statutes, decisions and official issuances are not subject to copyright (RA 8293, Sec. 176). The guides were written for this skill and cite their sources.
 - **Accuracy.** Each reference file states its "as of" date. Items marked `[verify]` or `[unverified]` should be checked before relying on them. The scripts warn when a source page looks mislabeled.
 
+## Found a mistake? Help fix it
+
+Laws change, and sources sometimes get things wrong. If you spot a wrong section number, an outdated or repealed rule, a missing law or a broken script, please report it so it can be corrected for everyone. No coding needed: just fill in a short form.
+
+- [Report wrong or outdated legal information](https://github.com/nolascocheska/batas-ph/issues/new?template=wrong-or-outdated.yml)
+- [Report a missing law, issuance or decision](https://github.com/nolascocheska/batas-ph/issues/new?template=missing-law.yml)
+- [Report a script or skill bug](https://github.com/nolascocheska/batas-ph/issues/new?template=bug.yml)
+- [See open issues](https://github.com/nolascocheska/batas-ph/issues)
+
+Want to fix it yourself? Pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## Credits
 
-Created and maintained by **[@nolascocheska](https://github.com/nolascocheska)**. If you use, share or build on Batas PH, please credit @nolascocheska and link back to this repository.
+Created and maintained by **[@nolascocheska](https://github.com/nolascocheska)**. If you use, share or build on Batas PH, please credit @nolascocheska and link back to this repository. Contributors who report or fix errors are credited in the issue tracker and the repository's history.
 
 Legal texts and index data come from these sources, with thanks:
 - [Lawphil Project](https://lawphil.net), Arellano Law Foundation: statutes, issuances and jurisprudence

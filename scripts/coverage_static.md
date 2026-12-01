@@ -52,6 +52,8 @@ The guides mark unconfirmed facts with `[verify]` or `[unverified]`, and facts c
 
 ## How to help make it more complete
 
+Found an error or a missing item? [Report it](https://github.com/nolascocheska/batas-ph/issues/new/choose) (no coding needed), or see [CONTRIBUTING.md](CONTRIBUTING.md).
+
 1. **The five missing Acts and PD 1978:** check the printed *Public Laws* / Official Gazette volumes at the UP Law Library, the National Library or the Senate library.
 2. **Bills:** with a browser, compile 20th Congress bill lists for the topics you care about from senate.gov.ph and congress.gov.ph.
 3. **Agency rules after 2019:** pick priority agencies (BIR, SEC, BSP, DOLE…) and build indexes from their issuance pages, using a browser where scripts are blocked.

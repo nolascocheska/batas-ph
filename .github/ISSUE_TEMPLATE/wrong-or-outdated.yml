@@ -1,0 +1,42 @@
+name: Wrong or outdated legal information
+description: A wrong section number, a repealed or amended law, a wrong date or penalty, or a guide that says something the law doesn't.
+title: "[Correction] "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping keep Batas PH accurate. Please point to an **official source** (Official Gazette, SC E-Library, Lawphil, the law or decision itself) so the fix can be checked.
+        This tracker is for errors in the skill. It can't give legal advice; for help with your own case, contact the Public Attorney's Office (PAO) or IBP legal aid.
+  - type: input
+    id: where
+    attributes:
+      label: Where is the error?
+      description: The guide file, search result or note, e.g. references/labor-law.md, or "search.py result for RA 11058".
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What does it say now?
+      description: Quote the wrong part.
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: What should it say?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source link
+      description: A link to the law, issuance or decision that shows the correct information.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
+      description: E.g. the amending law, the date it took effect, or a case that interprets it.

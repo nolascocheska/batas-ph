@@ -1,0 +1,42 @@
+name: Missing law, issuance or decision
+description: A law, decree, executive order, agency rule, ordinance or decision that the indexes don't have.
+title: "[Missing] "
+labels: ["missing"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        COVERAGE.md lists the known gaps and why each one exists. If you found a source for one of them, or something else that's missing, please share it here.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of document?
+      options:
+        - Republic Act / Act / Commonwealth Act / Batas Pambansa
+        - Presidential Decree / Letter of Instruction
+        - Executive order / proclamation / other executive issuance
+        - Agency rule, circular or IRR
+        - Supreme Court or other court decision
+        - Bill in Congress
+        - Bangsamoro law or bill
+        - Local ordinance
+        - Treaty or international document
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: number
+    attributes:
+      label: Number, title and date
+      description: E.g. "Act No. 2620, 1916" or "BIR RR 3-2025".
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Where can it be found?
+      description: A link, or the library or archive that holds it.
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?

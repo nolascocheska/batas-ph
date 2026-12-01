@@ -150,7 +150,8 @@ def main():
              "the research method the AI follows. The searchable indexes of 138,000+ laws, issuances, agency rules and decisions, "
              f"and the tools that fetch full official texts, live on GitHub: {REPO}", "",
              "> Not legal advice. Each note states its \"as of\" date. Items marked `[verify]` need checking. "
-             "See [[Coverage and Known Gaps]].", ""]
+             "See [[Coverage and Known Gaps]].",
+             f"> Found a mistake? Report it so it can be corrected: {REPO}/issues/new/choose", ""]
     for title, slugs in GUIDE_GROUPS:
         lines.append(f"## {title}")
         for s in slugs:
@@ -166,7 +167,8 @@ def main():
     lines += [f"- [[{names[f]}]]" for f in consts] + [""]
     lines += ["## About", "- [[How the Batas PH Skill Works]]: the AI's research playbook",
               "- [[About Batas PH]]: installing the skill", "- [[Coverage and Known Gaps]]",
-              f"- Created by [{AUTHOR}]({AUTHOR_URL}) · {REPO}", ""]
+              f"- Created by [{AUTHOR}]({AUTHOR_URL}) · {REPO}",
+              f"- Report an error or contribute: {REPO}/issues/new/choose", ""]
     with open(os.path.join(vault, "Batas PH - Start Here.md"), "w", encoding="utf-8") as f:
         f.write("\n".join(lines))
 

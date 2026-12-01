@@ -1,0 +1,31 @@
+name: Script or skill bug
+description: search.py, fetch.py or another script fails or returns the wrong result, or the AI skill misbehaves.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: command
+    attributes:
+      label: What did you run or ask?
+      description: The command, or the question you asked the AI.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+      description: Paste the error or the wrong result.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Your setup
+      description: OS, Python version, and which AI app (e.g. macOS 15, Python 3.12, Claude Code).
