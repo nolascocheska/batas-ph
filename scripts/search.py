@@ -13,7 +13,12 @@ Examples:
     python3 scripts/search.py comelec resolution 2025 --type other
 
 Every word must appear (AND). Use "a|b" inside one word for OR, e.g. "tax|taxation".
-Types: name ra act ca bp pd eo ao mo mc proc go juris other (comma-separated). Default: all.
+Types (comma-separated; default all):
+  name ra act ca bp pd loi loim eo ao mo mc proc go juris scrules nar const other
+  loi/loim = Letters of Instruction / of Implementation; scrules = SC rules (A.M.s) from the E-Library;
+  nar = National Administrative Register (agency rules 1941-2019: BIR, SEC, POEA, DOLE...);
+  const = constitutions + 1934-35 ConCon and 1986 ConCom records. Rows from the Supreme Court
+  E-Library are tagged [E-Lib].
 "name" is a curated table of popular/short/Filipino names ("Data Privacy Act", "Batas Kasambahay",
 "Bawal Bastos Law") mapped to official numbers; those matches are listed first.
 Otherwise results are newest first. Standard library only.
@@ -27,13 +32,42 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 INDEX = os.path.join(os.path.dirname(HERE), "data", "indexes")
 
+# Lawphil files first, then the Supreme Court E-Library equivalents (elib-*). A document present in
+# both is shown once (the Lawphil row), so the E-Library mainly fills gaps.
 FILES = {
-    "ra": "republic-acts.tsv", "act": "acts.tsv", "ca": "commonwealth-acts.tsv",
-    "bp": "batas-pambansa.tsv", "pd": "presidential-decrees.tsv", "eo": "executive-orders.tsv",
-    "ao": "administrative-orders.tsv", "mo": "memorandum-orders.tsv", "mc": "memorandum-circulars.tsv",
-    "proc": "proclamations.tsv", "go": "general-orders.tsv", "juris": "jurisprudence-*.tsv",
-    "other": "lawphil-other.tsv", "name": "popular-names.tsv",
+    "name": ["popular-names.tsv"],
+    "ra": ["republic-acts.tsv", "elib-republic-acts.tsv"],
+    "act": ["acts.tsv", "elib-acts.tsv"],
+    "ca": ["commonwealth-acts.tsv", "elib-commonwealth-acts.tsv"],
+    "bp": ["batas-pambansa.tsv", "elib-batas-pambansa.tsv"],
+    "pd": ["presidential-decrees.tsv", "elib-presidential-decrees.tsv"],
+    "loi": ["elib-letters-of-instruction.tsv"],
+    "loim": ["elib-letters-of-implementation.tsv"],
+    "eo": ["executive-orders.tsv", "elib-executive-orders.tsv"],
+    "ao": ["administrative-orders.tsv", "elib-administrative-orders.tsv"],
+    "mo": ["memorandum-orders.tsv", "elib-memorandum-orders.tsv"],
+    "mc": ["memorandum-circulars.tsv", "elib-memorandum-circulars.tsv"],
+    "proc": ["proclamations.tsv", "elib-proclamations.tsv"],
+    "go": ["general-orders.tsv", "elib-general-orders.tsv"],
+    "juris": ["jurisprudence-*.tsv", "elib-sc-decisions.tsv"],
+    "scrules": ["elib-rules-of-court.tsv"],
+    "nar": ["elib-national-administrative-register.tsv"],
+    "const": ["elib-constitutions.tsv", "elib-concon-1934.tsv", "elib-concom-1986.tsv",
+              "elib-draft-constitution-1986.tsv"],
+    "other": ["lawphil-other.tsv"],
 }
+TAIL = re.compile(r"(\d+(?:\s*-\s*[A-Za-z0-9]+)?)\s*$")
+
+
+def dedupe_key(t, number, date):
+    if t in ("name", "other", "nar", "const", "scrules"):
+        return None
+    if t == "juris":
+        m = re.search(r"(\d{3,6})", number)
+    else:
+        m = TAIL.search(number)
+    return (t, re.sub(r"\s", "", m.group(1)).lower(), date[:4]) if m else None
+
 
 # Filipino -> English expansion so a Tagalog query still hits English-titled records.
 FIL = {
@@ -94,42 +128,51 @@ def main():
     rxs = [re.compile(expand(t), re.I) for t in a.terms]
     numrx = re.compile(rf"(?<![\d-]){re.escape(a.number.strip())}(?![\d])", re.I) if a.number else None
 
-    hits = []
+    hits, seen = [], set()
     for t in types:
-        for fn in sorted(glob.glob(os.path.join(INDEX, FILES[t]))):
-            with open(fn, encoding="utf-8") as f:
-                header = next(f).rstrip("\n").split("\t")
-                other = header[0] == "section"
-                names = header[0] == "name"
-                for line in f:
-                    c = line.rstrip("\n").split("\t")
-                    if names:  # name, number, aliases
-                        c += [""] * (3 - len(c))
-                        number, date, title, extra, url, pdf = c[1], "", c[0], c[2], "", ""
-                        hay = " ".join(c[:3])
-                    elif other:  # section, title, date, detail, url
-                        number, date, title, extra, url, pdf = c[1], c[2], c[3], c[0], c[4], ""
-                        hay = " ".join(c[:4])
-                    else:      # number, date, title, extra, url, pdf
-                        c += [""] * (6 - len(c))
-                        number, date, title, extra, url, pdf = c[:6]
-                        hay = f"{number} {title} {extra}"
-                    if numrx and not numrx.search(number):
-                        continue
-                    if rxs and not all(r.search(hay) for r in rxs):
-                        continue
-                    y = re.search(r"(\d{4})", date)
-                    y = int(y.group(1)) if y else None
-                    if a.yfrom and (not y or y < a.yfrom):
-                        continue
-                    if a.yto and (not y or y > a.yto):
-                        continue
-                    hits.append((date, t, number, title, extra, url or pdf))
+        for pattern in FILES[t]:
+            for fn in sorted(glob.glob(os.path.join(INDEX, pattern))):
+                elib = os.path.basename(fn).startswith("elib-")
+                with open(fn, encoding="utf-8") as f:
+                    header = next(f).rstrip("\n").split("\t")
+                    other = header[0] == "section"
+                    names = header[0] == "name"
+                    for line in f:
+                        c = line.rstrip("\n").split("\t")
+                        if names:  # name, number, aliases
+                            c += [""] * (3 - len(c))
+                            number, date, title, extra, url, pdf = c[1], "", c[0], c[2], "", ""
+                            hay = " ".join(c[:3])
+                        elif other:  # section, title, date, detail, url
+                            number, date, title, extra, url, pdf = c[1], c[2], c[3], c[0], c[4], ""
+                            hay = " ".join(c[:4])
+                        else:      # number, date, title, extra, url, pdf
+                            c += [""] * (6 - len(c))
+                            number, date, title, extra, url, pdf = c[:6]
+                            hay = f"{number} {title} {extra}"
+                        if numrx and not numrx.search(number):
+                            continue
+                        if rxs and not all(r.search(hay) for r in rxs):
+                            continue
+                        y = re.search(r"(\d{4})", date)
+                        y = int(y.group(1)) if y else None
+                        if a.yfrom and (not y or y < a.yfrom):
+                            continue
+                        if a.yto and (not y or y > a.yto):
+                            continue
+                        k = dedupe_key(t, number, date)
+                        if k is not None:
+                            if k in seen:
+                                continue
+                            seen.add(k)
+                        if elib:
+                            extra = (extra + " " if extra else "") + "E-Lib"
+                        hits.append((date, t, number, title, extra, url or pdf))
 
     hits.sort(key=lambda h: (h[1] == "name", h[0]), reverse=True)
     print(f"{len(hits)} match(es){' - showing ' + str(a.limit) if len(hits) > a.limit else ''}")
     for date, t, number, title, extra, url in hits[: a.limit]:
-        tag = f" [{extra}]" if t in ("juris", "other", "name") and extra else ""
+        tag = f" [{extra}]" if extra and (t in ("juris", "other", "name", "nar") or "E-Lib" in extra) else ""
         print(f"{t:5} | {number} | {date} | {title[:160]}{tag}")
         if a.urls:
             print(f"        {url}")

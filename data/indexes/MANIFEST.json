@@ -112,5 +112,185 @@
     },
     "built": "2026-12-01",
     "note": "Coverage is whatever Lawphil has posted; e.g. COMELEC resolutions run only to May 2025."
+  },
+  "elib-constitutions": {
+    "label": "Constitutions (E-Library)",
+    "records": 6,
+    "source_total": null,
+    "months_listed": 6,
+    "latest_date": "1987-02-02",
+    "source": "elibrary.judiciary.gov.ph",
+    "built": "2026-12-01"
+  },
+  "elib-letters-of-implementation": {
+    "label": "Letters of Implementation (1973-1985)",
+    "records": 137,
+    "source_total": null,
+    "months_listed": 51,
+    "latest_date": "1985-11-20",
+    "source": "elibrary.judiciary.gov.ph",
+    "built": "2026-12-01"
+  },
+  "elib-rules-of-court": {
+    "label": "Rules of Court (E-Library)",
+    "records": 30,
+    "source_total": null,
+    "months_listed": 0,
+    "latest_date": "2026-08-26",
+    "source": "elibrary.judiciary.gov.ph",
+    "built": "2026-12-01"
+  },
+  "elib-presidential-decrees": {
+    "label": "Presidential Decrees (E-Library)",
+    "records": 2086,
+    "source_total": null,
+    "months_listed": 136,
+    "latest_date": "1986-02-20",
+    "source": "elibrary.judiciary.gov.ph",
+    "built": "2026-12-01"
+  },
+  "elib-letters-of-instruction": {
+    "label": "Letters of Instruction (martial-law era and after)",
+    "records": 1453,
+    "source_total": null,
+    "months_listed": 165,
+    "latest_date": "2008-05-16",
+    "source": "elibrary.judiciary.gov.ph",
+    "built": "2026-12-01"
+  },
+  "elib-batas-pambansa": {
+    "label": "Batas Pambansa (E-Library)",
+    "records": 890,
+    "source_total": null,
+    "months_listed": 55,
+    "latest_date": "1985-12-03",
+    "source": "elibrary.judiciary.gov.ph",
+    "built": "2026-12-01"
+  },
+  "elib-commonwealth-acts": {
+    "label": "Commonwealth Acts (E-Library)",
+    "records": 733,
+    "source_total": null,
+    "months_listed": 42,
+    "latest_date": "1946-07-03",
+    "source": "elibrary.judiciary.gov.ph",
+    "built": "2026-12-01"
+  },
+  "elib-general-orders": {
+    "label": "General Orders (E-Library)",
+    "records": 86,
+    "source_total": null,
+    "months_listed": 45,
+    "latest_date": "2017-05-30",
+    "source": "elibrary.judiciary.gov.ph",
+    "built": "2026-12-01"
+  },
+  "elib-concon-1934": {
+    "label": "Records of the 1934-35 Constitutional Convention",
+    "records": 169,
+    "source_total": null,
+    "months_listed": 8,
+    "latest_date": "1935-02-09",
+    "source": "elibrary.judiciary.gov.ph",
+    "built": "2026-12-01"
+  },
+  "elib-concom-1986": {
+    "label": "Records of the 1986 Constitutional Commission",
+    "records": 221,
+    "source_total": null,
+    "months_listed": 5,
+    "latest_date": "1986-10-15",
+    "source": "elibrary.judiciary.gov.ph",
+    "built": "2026-12-01"
+  },
+  "elib-draft-constitution-1986": {
+    "label": "1986 Draft Constitution",
+    "records": 18,
+    "source_total": null,
+    "months_listed": 1,
+    "latest_date": "1986-10-15",
+    "source": "elibrary.judiciary.gov.ph",
+    "built": "2026-12-01"
+  },
+  "elib-acts": {
+    "label": "Acts 1900-1935 (E-Library)",
+    "records": 4279,
+    "source_total": null,
+    "months_listed": 298,
+    "latest_date": "1935-11-14",
+    "source": "elibrary.judiciary.gov.ph",
+    "built": "2026-12-01"
+  },
+  "elib-republic-acts": {
+    "label": "Republic Acts (E-Library)",
+    "records": 12468,
+    "source_total": null,
+    "months_listed": 526,
+    "latest_date": "2026-09-24",
+    "source": "elibrary.judiciary.gov.ph",
+    "built": "2026-12-01"
+  },
+  "elib-memorandum-circulars": {
+    "label": "Memorandum Circulars, OP (E-Library)",
+    "records": 462,
+    "source_total": null,
+    "months_listed": 205,
+    "latest_date": "2026-09-16",
+    "source": "elibrary.judiciary.gov.ph",
+    "built": "2026-12-01"
+  },
+  "elib-memorandum-orders": {
+    "label": "Memorandum Orders, OP (E-Library)",
+    "records": 352,
+    "source_total": null,
+    "months_listed": 172,
+    "latest_date": "2026-07-21",
+    "source": "elibrary.judiciary.gov.ph",
+    "built": "2026-12-01"
+  },
+  "elib-proclamations": {
+    "label": "Presidential Proclamations (E-Library)",
+    "records": 6262,
+    "source_total": null,
+    "months_listed": 451,
+    "latest_date": "2026-10-28",
+    "source": "elibrary.judiciary.gov.ph",
+    "built": "2026-12-01"
+  },
+  "elib-administrative-orders": {
+    "label": "Administrative Orders (E-Library)",
+    "records": 2430,
+    "source_total": null,
+    "months_listed": 704,
+    "latest_date": "2026-09-30",
+    "source": "elibrary.judiciary.gov.ph",
+    "built": "2026-12-01"
+  },
+  "elib-executive-orders": {
+    "label": "Executive Orders (E-Library)",
+    "records": 5479,
+    "source_total": null,
+    "months_listed": 984,
+    "latest_date": "2026-09-28",
+    "source": "elibrary.judiciary.gov.ph",
+    "built": "2026-12-01"
+  },
+  "elib-national-administrative-register": {
+    "label": "National Administrative Register: agency rules filed with the UP Law Center (1941-2019)",
+    "records": 19257,
+    "source_total": null,
+    "months_listed": 490,
+    "latest_date": "2019-07-13",
+    "source": "elibrary.judiciary.gov.ph",
+    "built": "2026-12-01"
+  },
+  "elib-sc-decisions": {
+    "label": "Supreme Court Decisions / Signed Resolutions (E-Library, 1996-)",
+    "records": 32239,
+    "source_total": null,
+    "months_listed": 357,
+    "latest_date": "2026-08-26",
+    "source": "elibrary.judiciary.gov.ph",
+    "built": "2026-12-01"
   }
 }

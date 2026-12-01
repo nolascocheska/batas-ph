@@ -1,6 +1,6 @@
 # The 1935 Constitution of the Philippines
 
-> Ratified May 14, 1935; in force under the Commonwealth and the Republic until 1973; amended 1940 and 1947 (Parity Amendment).
+> Ratified May 14, 1935; in force under the Commonwealth and the Republic until 1973; amended 1940 (bicameral Congress, presidential term and re-election, COMELEC) and 1947 (Parity Amendment). This text includes both: the 1940 amendments in the body, and the 1947 parity ordinance appended at the end.
 > Source: https://lawphil.net/consti/cons1935.html (Lawphil Project, Arellano Law Foundation). Government works are not copyrightable (R.A. 8293, Sec. 176).
 
 1935 CONSTITUTION OF THE REPUBLIC OF THE PHILIPPINES

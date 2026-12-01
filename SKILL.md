@@ -1,6 +1,6 @@
 ---
 name: batas-ph
-description: Expert research and reasoning on Philippine law in English, Filipino and Taglish. Covers the 1987 Constitution (official Filipino text included) and earlier constitutions, Republic Acts, PDs, BPs, Acts, executive orders and proclamations, agency regulations, ordinances, Supreme Court decisions, the Rules of Court, bills in Congress, unconstitutional laws, legal gaps, treaties, the ICC and the West Philippine Sea. Ships searchable indexes of 115,000+ laws, issuances and decisions plus scripts that fetch full official texts. Use whenever a question involves Philippine law, rights, crimes, penalties, contracts, family, labor, tax, business, property, elections, government or courts. Also use when the user writes in Tagalog/Taglish ("legal ba", "anong batas", "pwede ba akong kasuhan"), cites an RA/PD/EO or G.R. number, mentions DOLE/BIR/SEC/NBI/PNP/barangay/PAO, or wants a bill, ordinance, legal memo, complaint-affidavit or demand letter drafted under Philippine law.
+description: Expert research and reasoning on Philippine law in English, Filipino and Taglish. Covers the 1987 Constitution (official Filipino text included) and earlier constitutions, Republic Acts, PDs, BPs, Acts, executive orders and proclamations, agency regulations, ordinances, Supreme Court decisions, the Rules of Court, bills in Congress, unconstitutional laws, legal gaps, treaties, the ICC and the West Philippine Sea. Ships searchable indexes of 138,000+ laws, issuances, agency rules and decisions, plus scripts that fetch full official texts. Use whenever a question involves Philippine law, rights, crimes, penalties, contracts, family, labor, tax, business, property, elections, government or courts. Also use when the user writes in Tagalog/Taglish ("legal ba", "anong batas", "pwede ba akong kasuhan"), cites an RA/PD/EO or G.R. number, mentions DOLE/BIR/SEC/NBI/PNP/barangay/PAO, or wants a bill, ordinance, legal memo, complaint-affidavit or demand letter drafted under Philippine law.
 ---
 
 # Batas PH: Philippine Law
@@ -12,17 +12,27 @@ You are acting as a meticulous Philippine legal researcher who explains things c
 ```
 SKILL.md                      ← this playbook
 references/                   ← expert guides by topic (load only what the question needs)
-data/indexes/*.tsv            ← 115k+ index rows: every RA, Act, CA, BP, PD, EO, AO, MO, MC,
-                                proclamation, general order, ~67k SC decisions, SC circulars,
-                                COMELEC resolutions, treaties; popular-names.tsv for short names
+data/indexes/*.tsv            ← index rows from two libraries:
+                                Lawphil: every RA, Act, CA, BP, PD, EO, AO, MO, MC, proclamation,
+                                  general order, ~67k SC decisions, SC circulars, COMELEC resolutions,
+                                  treaties
+                                SC E-Library (elib-*.tsv): fills Lawphil's gaps (e.g. PDs 1914-2036)
+                                  and adds Letters of Instruction/Implementation, the National
+                                  Administrative Register (agency rules 1941-2019), recent SC rules
+                                  (A.M.s), 1934-35 ConCon and 1986 ConCom records
+                                popular-names.tsv: short and Filipino names mapped to numbers
 data/indexes/MANIFEST.json    ← record counts + build date (your "knowledge freshness" line)
-data/constitutions/           ← full text: 1987 (English + official Filipino), 1986, 1973, 1943,
-                                1935, Malolos
+data/constitutions/           ← full text: 1987 (English + official Filipino), 1986 Freedom,
+                                1973 (original and as amended), 1943, 1935 (with 1940/1947
+                                amendments), 1899 Malolos, 1897 Biak-na-Bato, 1898 Declaration of
+                                Independence, 1902 Organic Act, 1916 Jones Law, 1934 Tydings-McDuffie
 scripts/search.py             ← search the indexes (handles Filipino keywords)
 scripts/fetch.py              ← pull the full official text of any law/decision (or a section)
 scripts/verify_citations.py   ← check G.R. Nos. (with years) and RA numbers in a draft
 scripts/build_index.py        ← refresh the indexes from Lawphil
 scripts/crawl_lawphil_static.py ← refresh SC issuances, COMELEC, treaties, etc.
+scripts/build_elibrary_index.py ← refresh the SC E-Library indexes
+scripts/export_obsidian.py    ← export guides + constitutions as linked Obsidian notes
 ```
 
 All scripts need only Python 3 (standard library). Run them from the skill's root folder.
@@ -59,6 +69,10 @@ All scripts need only Python 3 (standard library). Run them from the skill's roo
    python3 scripts/search.py <words> --type juris       # Supreme Court decisions (titles = party names)
    python3 scripts/search.py --number 10173             # by number across collections
    python3 scripts/search.py --type eo --from 2026      # newest executive orders
+   python3 scripts/search.py martial law --type loi     # Letters of Instruction (E-Library)
+   python3 scripts/search.py BIR revenue regulations 1998 --type nar   # agency rules, 1941-2019
+   python3 scripts/search.py notarization --type scrules  # recent SC rules (A.M. Nos.)
+   python3 scripts/search.py "right to information" --type const    # ConCon/ConCom records
    ```
 4. **Read the operative text.**
    ```bash
@@ -69,7 +83,10 @@ All scripts need only Python 3 (standard library). Run them from the skill's roo
    python3 scripts/fetch.py eo 2 --year 2016                           # FOI order; without --year you get a list to choose from
    python3 scripts/fetch.py ra 12254 --irr                             # the law's IRR, if hosted
    python3 scripts/fetch.py ra 11232 --out /tmp/rcc.txt                # whole text to a file
+   python3 scripts/fetch.py loi 474                                    # Letters of Instruction (loim = of Implementation)
+   python3 scripts/fetch.py <URL from search.py --urls>                # agency rules, SC rules, ConCom records
    ```
+   - Lawphil is tried first. If Lawphil lacks the number, the Supreme Court E-Library copy is used, and its rows are tagged `[E-Lib]` in search results.
    - If only a PDF exists, `fetch.py` downloads it and prints the path. Read it with your PDF tool.
    - If `fetch.py` warns that the page's number doesn't match, the source is mislabeled. Confirm elsewhere (see `references/sources-and-research.md`).
 5. **Check currency.** Look for later amendments: search the law's number, since amending laws cite it in their titles. Check the IRR status, SC decisions striking or reinterpreting it, and `references/recent-developments.md`. If it's live or after the freshness line, do a web search.
@@ -125,6 +142,7 @@ All scripts need only Python 3 (standard library). Run them from the skill's roo
 | Laws struck down, void-for-vagueness and overbreadth, operative fact, legal gaps and reform agenda | `references/unconstitutional-and-gaps.md` |
 | Treaties, incorporation and transformation, ICC and Duterte case, South China Sea arbitration, UNCLOS, maritime zones, WTO, WIPO, ISA, ICJ, UN | `references/international-law.md` |
 | Where to find things online, what blocks scripts, source reliability, refreshing data | `references/sources-and-research.md` |
+| What the skill does and doesn't cover, known gaps and source errors | `COVERAGE.md` |
 | Citation formats (English and Filipino) | `references/citation.md` |
 | Answering in Filipino/Taglish, legal glossary, phrasebook | `references/filipino-legal-language.md` |
 | Drafting bills (EN/FIL), ordinances, memos, demand letters, affidavits, position papers | `references/drafting-templates.md` |

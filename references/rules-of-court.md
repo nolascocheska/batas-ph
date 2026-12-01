@@ -32,6 +32,34 @@ For courts and jurisdiction, see `legal-system.md` §8. Always confirm periods a
 | Tax assessment protest / CTA appeal | 30 days / 30 days from decision or from lapse of 180 days | NIRC Sec. 228; RA 1125 Sec. 11 |
 | Small claims | Decided on the hearing day; **final and unappealable** (remedy: Rule 65 only) | Rules on Expedited Procedures in the First Level Courts |
 
+## Recent SC rules and issuances indexed from the SC E-Library (2023–2026)
+
+These come straight from the E-Library's Rules of Court shelf (`python3 scripts/search.py <words> --type scrules --urls`; read the rule itself before relying on it). Dates are as listed by the E-Library: usually promulgation, not effectivity.
+
+| A.M. No. | Date listed | Subject |
+|---|---|---|
+| 24-07-24-SC | Aug. 26, 2026 | Institutionalizing support for developmental and social change lawyering |
+| 25-11-29-SC | Apr. 15, 2026 | **Rule on the Civil Forfeiture of POGO-Related Assets** (RA 12312, Sec. 15) |
+| 25-11-28-SC | Feb. 18, 2026 | **Governance framework on human-centered augmented intelligence (AI) in the judiciary** |
+| 21-12-04-SC | Dec. 15, 2025 | IRR of the Filipino Sign Language Act in the courts |
+| 25-04-04-SC | Nov. 11, 2025 | **2025 Code of Judicial Conduct and Accountability** |
+| 24-11-02-SC | Nov. 4, 2025 | Amended guidelines on videoconferencing |
+| 25-06-11-SC | Oct. 28, 2025 | **2025 Code of Conduct and Accountability for Court Officials and Personnel** |
+| 25-09-16-SC | Sept. 30, 2025 | 2025 Transitory Rules on Electronic Filing and Service in the Supreme Court |
+| 24-10-05-SC | Aug. 12, 2025 | 2025 amendments to Rule 138 (attorneys and admission to the bar) |
+| 25-05-16-SC | July 1, 2025 | Transition to electronic filing in the Supreme Court |
+| 22-11-01-SC | Apr. 8, 2025 | Rules (and Manual) on the Unified Legal Aid Service (ULAS) |
+| 22-03-29-SC | Apr. 8, 2025 | **Rules on Extradition Proceedings** |
+| 25-02-17-SC | Mar. 4, 2025 | Letters of request for taking evidence abroad under the 1970 Hague Evidence Convention |
+| 25-01-13-SC | Feb. 4, 2025 | Nullity and annulment of marriage brought under Rule 13-A |
+| 24-10-14-SC | Feb. 4, 2025 | **Rules on Electronic Notarization** |
+| 23-10-18-SC | Feb. 4, 2025 | Further amendments to Adm. Circ. No. 83-2015 (promulgation, publication and posting of decisions) |
+| 24-02-06-SC | Nov. 5, 2024 | **Rule on Family Mediation** |
+| 22-02-19-SC | Dec. 5, 2023 | **Rules on the Anti-Terrorism Act of 2020 and Related Laws** |
+| 25-03-14-SC | Oct. 7, 2026 | Recognition of foreign divorce (see table above; not on the E-Library shelf as of Dec. 1, 2026) |
+
+The shelf also holds the historical rules: the 1900 Code of Criminal Procedure (General Order No. 58), the 1918 and 1964 Rules of Court, the 1985 and 1988 Rules on Criminal Procedure, the 1989 Rules on Evidence, the 1997 Rules of Civil Procedure and the 2000 Revised Rules of Criminal Procedure.
+
 Computation: exclude the first day, include the last. If the last day is a Saturday, Sunday or legal holiday, file the next working day (Rule 22). Periods for filing pleadings are calendar days.
 
 ## Current rules and SC procedural issuances (detail)

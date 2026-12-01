@@ -267,7 +267,7 @@ Because Sec. 19 is void, there is **no general executive power to block websites
 - **Notarization.**
   - The 2004 Rules on Notarial Practice (A.M. No. 02-8-13-SC) require **personal appearance**.
   - The **2020 Interim Rules on Remote Notarization of Paper Documents** (A.M. No. 20-07-04-SC, July 14, 2020) allow remote notarization of paper documents by videoconference, with strict conditions on identity, location, and physical transmittal of the signed paper.
-  - **Electronic notarization:** the SC has worked on rules for notarizing electronic documents (reported as A.M. No. 24-10-14-SC) [verify whether promulgated, effectivity, and whether they supersede the 2020 Interim Rules].
+  - **Electronic notarization:** the SC has promulgated the **Rules on Electronic Notarization** (**A.M. No. 24-10-14-SC**; listed in the SC E-Library dated Feb. 4, 2025). Read the rule text for its effectivity and its relation to the 2020 Interim Rules on Remote Notarization (`python3 scripts/search.py notarization --type scrules --urls`).
   - Until confirmed, advise that most documents for registries (RD, LTO, SEC) still need a wet-ink, personally appeared notarization or a qualifying remote notarization.
 
 ---

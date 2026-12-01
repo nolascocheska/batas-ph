@@ -1,6 +1,6 @@
 # The 1973 Constitution of the Republic of the Philippines
 
-> Ratified January 17, 1973 (Proclamation No. 1102; see Javellana v. Executive Secretary); amended 1976, 1980, 1981, 1984; superseded 1986/1987.
+> Ratified January 17, 1973 (Proclamation No. 1102; see Javellana v. Executive Secretary); amended 1976, 1980, 1981, 1984; superseded 1986/1987. This file is the **original 1973 text**. For the text with the 1976, 1980, 1981 and 1984 amendments incorporated, see `1973-constitution-as-amended.md`.
 > Source: https://lawphil.net/consti/cons1973.html (Lawphil Project, Arellano Law Foundation). Government works are not copyrightable (R.A. 8293, Sec. 176).
 
 1973 CONSTITUTION OF THE REPUBLIC OF THE PHILIPPINES

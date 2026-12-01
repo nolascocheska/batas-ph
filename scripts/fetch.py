@@ -13,8 +13,12 @@ Examples:
 
 Document types (looked up in data/indexes/*.tsv):
     ra (Republic Act)  act  ca (Commonwealth Act)  bp (Batas Pambansa)  pd (Presidential Decree)
-    eo (Executive Order)  ao (Administrative Order)  mo (Memorandum Order)
-    mc (Memorandum Circular)  proc (Proclamation)  go (General Order)  gr (G.R. No. / A.M. No. decision)
+    loi (Letter of Instruction)  loim (Letter of Implementation)  eo (Executive Order)
+    ao (Administrative Order)  mo (Memorandum Order)  mc (Memorandum Circular)  proc (Proclamation)
+    go (General Order)  gr (G.R. No. / A.M. No. decision)
+Lawphil is tried first; if it lacks the number, the Supreme Court E-Library index is used.
+For anything else in the indexes (agency rules, SC rules, constitutional records), pass the URL
+that scripts/search.py --urls prints.
 
 If only a PDF exists (common for the newest laws), the PDF is downloaded to a cache
 folder and its path printed: open it with your PDF-reading tool. Standard library only.
@@ -35,19 +39,22 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 INDEX = os.path.join(os.path.dirname(HERE), "data", "indexes")
 CACHE = os.path.join(tempfile.gettempdir(), "ph-law-cache")
 
+# Lawphil index first; the Supreme Court E-Library index (elib-*) fills numbers Lawphil lacks.
 TYPES = {
-    "ra": ("republic-acts.tsv", "Republic Act No. {n}"),
-    "act": ("acts.tsv", "Act No. {n}"),
-    "ca": ("commonwealth-acts.tsv", "Commonwealth Act No. {n}"),
-    "bp": ("batas-pambansa.tsv", "Batas Pambansa Blg. {n}"),
-    "pd": ("presidential-decrees.tsv", "Presidential Decree No. {n}"),
-    "eo": ("executive-orders.tsv", "Executive Order No. {n}"),
-    "ao": ("administrative-orders.tsv", "Administrative Order No. {n}"),
-    "mo": ("memorandum-orders.tsv", "Memorandum Order No. {n}"),
-    "mc": ("memorandum-circulars.tsv", "Memorandum Circular No. {n}"),
-    "proc": ("proclamations.tsv", "Proclamation No. {n}"),
-    "go": ("general-orders.tsv", "General Order No. {n}"),
-    "gr": ("jurisprudence-*.tsv", "{n}"),
+    "ra": ["republic-acts.tsv", "elib-republic-acts.tsv"],
+    "act": ["acts.tsv", "elib-acts.tsv"],
+    "ca": ["commonwealth-acts.tsv", "elib-commonwealth-acts.tsv"],
+    "bp": ["batas-pambansa.tsv", "elib-batas-pambansa.tsv"],
+    "pd": ["presidential-decrees.tsv", "elib-presidential-decrees.tsv"],
+    "loi": ["elib-letters-of-instruction.tsv"],
+    "loim": ["elib-letters-of-implementation.tsv"],
+    "eo": ["executive-orders.tsv", "elib-executive-orders.tsv"],
+    "ao": ["administrative-orders.tsv", "elib-administrative-orders.tsv"],
+    "mo": ["memorandum-orders.tsv", "elib-memorandum-orders.tsv"],
+    "mc": ["memorandum-circulars.tsv", "elib-memorandum-circulars.tsv"],
+    "proc": ["proclamations.tsv", "elib-proclamations.tsv"],
+    "go": ["general-orders.tsv", "elib-general-orders.tsv"],
+    "gr": ["jurisprudence-*.tsv", "elib-sc-decisions.tsv"],
 }
 
 BLOCK = {"p", "div", "br", "tr", "li", "h1", "h2", "h3", "h4", "h5", "h6", "blockquote",
@@ -104,6 +111,14 @@ def to_text(raw_html, url=""):
         k = h.find("The Lawphil Project - Arellano Law Foundation")
         if k != -1:
             h = h[:k]
+    elif "elibrary.judiciary.gov.ph" in url:
+        i = h.find('class="single_content"')
+        if i != -1:
+            h = h[h.find(">", i) + 1:]
+        k = h.find("<!-- footer template -->")
+        if k != -1:
+            h = h[:k]
+        h = re.sub(r"<a[^>]*showdocsfriendly[^>]*>.*?</a>", "", h, flags=re.S)
     p = Text()
     p.feed(h)
     return p.text()
@@ -137,7 +152,7 @@ def decode(data):
     return data.decode("latin-1")
 
 
-TAIL = re.compile(r"(\d+(?:-[A-Za-z0-9]+)?)\s*$")
+TAIL = re.compile(r"(\d+(?:\s*-\s*[A-Za-z0-9]+)?)\s*$")
 
 
 def lookup(kind, num, year=None, irr=False):
@@ -146,31 +161,33 @@ def lookup(kind, num, year=None, irr=False):
     are matched on the trailing number within that type's own index file."""
     if kind not in TYPES:
         sys.exit(f"unknown type {kind!r}; use one of: {', '.join(TYPES)}")
-    pattern, _ = TYPES[kind]
-    files = sorted(glob.glob(os.path.join(INDEX, pattern)))
-    if not files:
-        sys.exit(f"index {pattern} not found in {INDEX}; run scripts/build_index.py")
+    groups = [sorted(glob.glob(os.path.join(INDEX, pat))) for pat in TYPES[kind]]
+    if not any(groups):
+        sys.exit(f"no index files for {kind!r} in {INDEX}; run scripts/build_index.py")
     num = num.strip()
     if kind == "gr":
         n = re.sub(r"^(g\.?\s*r\.?|gr|a\.?\s*m\.?)\s*(nos?\.?)?\s*", "", num, flags=re.I).strip()
         n = re.sub(r"^L-", "", n, flags=re.I)  # Lawphil uses the "L-" prefix inconsistently
         rx = re.compile(rf"(?<![\w-])(?:L-)?{re.escape(n)}(?![\w-])", re.I)
     hits = []
-    for fn in files:
-        with open(fn, encoding="utf-8") as f:
-            next(f)
-            for line in f:
-                c = line.rstrip("\n").split("\t")
-                if len(c) < 6:
-                    continue
-                if kind == "gr":
-                    ok = bool(rx.search(c[0]))
-                else:
-                    is_irr = c[0].upper().startswith("IRR")
-                    m = TAIL.search(c[0])
-                    ok = bool(m) and m.group(1).lower() == num.lower() and is_irr == irr
-                if ok and (not year or c[1].startswith(str(year))):
-                    hits.append(c)
+    for files in groups:  # Lawphil group first; stop at the first group that has the document
+        for fn in files:
+            with open(fn, encoding="utf-8") as f:
+                next(f)
+                for line in f:
+                    c = line.rstrip("\n").split("\t")
+                    if len(c) < 6:
+                        continue
+                    if kind == "gr":
+                        ok = bool(rx.search(c[0]))
+                    else:
+                        is_irr = c[0].upper().startswith("IRR")
+                        m = TAIL.search(c[0])
+                        ok = bool(m) and re.sub(r"\s", "", m.group(1)).lower() == num.lower() and is_irr == irr
+                    if ok and (not year or c[1].startswith(str(year))):
+                        hits.append(c)
+        if hits:
+            break
     return hits
 
 
@@ -267,10 +284,10 @@ def main():
     data, ctype = get(url)
     text = to_text(decode(data), url)
     # Lawphil occasionally files a document under the wrong number; warn when the page disagrees.
-    if a.number and a.what.lower() in ("ra", "pd", "bp", "ca", "act", "eo") and not a.irr:
+    if a.number and a.what.lower() in ("ra", "pd", "bp", "ca", "act", "eo", "loi", "loim") and not a.irr:
         head = text[:2500]
         nums = re.findall(r"(?:REPUBLIC ACT|PRESIDENTIAL DECREE|BATAS PAMBANSA|COMMONWEALTH ACT|"
-                          r"EXECUTIVE ORDER|ACT)\s+(?:NO|BLG)\.?\s*(\d+(?:-[A-Z])?)", head, re.I)
+                          r"EXECUTIVE ORDER|LETTERS? OF INSTRUCTIONS?|LETTER OF IMPLEMENTATION|ACT)\s+(?:NO|BLG)[.:]?\s*(\d+(?:-[A-Z])?)", head, re.I)
         if nums and a.number.lower() not in [n.lower() for n in nums]:
             print(f"WARNING: you asked for {a.what.upper()} {a.number} but this page's heading says "
                   f"No. {nums[0]}. The source may be mislabeled - verify against the PDF, the Official "

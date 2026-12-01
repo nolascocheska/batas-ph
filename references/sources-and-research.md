@@ -22,9 +22,10 @@ Scope: where Philippine legal materials live, what each source is good for, whic
 | `data/indexes/jurisprudence-<decade>.tsv` | Supreme Court decisions and resolutions 1901–2026: G.R./A.M. number, date, case title, ponente, links | ~67,000 |
 | `data/indexes/lawphil-other.tsv` | SC circulars, administrative matters and orders, Rules of Court pages, Bar Matters and Bulletins, Bar exam questions, Sandiganbayan, COMELEC resolutions, agency issuances, ARMM acts, treaties, UN and WTO documents | ~1,100 |
 | ↳ freshness of `lawphil-other.tsv` | Lawphil's static pages lag: **SC circulars to 1999, SC administrative matters to 2016, Bar Matters to 2023, COMELEC resolutions to May 2025** (see `latest_by_section` in MANIFEST.json). For newer SC rules use `rules-of-court.md` and sc.judiciary.gov.ph; for COMELEC use comelec.gov.ph | — |
+| `data/indexes/elib-*.tsv` | **Supreme Court E-Library** indexes. Statutes and executive issuances (they fill Lawphil's gaps, e.g. PDs 1914–2036 and the 1949–50 RAs). **Letters of Instruction** (`elib-letters-of-instruction`) and **of Implementation**. The **National Administrative Register** (agency rules filed with the UP Law Center, 1941–2019: BIR, SEC, POEA, DOLE…). Recent **SC rules** (`elib-rules-of-court`: A.M.s to 2026). Records of the **1934–35 Constitutional Convention** and **1986 Constitutional Commission**, and the 1986 draft. SC decisions 1996– (cross-check) | see `COVERAGE.md` |
 | `data/indexes/popular-names.tsv` | Curated popular, short and Filipino names mapped to official numbers | ~230 |
 | `data/indexes/MANIFEST.json` | Record counts and build date per collection | — |
-| `data/constitutions/` | Full text of the 1987 Constitution (English and official Filipino), 1986 Freedom Constitution, 1973, 1943, 1935, and the Malolos Constitution | 7 files |
+| `data/constitutions/` | Full texts: 1987 (English and official Filipino), 1986 Freedom, 1973 (original and as amended), 1943, 1935 (with the 1940/1947 amendments), 1899 Malolos, 1897 Biak-na-Bato, 1898 Declaration of Independence, 1902 Philippine Organic Act, 1916 Jones Law, 1934 Tydings–McDuffie Act | 13 files |
 
 Index rows hold **titles and links, not full text**. Use `scripts/fetch.py` for the text. Titles are the formal **long titles** ("An Act Protecting Individual Personal Information…"), so search in long-title vocabulary or rely on `popular-names.tsv`.
 
@@ -35,7 +36,7 @@ Index rows hold **titles and links, not full text**. Use `scripts/fetch.py` for 
 | Source | URL | Best for | Script access |
 |---|---|---|---|
 | **Lawphil Project** (Arellano Law Foundation) | lawphil.net | Statutes, executive issuances, SC decisions, SC issuances, constitutions, treaties. Fast and comprehensive | ✅ (JSON API `lawphil.net/api/public/<collection>`) |
-| **Supreme Court E-Library** | elibrary.judiciary.gov.ph | Authoritative SC decisions and resolutions, laws, executive issuances, SC issuances. Use it to confirm Lawphil | ✅ |
+| **Supreme Court E-Library** | elibrary.judiciary.gov.ph | Authoritative SC decisions, laws, executive issuances, Letters of Instruction, the National Administrative Register, SC rules, constitutional convention records. Indexed here as `elib-*`; use it to confirm Lawphil. Listings at `/thebookshelf/<shelf>` → `/docmonth/<Mon>/<YYYY>/<shelf>`; documents at `/thebookshelf/showdocs/<shelf>/<id>` | ✅ |
 | **Supreme Court website** | sc.judiciary.gov.ph | Press briefers on new decisions, newly promulgated rules (A.M. Nos.), the Court's announcements | ✅ |
 | **Official Gazette** | officialgazette.gov.ph | Official publication of laws and EOs (the effectivity reference), constitutions incl. the official Filipino text, SONAs, veto messages | ❌ 403 for scripts; open in a browser. Downloads under `/downloads/YYYY/MMmon/…pdf` sometimes work with curl |
 | **Senate of the Philippines** | senate.gov.ph · legacy.senate.gov.ph/lis · ldr.senate.gov.ph | Senate bills, status and history, committee reports, journals, press releases, Senate copies of RAs | ❌ 403; browser or web search |
@@ -84,6 +85,7 @@ UN Treaty Collection (treaties.un.org); DFA (dfa.gov.ph) treaty information; ICC
 
 ## 3. Access notes: what blocks scripts
 
+- **E-Library caveat:** its month listings for the Court of Appeals, CTA, Sandiganbayan, minute-resolution and several SC-issuance shelves return the **Supreme Court decisions list** under another shelf number. Those shelves are not indexed, and you should never cite an E-Library row from them as a CA, CTA or Sandiganbayan ruling.
 - **Works with plain HTTP:** lawphil.net (HTML, PDFs, JSON API), elibrary.judiciary.gov.ph, sc.judiciary.gov.ph, library.laborlaw.ph, tl.wikisource.org.
 - **Returns 403 to scripts:** officialgazette.gov.ph (HTML), senate.gov.ph and its subdomains, congress.gov.ph. Options:
   1. web search (search engines index these pages well);
@@ -135,6 +137,9 @@ Use `drafting-templates.md`. Research existing law first (procedure A) so the dr
 python3 scripts/build_index.py                # rebuild all API-backed indexes (~30–60 min, polite)
 python3 scripts/build_index.py republic-acts executive-orders proclamations   # just the fast-moving ones
 python3 scripts/crawl_lawphil_static.py       # SC issuances, COMELEC resolutions, treaties, etc.
+python3 scripts/build_elibrary_index.py       # SC E-Library collections (~1 hour)
+python3 scripts/build_elibrary_index.py --fill-titles elib-letters-of-instruction
+python3 scripts/coverage_report.py            # regenerate COVERAGE.md
 ```
 After rebuilding, check `data/indexes/MANIFEST.json`. `records` should equal `source_total`, or nearly so. Update `references/recent-developments.md` by hand from news when major events happen.
 

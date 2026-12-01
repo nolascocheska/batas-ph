@@ -27,7 +27,7 @@ RA = re.compile(r"\b(?:R\.\s?A\.|RA|Rep(?:ublic|\.)\s*Act)\s*(?:No\.?\s*)?(\d{1,
 
 def load_juris():
     d = {}
-    for fn in glob.glob(os.path.join(INDEX, "jurisprudence-*.tsv")):
+    for fn in glob.glob(os.path.join(INDEX, "jurisprudence-*.tsv")) + glob.glob(os.path.join(INDEX, "elib-sc-decisions.tsv")):
         with open(fn, encoding="utf-8") as f:
             next(f)
             for line in f:
@@ -40,8 +40,9 @@ def load_juris():
 
 def load_ra():
     s = set()
-    p = os.path.join(INDEX, "republic-acts.tsv")
-    if os.path.exists(p):
+    for p in (os.path.join(INDEX, "republic-acts.tsv"), os.path.join(INDEX, "elib-republic-acts.tsv")):
+        if not os.path.exists(p):
+            continue
         with open(p, encoding="utf-8") as f:
             next(f)
             for line in f:

@@ -457,7 +457,7 @@ As of December 2026. Bill numbers and votes are in `recent-developments.md` §3.
   - Art. 9 vs. Art. 26 inconsistency at exactly ₱40,000.
   - Jail congestion and long pretrial detention despite RA 10389 and A.M. No. 12-11-2-SC.
   - The GCTA heinous-crime question (§8.3).
-  - Proscription rules under RA 11479 Secs. 26–27, which the SC told the CA to draft in *Calleja* **[verify if promulgated]**.
+  - Proscription rules under RA 11479 Secs. 26–27: the SC promulgated the **Rules on the Anti-Terrorism Act of 2020 and Related Laws** (**A.M. No. 22-02-19-SC**, listed Dec. 5, 2023 in the SC E-Library), covering proscription and related proceedings. Read the text before advising (`python3 scripts/search.py terrorism --type scrules --urls`).
 
 ## 18. Verify with
 
