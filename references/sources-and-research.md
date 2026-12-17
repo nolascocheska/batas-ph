@@ -102,14 +102,14 @@ UN Treaty Collection (treaties.un.org); DFA (dfa.gov.ph) treaty information; ICC
 ### A. "What does the law say about X?"
 1. Run `python3 scripts/search.py <keywords>` to find candidate laws. Try synonyms and long-title wording, and add `--type ra,name`.
 2. Open the relevant topic file in `references/` for the legal framework and leading cases.
-3. Run `python3 scripts/fetch.py ra <N> --find "<section or keyword>"` to quote the operative text.
+3. Quote the operative text. `python3 scripts/fetch.py ra <N> --section <n>` (or `--article <n>` for the codes) prints the whole provision, from its heading to the next heading. `--find "<keyword>"` locates a word but shows only the matching paragraph and the next three, so it can cut a long provision short. Widen `--context`, or switch to `--section`.
 4. Check amendments by searching the law's number (e.g. `search.py "Republic Act No. 9165"`), which finds amending laws whose titles cite it. Also check the IRR (`fetch.py ra <N> --irr`) and SC rulings (`search.py <topic> --type juris`).
 5. Check recency: `recent-developments.md` and, if the topic is active, a web search for news after the MANIFEST build date.
 
 ### B. "Find the case on Y" / "What is the doctrine on Z?"
 1. Check `landmark-cases.md` and the topic file first.
 2. Run `python3 scripts/search.py <party names or subject> --type juris`. Case titles are party names, so search names when known.
-3. Run `python3 scripts/fetch.py gr <G.R. No.> --find "<doctrine words>"` to read the ruling. Quote the dispositive portion and the key paragraph accurately.
+3. Read the ruling. `python3 scripts/fetch.py gr <G.R. No.> --ruling` prints the Court's own dispositive portion and the votes. A plain `--find "WHEREFORE"` can also hit the lower court's dispositive quoted near the top. Use `--find "<doctrine words>"` for the key paragraph, and quote both accurately.
 4. Check whether a later en banc decision modified the doctrine. Search the doctrine name with `--from <year>`, and the web, e.g. psychological incapacity before and after *Tan-Andal* (2021).
 
 ### C. "What's the status of bill W?"
@@ -128,6 +128,7 @@ Use `drafting-templates.md`. Research existing law first (procedure A) so the dr
 
 - **Lawphil labels are occasionally wrong.** Example found during the build: the page for "RA 10867" contains the text of RA 10837 (a school law). RA 10867 is actually the NBI Reorganization and Modernization Act (approved June 23, 2016). `fetch.py` warns when a page's heading number differs from the number requested. Treat such warnings seriously and confirm with the Senate, the Official Gazette or the E-Library.
 - **Dates can be off.** Example: Lawphil dates EO 110 (s. 2026) to Jan. 24, 2026, though it was issued around Mar. 24, 2026.
+- **Some key codes are unamended or misnumbered at the source.** Lawphil shows the original text of the RPC (Act 3815), RA 3019 and the Civil Code (1949: majority at 21 in Art. 402, and the family-law titles the Family Code repealed). Its Family Code page leaves out Art. 253, so its last articles are numbered one lower than the official text (its "Article 255" is the retroactivity clause, officially Art. 256), and the effectivity clause appears as "Article 265" instead of Art. 257. The Labor Code turns up under three numberings. The SC E-Library copy of PD 442 is the 1974 decree (Termination by Employer is Art. 321). Lawphil uses the pre-2015 numbers (Art. 282). Current citations use the 2015 renumbering (Art. 297). `fetch.py` prints a NOTE above the text for documents with known source problems, so read it before quoting.
 - **Number formats vary** ("Republic Act. No.11930", "Acts No. 12", suffixes like "-A"). The scripts normalize these. Search by `--number` when a title search fails.
 - **Index lag.** Lawphil typically lists new laws within days to weeks, and full text may come later. For anything dated after `MANIFEST.json`'s build date, search the web.
 - **Titles are not short titles.** Popular names live in `popular-names.tsv` (curated, about 230 entries). When the agent learns a new popular name with certainty, it can be added there.
@@ -142,6 +143,8 @@ python3 scripts/build_index.py republic-acts executive-orders proclamations   # 
 python3 scripts/crawl_lawphil_static.py       # SC issuances, COMELEC resolutions, treaties, etc.
 python3 scripts/build_elibrary_index.py       # SC E-Library collections (~1 hour)
 python3 scripts/build_elibrary_index.py --fill-titles elib-letters-of-instruction
+python3 scripts/build_bangsamoro_index.py     # Bangsamoro Autonomy Acts and Parliament bills
+python3 scripts/build_courts_index.py         # Sandiganbayan and CTA decisions
 python3 scripts/coverage_report.py            # regenerate COVERAGE.md
 ```
 After rebuilding, check `data/indexes/MANIFEST.json`. `records` should equal `source_total`, or nearly so. Update `references/recent-developments.md` by hand from news when major events happen.
@@ -151,4 +154,7 @@ After rebuilding, check `data/indexes/MANIFEST.json`. `records` should equal `so
 - EO 110 (s. 2026) is indexed as Jan. 24, 2026. Its own text and news give Mar. 24, 2026.
 - LGC Sec. 39(b) on Lawphil reads "twenty-one (21)" for governor, vice-governor, Sangguniang Panlalawigan members, and mayor, vice-mayor and councilors of highly urbanized cities. The SC E-Library copy of RA 7160 reads **23**, the correct age, so Lawphil has a typo.
 - Lawphil's pages for Act No. 3815 (Revised Penal Code) and RA 3019 show the **original** text, not as amended (e.g. RPC fine amounts predate RA 10951). RA 9006 Sec. 2 on Lawphil reads "The Senate shall…" where the law says "The State shall…".
+- Lawphil's Civil Code (RA 386) is the 1949 text. Art. 402 still says majority begins at 21 (RA 6809 lowered it to 18), and Book I titles the Family Code repealed (Art. 254) appear unmarked.
+- Lawphil's Family Code (EO 209, 1987) leaves out Art. 253 (summary proceedings under Arts. 41, 51, 69, 73, 96, 124 and 217). Its "Article 253" is officially Art. 254 (repealing clause), 254 is 255 (separability), 255 is 256 (retroactivity), and "Article 265" is Art. 257 (effectivity). The SC E-Library copy has the official numbers.
+- Lawphil's Labor Code (PD 442) uses the pre-2015 article numbers. Its "Article 297" is an old provision on insurance policies, not termination. The SC E-Library's PD 442 is the unamended 1974 decree. Use the old/new table in `labor-law.md` §1.
 - Some recent documents are listed in the index with a PDF link before Lawphil uploads the file (e.g. EO 131 s. 2026 returned 404 on Dec. 1, 2026). Try the Official Gazette in a browser, the PCO site, or news coverage. Read the amending laws (e.g. RA 10951 for RPC amounts) alongside them.

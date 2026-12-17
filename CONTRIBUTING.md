@@ -18,10 +18,12 @@ Please include a link to an **official source** (the law or decision itself, the
 Pull requests are welcome.
 
 1. Fork the repo and make your change on a branch.
-2. **Guides** (`references/*.md`): cite the law, section or G.R. number for every specific claim, keep the file's "as of" date current, and mark anything you couldn't confirm with `[verify]`.
-3. **Indexes** (`data/indexes/`): don't edit the TSV files by hand. Change or run the builder scripts in `scripts/`, then run `python3 scripts/coverage_report.py`.
-4. **Citations**: run `python3 scripts/verify_citations.py <file>` on any guide you changed.
-5. Open a pull request that says what changed and links the source.
+2. **Guides** (`references/*.md`): cite the law, section or G.R. number for every specific claim, keep the file's "as of" date and Contents list current, and mark anything you couldn't confirm with `[verify]`. If a source page is wrong or outdated (an unamended code, a mislabeled number), add a row to `data/source-notes.tsv` so `fetch.py` warns about it.
+3. **Indexes** (`data/indexes/`): don't edit the TSV files by hand. Change or run the builder scripts in `scripts/`, then run `python3 scripts/coverage_report.py`. `COVERAGE.md` is generated: edit `scripts/coverage_static.md` for its prose.
+4. **Citations**: run `python3 scripts/verify_citations.py references/*.md SKILL.md README.md --quiet`. It must exit 0: a `PROBLEM` (a G.R. No. that doesn't exist, a wrong year, a case name that doesn't match its number, a law name paired with the wrong number) has to be fixed or marked `[verify]`; a `NOTE` is fine.
+5. **SKILL.md**: keep the `description` at 1,024 characters or fewer (Agent Skills reject longer ones), and only mention scripts and paths that exist.
+6. **Tests**: run `python3 -m unittest discover -s tests` (offline). Keep drafts and scratch files outside the repository.
+7. Open a pull request that says what changed and links the source.
 
 Contributors are credited in the repository's history and contributor list.
 

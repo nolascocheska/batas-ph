@@ -14,6 +14,24 @@ Search for more cases with `python3 scripts/search.py <party or subject> --type 
 - "EB" means En Banc and "Div" means Division. A date in parentheses is a later resolution on a motion for reconsideration (MR).
 - Web search was exhausted partway through this research. Some 2025–2026 rulings may therefore be missing; they are listed under "Not found / not verified" at the end.
 
+## Contents
+1. [Constitutional / Political](#1-constitutional--political)
+2. [Human Rights and Criminal Procedure](#2-human-rights-and-criminal-procedure)
+3. [Criminal Law](#3-criminal-law)
+4. [Civil and Family Law](#4-civil-and-family-law)
+5. [Property, Land and Agrarian Law](#5-property-land-and-agrarian-law)
+6. [Labor Law](#6-labor-law)
+7. [Taxation](#7-taxation)
+8. [Corporate and Commercial](#8-corporate-and-commercial-incl-economic-provisions-of-the-constitution)
+9. [Administrative Law and Public Officers](#9-administrative-law-and-public-officers)
+10. [Election Law](#10-election-law)
+11. [Environmental Law](#11-environmental-law)
+12. [Technology, Privacy and Cyber](#12-technology-privacy-and-cyber)
+- Appendix A: Lawphil paths read for the 2022–2026 decisions
+- Appendix B: not found / not verified (do not cite without checking)
+
+Each section is one table (case, G.R. No., date, doctrine), so `grep -n "<party or doctrine word>"` on this file is usually faster than reading it whole.
+
 ---
 
 ## 1. Constitutional / Political

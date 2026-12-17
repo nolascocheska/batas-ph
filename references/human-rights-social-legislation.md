@@ -63,7 +63,7 @@ Constitutional anchors: Art. II, Secs. 11, 12, 14, 15, 18, 22; Art. III (Bill of
 | **Anti-Child Marriage Act**, RA 11596 (Dec. 10, 2021) | Marriage where either party is **below 18** is **void ab initio**; the action to declare nullity does not prescribe (Sec. 6). Facilitating: *prision mayor* medium + fine **≥ ₱40,000**. Solemnizing: *prision mayor* maximum + **≥ ₱50,000**. Adult cohabiting with a child: *prision mayor* maximum + **≥ ₱50,000**. These are **public crimes**: anyone may initiate (Sec. 5). There was a 1-year transition for Muslim and IP communities (Sec. 11). |
 | **RA 11648** (Mar. 4, 2022) | Raises the age for **statutory rape to under 16** (from 12). **Close-in-age exemption:** no liability if the age gap is **≤ 3 years** and the act is consensual, non-abusive and non-exploitative (the exemption does not apply if the victim is under 13). Seduction now covers ages 16–17. |
 | **Anti-OSAEC and Anti-CSAEM Act**, RA 11930 (lapsed into law July 30, 2022) | Penalizes online sexual abuse or exploitation of children and child sexual abuse material (production, distribution, possession, access). Duties on ISPs, platforms, banks and payment providers (blocking, reporting, data retention). Family Court jurisdiction (Sec. 19). Child victims go into protective custody (Sec. 26). National coordination center under IACAT (Sec. 30). Violations are unlawful activities under the AMLA. |
-| **Juvenile Justice and Welfare Act**, RA 9344 (Apr. 28, 2006), as amended by RA 10630 (Oct. 3, 2013) | **Minimum age of criminal responsibility: 15.** Ages 15–18 are exempt unless they acted with **discernment** (Sec. 6). Children at or below 15 get intervention programs (Sec. 20). Those aged **12–15** who commit serious crimes (e.g., parricide, murder, rape, kidnapping, drug offenses punishable by > 12 years) are placed in the intensive juvenile intervention center of a **Bahay Pag-asa** (Sec. 20-A). Diversion, suspended sentence, and confidentiality of records apply. |
+| **Juvenile Justice and Welfare Act**, RA 9344 (Apr. 28, 2006), as amended by RA 10630 (Oct. 3, 2013) | **Minimum age of criminal responsibility: 15.** Children 15 and under are exempt. Those above 15 and below 18 are exempt unless they acted with **discernment** (Sec. 6). Children at or below 15 get intervention programs (Sec. 20). Those aged **12–15** who commit serious crimes (e.g., parricide, murder, rape, kidnapping, drug offenses punishable by > 12 years) are placed in the intensive juvenile intervention center of a **Bahay Pag-asa** (Sec. 20-A). Diversion, suspended sentence, and confidentiality of records apply. |
 | **Anti-Bullying Act**, RA 10627 (Sept. 12, 2013) | Elementary and secondary schools must adopt anti-bullying policies. Bullying includes **cyberbullying** (Sec. 2). DepEd IRR sets sanctions on schools. |
 | **Domestic Administrative Adoption and Alternative Child Care Act**, RA 11642 (Jan. 6, 2022) | Domestic adoption becomes **administrative**. ICAB is reorganized into the **National Authority for Child Care (NACC)**, which issues the CDCLAA (certificate declaring a child legally available for adoption) and adoption orders. Adopter: Filipino **≥ 25 years old**, generally ≥ 16 years older than the adoptee, of good moral character. Foreign adopters and inter-country adoption are also handled by the NACC. |
 | Related | RA 11188 (Jan. 10, 2019), children in armed conflict. RA 11222 (Feb. 21, 2019), Simulated Birth Rectification. RA 11767 (2022), foundlings (see `immigration-citizenship-family-status.md`). **RA 12080** (Dec. 6, 2024), Basic Education Mental Health and Well-Being Promotion Act. **RA 12199** (May 8, 2025), Early Childhood Care and Development System. |
@@ -82,7 +82,7 @@ Constitutional anchors: Art. II, Secs. 11, 12, 14, 15, 18, 22; Art. III (Bill of
 | Statute | Key rules |
 |---|---|
 | **Expanded Senior Citizens Act**, RA 9994 (Feb. 15, 2010; amends RA 7432) | Resident citizens **≥ 60**. **20% discount plus VAT exemption** on medicines, medical services, transport, hotels, restaurants, recreation and funeral services; utility discounts; free vaccines; express lanes. Discount scheme upheld: *Carlos Superdrug v. DSWD*, G.R. No. 166494, June 29, 2007; *Manila Memorial Park v. Secretary of DSWD*, G.R. No. 175356, Dec. 3, 2013 (tax-deduction scheme is valid police power). |
-| **Social pension**, RA 11916 (July 30, 2022) | Indigent seniors get **≥ ₱1,000/month**. The program was to transfer from the DSWD to the NCSC within 3 years. The NCSC was created by RA 11350 (July 25, 2019) and is now **attached to the DSWD** for policy coordination (**EO 96**, Sept. 18, 2025). |
+| **Social pension**, RA 11916 (July 30, 2022) | Indigent seniors get **≥ ₱1,000/month**. The program was to transfer from the DSWD to the NCSC within 3 years. The NCSC was created by RA 11350 (July 25, 2019) and is now **attached to the DSWD** for policy coordination (**EO 96**, Sept. 18, 2025). EO 96 Sec. 2 keeps the social pension program **under the DSWD**. |
 | **Centenarians Act**, RA 10868 (May 11, 2016), as amended by **RA 11982** (Feb. 26, 2024) | **₱100,000** at age 100 plus a presidential letter of felicitation. **₱10,000** each at **80, 85, 90 and 95**. Covers Filipinos in the Philippines and abroad. Claim within 1 year of reaching the age. |
 | PhilHealth | Mandatory coverage of all seniors (RA 10645, Nov. 5, 2014). |
 
@@ -171,8 +171,8 @@ Constitutional anchors: Art. II, Secs. 11, 12, 14, 15, 18, 22; Art. III (Bill of
   - *Almora v. Dela Rosa*, G.R. No. 234359 (consolidated with G.R. No. 234484). In an Apr. 3, 2018 resolution the SC ordered the OSG to submit police records on drug-war deaths; challenges to "Oplan Tokhang" circulars remain [verify current status] (no later ruling in index or news).
   - Domestic convictions are few, e.g., three police officers convicted of murder for the Kian delos Santos killing (Caloocan RTC, Nov. 2018).
   - Congressional hearings (House Quad Committee, 2024; Senate).
-  - Philippine courts dismissed as **moot** the habeas corpus petitions for ex-President Duterte (decided Nov. 11, 2026). The Court said this was not a ruling that the arrest was lawful (per `recent-developments.md`).
-  - **ICC:** *Prosecutor v. Duterte*: arrest Mar. 11, 2025, charges confirmed Apr. 23, 2026, trial opening scheduled for Nov. 30, 2026. Details in `international-law.md` §2.
+  - The Supreme Court dismissed as **moot** the habeas corpus petitions for ex-President Duterte (decided Nov. 11, 2026, 9-4). The Court said this was not a ruling that the arrest was lawful (per `recent-developments.md`).
+  - **ICC:** *Prosecutor v. Duterte*: arrest Mar. 11, 2025, charges confirmed Apr. 23, 2026, trial opened Nov. 30, 2026, where he pleaded not guilty (per `recent-developments.md` §5.8). Details in `international-law.md` §2.
 - **Juvenile justice:** after the June 22, 2026 Tacloban school shooting, bills to **lower the MACR** (to 10 or 12 for grave crimes) were revived; none had been approved in committee as of December 2026.
 
 ## 12. Where to go: enforcement map and procedural rules
@@ -232,7 +232,7 @@ See `labor-law.md` for details. Quick map:
 | RA 7877 penalty / prescription | 1–6 months and/or ₱10k–₱20k / 3 years | RA 7877 Sec. 7 |
 | Statutory rape age; close-in-age gap | Under 16; ≤ 3 years (not if victim under 13) | RA 11648 |
 | Marriage age floor | 18 (younger = void, public crime) | RA 11596 |
-| MACR | 15 (15–18 exempt unless discernment) | RA 9344 Sec. 6, as amended |
+| MACR | 15 (15 and under exempt; above 15 and below 18 exempt unless discernment) | RA 9344 Sec. 6, as amended |
 | Adopter minimum age | 25 | RA 11642 |
 | Senior citizen age; discount | 60; 20% + VAT exemption | RA 9994 |
 | Social pension | ≥ ₱1,000/month | RA 11916 |
@@ -252,7 +252,7 @@ See `labor-law.md` for details. Quick map:
 3. **My husband's affair is happening abroad. Can I still file?** Yes, for psychological violence, if you suffer the anguish in the Philippines (*AAA v. BBB*, G.R. No. 212448, 2018).
 4. **Binabastos ako sa kalye at sa chat (catcalling, malaswang mensahe). May kaso ba?** Oo, sa **Safe Spaces Act** (RA 11313). Ang catcalling at wolf-whistling ay may multang ₱1,000 at community service sa unang paglabag (Sec. 11). Ang online sexual harassment ay *prision correccional* o ₱100k–₱500k, at walang prescription (Secs. 14, 36). Mag-report sa barangay, PNP Women and Children Protection Desk, o PNP Anti-Cybercrime Group.
 5. **Is there a law protecting LGBT employees from being fired for being gay?** Not a national SOGIESC law (bill pending as of December 2026). Rely on the Safe Spaces Act (homophobic and transphobic harassment at work, Sec. 16), labor law on just cause for dismissal, local anti-discrimination ordinances where you work, and the CHR.
-6. **Can a 15-year-old be jailed for theft?** No. Children 15 and below are exempt from criminal liability and get intervention (RA 9344 Sec. 6, as amended). Ages 15–18 are exempt unless they acted with discernment, and even then diversion and suspended sentence apply.
+6. **Can a 15-year-old be jailed for theft?** No. Children 15 and below are exempt from criminal liability and get intervention (RA 9344 Sec. 6, as amended). Those above 15 and below 18 are exempt unless they acted with discernment, and even then diversion and suspended sentence apply.
 7. **A 19-year-old had consensual sex with a 15-year-old. Is that rape?** Under RA 11648 sex with a person under 16 is statutory rape. The close-in-age exemption applies only if the gap is ≤ 3 years and the act is consensual, non-abusive and non-exploitative. A 4-year gap does not qualify.
 8. **My grandmother is 85. Is there a cash gift?** Yes. ₱10,000 at 80, 85, 90 and 95, and ₱100,000 at 100 (RA 11982 amending RA 10868), claimable within 1 year of reaching the age, through the NCSC/LGU. Indigent seniors also get a social pension of ≥ ₱1,000/month (RA 11916).
 9. **Can a restaurant refuse the PWD 20% discount?** No. RA 10754 requires 20% plus VAT exemption on the PWD's own consumption; refusal is penalized (RA 7277 as amended). The business recovers the discount as a tax deduction (*Drugstores Ass'n v. NCDA*, 2016).
@@ -271,7 +271,7 @@ As of December 2026 (bill numbers and votes in `recent-developments.md`):
 - **OSAEC/CSAEM amendments** passed the House and are pending Senate second reading. **4Ps amendments** passed the House and are in Senate committee. **AICS Act** stalled at bicam (June 2026) over the "anti-epal" clause.
 - **UHC Act amendments** and the **National Center for Geriatric Health** are pending.
 - **Still missing:** Human Rights Defenders Protection Act; an anti-red-tagging statute; CHR charter (fiscal autonomy, prosecutorial powers); a legal gender recognition law; the Prevention of Adolescent Pregnancy bill (repeatedly refiled; controversial over comprehensive sexuality education).
-- **Implementation gaps:** NCSC transfer of the social pension (RA 11916 deadline was July 2025; EO 96 re-attached the NCSC to the DSWD). Uneven LGU funding of solo-parent subsidies. Bahay Pag-asa coverage. Vape-law enforcement split between the DTI and FDA.
+- **Implementation gaps:** NCSC transfer of the social pension (RA 11916 Sec. 5 gave 3 years from effectivity, so the deadline passed in 2025; EO 96 re-attached the NCSC to the DSWD and kept the program with the DSWD). Uneven LGU funding of solo-parent subsidies. Bahay Pag-asa coverage. Vape-law enforcement split between the DTI and FDA.
 
 ## 17. Verify with
 
@@ -291,7 +291,7 @@ python3 scripts/fetch.py ra 11900 --find "Section 6"       # vape age
 python3 scripts/fetch.py ra 10353 --find "Section 21"      # continuing offense
 python3 scripts/fetch.py eo 96 --year 2025                 # NCSC attachment
 python3 scripts/search.py amparo --type juris
-python3 scripts/search.py "violence against women" --type juris --limit 40
+python3 scripts/fetch.py gr 224946 --find "denial of financial support"   # Acharon (juris titles are party names, so subject searches return nothing)
 python3 scripts/search.py senior citizen --type ra --from 2020
 python3 scripts/fetch.py https://lawphil.net/judjuris/juri2023/jul2023/gr_254753_2023.html --find "red-tagging"
 python3 scripts/fetch.py https://lawphil.net/judjuris/juri2014/apr2014/gr_204819_2014.html --find "WHEREFORE"

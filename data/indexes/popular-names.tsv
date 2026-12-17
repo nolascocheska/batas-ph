@@ -2,7 +2,7 @@ name	number	aliases
 Civil Code of the Philippines	Republic Act No. 386	New Civil Code; Kodigo Sibil; obligations and contracts; property; succession
 Family Code of the Philippines	Executive Order No. 209	issued 1987 (fetch with --year 1987); Kodigo ng Pamilya; marriage; annulment; nullity; legal separation; filiation
 Revised Penal Code	Act No. 3815	RPC; Binagong Kodigo Penal; crimes; felonies
-Labor Code of the Philippines	Presidential Decree No. 442	Kodigo sa Paggawa; employment; termination; wages
+Labor Code of the Philippines	Presidential Decree No. 442	Kodigo sa Paggawa; employment; termination; wages; endo; contractualization; labor-only contracting
 Code of Muslim Personal Laws of the Philippines	Presidential Decree No. 1083	Muslim divorce; Shari'a courts; talaq
 Child and Youth Welfare Code	Presidential Decree No. 603	children; minors
 Local Government Code of 1991	Republic Act No. 7160	LGC; Kodigo ng Pamahalaang Lokal; barangay; LGU; real property tax
@@ -62,7 +62,7 @@ Comprehensive Dangerous Drugs Act of 2002	Republic Act No. 9165	drugs; droga; sh
 Dangerous Drugs Act amendment (chain of custody)	Republic Act No. 10640	Section 21 witnesses amendment 2014
 Anti-Violence Against Women and Their Children Act of 2004	Republic Act No. 9262	VAWC; protection order; karahasan sa kababaihan
 Magna Carta of Women	Republic Act No. 9710	women's rights; gender equality
-Safe Spaces Act	Republic Act No. 11313	Bawal Bastos Law; catcalling; gender-based sexual harassment; online harassment
+Safe Spaces Act	Republic Act No. 11313	Bawal Bastos Law; catcalling; gender-based sexual harassment; online harassment; anti-bastos
 Anti-Sexual Harassment Act of 1995	Republic Act No. 7877	sexual harassment workplace school
 Anti-Rape Law of 1997	Republic Act No. 8353	rape; panggagahasa
 Act Increasing the Age for Determining Statutory Rape	Republic Act No. 11648	age of sexual consent 16; statutory rape
@@ -231,3 +231,91 @@ Trabaho Para sa Bayan Act	Republic Act No. 11962	employment master plan
 Philippine Salt Industry Development Act	Republic Act No. 11985	salt
 Anti-Camcording Act of 2010	Republic Act No. 10088	camcording; piracy
 Executive Order on Freedom of Information	Executive Order No. 2	issued 2016 (fetch with --year 2016); FOI; EO 2 s. 2016; access to information (executive branch only)
+13th Month Pay Law	Presidential Decree No. 851	13th month pay; thirteenth-month pay; Christmas bonus; ika-13 buwan na sahod
+First Time Jobseekers Assistance Act	Republic Act No. 11261	first-time jobseekers; free government documents for first-time job applicants
+Anti-Age Discrimination in Employment Act	Republic Act No. 10911	age discrimination; age limits in job ads
+Home Development Mutual Fund Law of 2009	Republic Act No. 9679	Pag-IBIG Fund Law; HDMF; Pag-IBIG contributions; housing loans
+Alternative Dispute Resolution Act of 2004	Republic Act No. 9285	ADR Act; arbitration; mediation
+Prohibition of discrimination against women in employment	Republic Act No. 6725	descriptive name, not an official short title; equal pay for women; gender discrimination at work
+Centenarians Act of 2016	Republic Act No. 10868	centenarians; cash gift at 100; amended by RA 11982
+Negotiable Instruments Law	Act No. 2031	NIL; checks; promissory notes; bills of exchange
+Prescription of offenses under special laws and ordinances	Act No. 3326	descriptive name, not an official short title; prescriptive periods for special penal laws
+Instituting a Policy of Inclusion and Services for Learners with Disabilities in Support of Inclusive Education Act	Republic Act No. 11650	Inclusive Education Act; learners with disabilities; Inclusive Learning Resource Centers; SPED
+Student Fare Discount Act	Republic Act No. 11314	student fare discount; students; public transport fares
+Malasakit Centers Act	Republic Act No. 11463	Malasakit Center; medical and financial assistance; hospital bills
+Mandatory Reporting of Notifiable Diseases and Health Events of Public Health Concern Act	Republic Act No. 11332	notifiable diseases; epidemics; quarantine violations
+Expanded Breastfeeding Promotion Act of 2009	Republic Act No. 10028	breastfeeding; lactation stations; lactation breaks
+Kalusugan at Nutrisyon ng Mag-Nanay Act	Republic Act No. 11148	First 1000 Days; maternal and child health and nutrition
+Foundling Recognition and Protection Act	Republic Act No. 11767	foundlings; abandoned children with unknown parents
+Age of majority law	Republic Act No. 6809	descriptive name, not an official short title; age of majority; 18 years old; legal age
+Expanded benefits and privileges of persons with disability (2016)	Republic Act No. 10754	descriptive name, not an official short title; PWD VAT exemption; PWD discount
+Amendments to the Magna Carta for Disabled Persons (2007)	Republic Act No. 9442	descriptive name, not an official short title; PWD 20% discount; PWD ID
+Mandatory PhilHealth coverage for persons with disability	Republic Act No. 11228	descriptive name, not an official short title; PWD PhilHealth
+Philippine Teachers Professionalization Act of 1994	Republic Act No. 7836	LET; Licensure Examination for Teachers
+Private Security Services Industry Act	Republic Act No. 11917	security guards; security agencies; replaced RA 5487
+Philippine Pharmacy Act	Republic Act No. 10918	pharmacists; drugstores; pharmacies
+Public Health Emergency Benefits and Allowances for Health Care Workers Act	Republic Act No. 11712	HEA; health emergency allowance; health workers
+Special Protection of Children in Situations of Armed Conflict Act	Republic Act No. 11188	children in armed conflict; child soldiers
+Solo Parents' Welfare Act of 2000	Republic Act No. 8972	original solo parents law; amended by RA 11861
+Investors' Lease Act	Republic Act No. 7652	foreign investors' long-term lease of private land; amended by RA 12252
+Food and Drug Administration (FDA) Act of 2009	Republic Act No. 9711	FDA; food and drug regulation; BFAD
+OTOP Philippines Act	Republic Act No. 11960	One Town, One Product
+Automatic Income Classification of Local Government Units Act	Republic Act No. 11964	LGU income class
+Caregivers' Welfare Act	Republic Act No. 11965	caregivers
+Tatak Pinoy (Proudly Filipino) Act	Republic Act No. 11981	Tatak Pinoy
+No Permit, No Exam Prohibition Act	Republic Act No. 11984	unpaid tuition; exams
+Eddie Garcia Act	Republic Act No. 11996	workers in the movie and television industry
+Negros Island Region Act	Republic Act No. 12000	NIR
+Free College Entrance Examinations Act	Republic Act No. 12006	entrance exam fees
+Loss and Damage Fund Board Act	Republic Act No. 12019	climate change
+Ligtas Pinoy Centers Act	Republic Act No. 12076	evacuation centers
+Student Loan Payment Moratorium During Disasters and Emergencies Act	Republic Act No. 12077	student loans
+Basic Education Mental Health and Well-Being Promotion Act	Republic Act No. 12080	school mental health
+Philippine Natural Gas Industry Development Act	Republic Act No. 12120	natural gas; LNG
+Expanded Tertiary Education Equivalency and Accreditation Program (ETEEAP) Act	Republic Act No. 12124	ETEEAP
+Economy, Planning and Development Act	Republic Act No. 12145	NEDA renamed Department of Economy, Planning, and Development; DEPDev
+Chemical Weapons Prohibition Act	Republic Act No. 12174	chemical weapons
+Free Legal Assistance for Military and Uniformed Personnel Act	Republic Act No. 12177	soldiers; police; legal assistance
+PHIVOLCS Modernization Act	Republic Act No. 12180	PHIVOLCS; volcanology; seismology
+Capital Markets Efficiency Promotion Act	Republic Act No. 12214	CMEPA; stock transaction tax; interest income tax
+Government Optimization Act	Republic Act No. 12231	rightsizing
+Konektadong Pinoy Act	Republic Act No. 12234	open access; data transmission; internet
+Enhanced Fiscal Regime for Large-Scale Metallic Mining Act	Republic Act No. 12253	mining fiscal regime
+E-Governance Act	Republic Act No. 12254	e-government; ICT Academy
+Career Progression System for Public School Teachers and School Leaders Act	Republic Act No. 12288	teachers; promotion
+Philippine National Nuclear Energy Safety Act	Republic Act No. 12305	nuclear
+Animal Industry Development and Competitiveness Act	Republic Act No. 12308	Bureau of Animal Industry; livestock
+Free Funeral Services Act	Republic Act No. 12309	funeral; burial assistance
+Expanded Philippine Science High School (PSHS) System Act	Republic Act No. 12310	Pisay; PSHS
+Anti-POGO Act of 2025	Republic Act No. 12312	POGO ban; offshore gaming; repeals RA 11590
+Mother tongue instruction made optional, Kindergarten to Grade 3 (2024)	Republic Act No. 12027	descriptive name, not an official short title; MTB-MLE; mother tongue; amends RA 10533
+Rice tariffication amendments (2024)	Republic Act No. 12078	descriptive name, not an official short title; Rice Tariffication Law; Agricultural Tariffication Act; amends RA 8178 as amended by RA 11203
+VAT refund for non-resident tourists (2024)	Republic Act No. 12079	descriptive name, not an official short title; tourist VAT refund; NIRC Sec. 112-A
+Early childhood care and development system (2025)	Republic Act No. 12199	descriptive name, not an official short title; ECCD; daycare; repeals the Early Years Act (RA 10410)
+Motorcycle safety measures and penalties (2025)	Republic Act No. 12209	descriptive name, not an official short title; motorcycle plates; amends the Motorcycle Crime Prevention Act (RA 11235)
+Term of office of barangay and SK officials (2025)	Republic Act No. 12232	descriptive name, not an official short title; barangay term; SK term; amended by RA 12326
+Foreign investors' land leases up to 99 years (2025)	Republic Act No. 12252	descriptive name, not an official short title; 99-year lease; amends the Investors' Lease Act (RA 7652)
+Right-of-way acquisition reforms (2025)	Republic Act No. 12289	descriptive name, not an official short title; right of way; expropriation for infrastructure; amends RA 10752
+Equitable access to Shari'ah courts (2025)	Republic Act No. 12304	descriptive name, not an official short title; Shari'ah courts; amends RA 9997
+Fuel excise tax suspension (2026)	Republic Act No. 12316	descriptive name, not an official short title; suspend or reduce excise tax on petroleum products; NIRC Sec. 148
+Reset of the first BARMM regular elections (2026)	Republic Act No. 12317	descriptive name, not an official short title; Bangsamoro elections; amends RA 11054 (Bangsamoro Organic Law)
+Pedagogical flexibility in basic education (2026)	Republic Act No. 12322	descriptive name, not an official short title; DepEd; amends RA 10533
+Free tuition law amendments (2026)	Republic Act No. 12325	descriptive name, not an official short title; Universal Access to Quality Tertiary Education Act; amends RA 10931
+Five-year term for barangay and SK officials (2026)	Republic Act No. 12326	descriptive name, not an official short title; barangay term of office; amends RA 12232
+Basic Education Voucher Assistance Program (2026)	Republic Act No. 12327	descriptive name, not an official short title; school vouchers; GASTPE; Bureau of Private Education
+Food Safety Act of 2013	Republic Act No. 10611	food safety; food business operators; FBO; restaurants; LGU food safety
+Barangay Micro Business Enterprises (BMBE) Act of 2002	Republic Act No. 9178	BMBE; micro business; Negosyo Center; income tax exemption; minimum wage exemption
+Go Negosyo Act	Republic Act No. 10644	Negosyo Center; MSMEs; BMBE certificate of authority
+Magna Carta for Micro, Small and Medium Enterprises (MSMEs)	Republic Act No. 9501	MSME; Magna Carta for MSMEs; small business
+Service Charge Law	Republic Act No. 11360	service charge; restaurants; hotels; 100% to employees
+Philippine Food Fortification Act of 2000	Republic Act No. 8976	food fortification; fortified rice, flour, oil, sugar
+ASIN Law (salt iodization)	Republic Act No. 8172	ASIN Law; iodized salt; salt iodization
+Philippine Halal Export Development and Promotion Act of 2016	Republic Act No. 10817	halal; halal certification
+Organic Agriculture Act of 2010	Republic Act No. 10068	organic; organic certification
+Business Name Law	Act No. 3883	business name; DTI business name registration; sole proprietorship; trade name
+Holiday Economics Law	Republic Act No. 9492	national holidays; holiday economics; moving holidays
+Tourism Act of 2009	Republic Act No. 9593	tourism; DOT accreditation
+Expanded Senior Citizens Act of 2003	Republic Act No. 9257	senior citizen discount (2003); amended by RA 9994
+Anti-Child Labor Law (Worst Forms of Child Labor)	Republic Act No. 9231	child labor; working child; worst forms of child labor; amends RA 7610
+Milk Code	Executive Order No. 51	issued 1986 (fetch with --year 1986); breastmilk substitutes; infant formula marketing
+Smoke-Free Environments Order	Executive Order No. 26	issued 2017 (fetch with --year 2017); smoking ban; smoke-free; public places

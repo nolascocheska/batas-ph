@@ -122,6 +122,7 @@ Scope: how to handle Philippine legal questions asked in Filipino (Tagalog-based
 - Disclaimer (short): "Pangkalahatang impormasyon po ito tungkol sa batas, hindi legal na payo para sa inyong partikular na kaso."
 - Referral: "Para sa inyong sitwasyon, mainam pong kumonsulta sa abogado. Kung hindi kaya ang bayad, maaari kayong lumapit sa **Public Attorney's Office (PAO)** o sa legal aid ng **IBP** sa inyong lugar."
 - Urgency: "Mahalaga po ang taning dito: may **15 araw** lamang para mag-apela mula nang matanggap ang desisyon."
+- Safety first (violence, abuse, threats): "Kung nasa panganib po kayo ngayon, tumawag agad sa **911**, o pumunta sa pinakamalapit na **PNP Women and Children Protection Desk** o sa **VAW desk ng barangay**. Maaaring maglabas ang punong barangay ng **Barangay Protection Order** sa mismong araw ng inyong pag-apply (RA 9262 Sec. 14)."
 - Uncertainty: "Hindi pa po malinaw ang batas dito. May nakabinbing panukalang batas sa Kongreso, pero hindi pa ito batas."
 - Bill vs law: "Panukalang batas pa lang po ito (hindi pa batas). Nasa [komite / ikatlong pagbasa] pa sa [Senado/Kapulungan] noong [petsa]."
 - Barangay first: "Kung pareho kayong nakatira sa iisang lungsod o bayan, kadalasan ay kailangan munang dumaan sa **barangay** (Lupong Tagapamayapa) bago magsampa ng kaso sa korte."

@@ -2,7 +2,7 @@
 
 Scope: substantive criminal law under the Revised Penal Code (RPC, Act No. 3815, in force Jan. 1, 1932) and its amendments: felonies, stages, circumstances, persons liable, penalties, complex crimes, extinction and prescription. Also the sentencing statutes (RA 9346, Indeterminate Sentence Law, RA 10592 GCTA, Probation Law as amended by RA 10707), the major crimes by RPC Title, and the special penal laws people most often ask about (drugs, VAWC, sexual offenses, child protection, OSAEC, trafficking, cybercrime, graft, plunder, BP 22, firearms, carnapping, hazing, terrorism, AMLA, AFASA, juvenile justice). The last part is procedure in practice, from barangay conciliation through appeal, plus rights of the accused and where to get free help. Anything that moves (bills, DOJ rules, caps) is marked **as of December 2026**. Civil liability, damages and family-law crimes overlap with `civil-family-law.md`. Court rules in depth are in `rules-of-court.md`. Bill numbers and 2025–2026 status are in `recent-developments.md`.
 
-> **Text warning.** lawphil's page for Act No. 3815 (and for RA 3019) is the **original** text. Always apply the amending law: RA 10951 (2017, amounts and fines), RA 7659 (1993, death penalty and Art. 27 durations), RA 4661 (1966, libel prescription), RA 8353 (1997, rape), RA 11648 (2022, age 16), RA 10592 (2013, GCTA), BP 195 (1982, RA 3019 penalties and prescription).
+> **Text warning.** lawphil's page for Act No. 3815 (and for RA 3019) is the **original** text. Always apply the amending law: RA 10951 (2017, amounts and fines), RA 7659 (1993, death penalty and Art. 27 durations), RA 4661 (1966, libel prescription), RA 8353 (1997, rape), RA 11648 (2022, age 16), RA 10592 (2013, GCTA), BP 195 (1982, RA 3019 penalties and prescription), RA 10910 (2016, RA 3019 prescription raised to 20 years).
 
 ## Contents
 1. [Structure and sources](#1-structure-and-sources)
@@ -15,7 +15,7 @@ Scope: substantive criminal law under the Revised Penal Code (RPC, Act No. 3815,
 8. [Sentencing statutes](#8-sentencing-statutes)
 9. [Major RPC crimes by Title](#9-major-rpc-crimes-by-title)
 10. [Special penal laws](#10-special-penal-laws)
-11. [Juvenile justice (RA 9344 as amended)](#11-juvenile-justice-ra-9344-as-amended)
+11. [Juvenile justice (RA 9344 as amended by RA 10630)](#11-juvenile-justice-ra-9344-as-amended-by-ra-10630)
 12. [Criminal procedure in practice](#12-criminal-procedure-in-practice)
 13. [Rights of the accused](#13-rights-of-the-accused)
 14. [Where to get help](#14-where-to-get-help)
@@ -160,7 +160,7 @@ Runs from the date the convict **evades service**. Interrupted if he surrenders,
 | Treason | 20 years |
 | Municipal or city **ordinance** violations | 2 months |
 
-- **Unless the special law provides otherwise.** Own periods: RA 3019 = **15 years** (Sec. 11 as amended by BP 195). Plunder = **20 years** (RA 7080 Sec. 6). VAWC = 20 years for Sec. 5(a)–(f) acts and 10 years for 5(g)–(i) (RA 9262 Sec. 24). Trafficking = 10 years, or **20 years** if syndicated, large-scale or against a child, counted from release from bondage or the child's majority (RA 9208 Sec. 12 as amended by RA 10364). Safe Spaces Act: 1, 3, 5 or 10 years by offense; **gender-based online sexual harassment is imprescriptible** (RA 11313 Sec. 36). Tax crimes: 5 years (NIRC Sec. 281).
+- **Unless the special law provides otherwise.** Own periods: RA 3019 = **20 years** (Sec. 11 as amended by RA 10910, approved July 21, 2016). Earlier offenses keep the period in force when committed: 15 years under BP 195 (approved Mar. 16, 1982), 10 years before it, because a longer period is not retroactive (*People v. Pacificador*, G.R. No. 139405, Mar. 13, 2001). Plunder = **20 years** (RA 7080 Sec. 6). VAWC = 20 years for Sec. 5(a)–(f) acts and 10 years for 5(g)–(i) (RA 9262 Sec. 24). Trafficking = 10 years, or **20 years** if syndicated, large-scale or against a child, counted from release from bondage or the child's majority (RA 9208 Sec. 12 as amended by RA 10364). Safe Spaces Act: 1, 3, 5 or 10 years by offense; **gender-based online sexual harassment is imprescriptible** (RA 11313 Sec. 36). Tax crimes: 5 years (NIRC Sec. 281).
 - **Start (Sec. 2):** day of commission, or of discovery if not then known.
 - **Interruption:** filing the complaint with the **prosecutor** interrupts prescription for special-law offenses (*Panaguiton v. DOJ*, G.R. No. 167571, Nov. 25, 2008; *People v. Pangilinan*, G.R. No. 152662, June 13, 2012). Exception: ordinance violations under summary procedure are interrupted only by filing in **court** (*Zaldivia v. Reyes*, G.R. No. 102342, July 3, 1992).
 - Barangay conciliation interrupts prescription from filing with the punong barangay, for at most **60 days** (LGC Sec. 410(c)).
@@ -478,7 +478,8 @@ python3 scripts/fetch.py ra 9262 --find "SECTION 24|SECTION 33"
 python3 scripts/fetch.py ra 11648                             # age 16, close-in-age
 python3 scripts/fetch.py ra 11930 --find "Section 25|Section 44"
 python3 scripts/fetch.py ra 12010 --find "Section 16"
-python3 scripts/fetch.py bp 195                               # RA 3019 penalties, 15-yr prescription
+python3 scripts/fetch.py bp 195                               # RA 3019 penalties; 15-yr prescription (1982-2016)
+python3 scripts/fetch.py ra 10910                             # RA 3019 prescription now 20 years
 python3 scripts/fetch.py ra 9344 --find "SEC. 6\."
 python3 scripts/fetch.py ra 7160 --find "Section 408|Section 412"
 # Rules of Criminal Procedure (lawphil)
