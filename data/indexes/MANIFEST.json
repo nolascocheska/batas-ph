@@ -11,63 +11,63 @@
     "records": 12073,
     "source_total": 12073,
     "latest_date": "2026-11-12",
-    "built": "2026-12-01"
+    "built": "2026-12-16"
   },
   "acts": {
     "label": "Acts of the Philippine Commission / Legislature (1900-1935)",
     "records": 4279,
     "source_total": 4279,
     "latest_date": "1935-11-14",
-    "built": "2026-12-01"
+    "built": "2026-12-16"
   },
   "commonwealth-acts": {
     "label": "Commonwealth Acts (1935-1946)",
     "records": 733,
     "source_total": 733,
     "latest_date": "1946-07-03",
-    "built": "2026-12-01"
+    "built": "2026-12-16"
   },
   "batas-pambansa": {
     "label": "Batas Pambansa (1978-1985)",
     "records": 891,
     "source_total": 891,
     "latest_date": "1986-12-18",
-    "built": "2026-12-01"
+    "built": "2026-12-16"
   },
   "presidential-decrees": {
     "label": "Presidential Decrees (Marcos Sr., 1972-1986)",
     "records": 1698,
     "source_total": 1698,
     "latest_date": "1984-03-29",
-    "built": "2026-12-01"
+    "built": "2026-12-16"
   },
   "executive-orders": {
     "label": "Executive Orders",
     "records": 5904,
     "source_total": 5904,
     "latest_date": "2026-11-12",
-    "built": "2026-12-01"
+    "built": "2026-12-16"
   },
   "administrative-orders": {
     "label": "Administrative Orders (Office of the President)",
-    "records": 2858,
-    "source_total": 2858,
-    "latest_date": "2026-09-30",
-    "built": "2026-12-01"
+    "records": 2860,
+    "source_total": 2860,
+    "latest_date": "2026-12-14",
+    "built": "2026-12-16"
   },
   "memorandum-orders": {
     "label": "Memorandum Orders (Office of the President)",
     "records": 2439,
     "source_total": 2439,
     "latest_date": "2026-11-12",
-    "built": "2026-12-01"
+    "built": "2026-12-16"
   },
   "memorandum-circulars": {
     "label": "Memorandum Circulars (Office of the President)",
-    "records": 2269,
-    "source_total": 2269,
-    "latest_date": "2026-11-23",
-    "built": "2026-12-01"
+    "records": 2270,
+    "source_total": 2270,
+    "latest_date": "2026-12-02",
+    "built": "2026-12-16"
   },
   "proclamations": {
     "label": "Presidential Proclamations",
