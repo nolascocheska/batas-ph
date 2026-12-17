@@ -226,7 +226,7 @@ Because Sec. 19 is void, there is **no general executive power to block websites
 - **Prescription is ONE YEAR, counted from discovery.**
   - *Causing v. People*, G.R. No. 258524. The **Decision of Oct. 11, 2023** (Third Division) held that cyberlibel prescribes in **one year** under RPC Art. 90(4), reckoned **from discovery by the offended party, the authorities or their agents** (Art. 91), not from posting.
   - The **En Banc Resolution of Apr. 8, 2026** denied the MRs of both the accused and the OSG. It reaffirmed the one-year period, rejected the OSG's **15-year** theory (Art. 90(2), afflictive penalty), and held that *Tolentino v. People* (unsigned 1st Division resolution, Aug. 6, 2018) is **not doctrinal**. Because there is no constructive-notice rule for online posts, discovery is a question of fact.
-  - Prescription defenses usually need evidence at trial rather than a motion to quash. Concurring opinions (Leonen J.) urged decriminalizing libel against public figures.
+  - Prescription defenses usually need evidence at trial rather than a motion to quash. Leonen J.'s concurring opinion urged decriminalizing libel against public figures.
 - **Venue.** Use RPC Art. 360 rules. Internet accessibility alone does not create venue. File where the offended party actually resided when the offense was committed, or, for a public officer, where they held office, or where the material was first published (*Bonifacio v. RTC of Makati*, G.R. No. 184800, May 5, 2010).
 - **Double jeopardy.** A person cannot be charged with both online libel and RPC libel for the same post (*Disini*).
 
@@ -425,7 +425,7 @@ Remedies for **non-consensual intimate images or deepfakes**:
   - Bans recruitment for offshore gaming, treating it as a trafficking-type offense (Sec. 9).
   - Sets up a DOLE worker-transition program (Sec. 10) and an oversight committee (Sec. 11).
   - **Penalties (Sec. 13):**
-    - First offense: **6–8 years** and a fine of **at least ₱15M**, per the lawphil text [verify: news reports ₱300k–₱15M; signed text unseen].
+    - First offense: **6–8 years** and a fine of **₱300,000–₱15M** (signed text, lawphil.net/statutes/repacts/ra2025/pdf/ra_12312_2025.pdf, p. 8). The lawphil HTML text wrongly drops the ₱300,000 floor and reads "not less than ₱15M".
     - Second offense: 8 yrs 1 day–10 yrs and ₱15M–₱30M.
     - Third offense: 10 yrs 1 day–12 yrs and ₱30M–₱50M.
     - Responsible officers are liable, aliens are deported, public officials get the maximum, and **probation is unavailable**.
@@ -466,7 +466,7 @@ Remedies for **non-consensual intimate images or deepfakes**:
 | Konektadong Pinoy cybersecurity certification | Within 2 years of NTC registration | RA 12234 Sec. 9 |
 | Spectrum import permit deemed approved | 7 days | RA 12234 Sec. 10(g) |
 | Critical infrastructure cap (non-reciprocating) | 50% | RA 11659 Sec. 25 |
-| Anti-POGO (1st offense) | 6–8 yrs and a fine of **at least ₱15M** (statute text; some early news reports said ₱300k–₱15M, which doesn't match Sec. 13) | RA 12312 Sec. 13 |
+| Anti-POGO (1st offense) | 6–8 yrs and a fine of **₱300,000–₱15M** (signed text; the lawphil HTML wrongly reads "not less than ₱15M") | RA 12312 Sec. 13 |
 | POGO cessation deadline | Dec. 31, 2024 | EO 74 Sec. 2(d) |
 | Startup FIA minimum | US$100,000 | FIA Sec. 7 (RA 11647) |
 
@@ -492,7 +492,7 @@ Remedies for **non-consensual intimate images or deepfakes**:
 ## 17. Reforms, pending bills and legal gaps (as of December 2026)
 - **AI.** No statute. EO 131 is coordination-only. AI and deepfake bills are pending, but there are no binding AI risk rules, no AI incident reporting, and no provenance or watermark mandates.
 - **Disinformation.** HB 9465 (Digital Media Anti-False Information Act) passed the House and is pending in the Senate. It raises free-speech concerns: vagueness and executive takedowns, especially after *Disini* voided Sec. 19.
-- **Libel decriminalization.** It is urged in concurring opinions in *Causing* (2026) and by bills: SB 250, 476 and 810, and HB 441, 1188 and 6187 (CHR statement, Jan. 28, 2026, chr.gov.ph/chr-supports-legislative-initiatives-to-decriminalize-libel-and-cyberlibel/). Cyberlibel remains criminal.
+- **Libel decriminalization.** It is urged in Leonen J.'s concurring opinion in *Causing* (2026) and by bills: SB 250, 476 and 810, and HB 441, 1188 and 6187 (CHR statement, Jan. 28, 2026, chr.gov.ph/chr-supports-legislative-initiatives-to-decriminalize-libel-and-cyberlibel/). Cyberlibel remains criminal.
 - **DPA amendment bills** (on the NPC's powers, fines and cross-border rules) recur [verify: 20th Congress bill numbers not found]. The NPC's administrative fines rest on circulars rather than express statutory fine schedules, which invites challenges.
 - **Cybersecurity Act.** Pending. The current framework is EO 58, s. 2024, the RA 12254 CII provisions, and RA 11659 audits.
 - **Website blocking.** There is no general power since *Disini*. Sector-specific powers exist under RA 11967, RA 12023, RA 11930 and RA 12312. There is no anti-piracy site-blocking law (corporate file §13).
@@ -517,11 +517,11 @@ python3 scripts/fetch.py ra 11967 --find "Section 26"            # platform subs
 python3 scripts/fetch.py ra 12010 --find "Section 7"             # 30-day hold
 python3 scripts/fetch.py ra 11934 --find "Section 11"            # SIM penalties
 python3 scripts/fetch.py ra 12234 --find "Section 8"             # NTC registration, no franchise
-python3 scripts/fetch.py ra 12312 --find "Section 13"            # Anti-POGO penalties
+python3 scripts/fetch.py ra 12312 --find "Section 13"            # Anti-POGO penalties (HTML drops the ₱300k floor; check the PDF, p. 8)
 python3 scripts/fetch.py ra 12023 --find "108-A"                 # digital services VAT
 python3 scripts/fetch.py eo 119 --year 2026 --find "Section 7"   # data residency
 python3 scripts/search.py "artificial intelligence" --type eo    # EO 131 (PDF-only on lawphil)
-python3 scripts/search.py "data privacy" --type juris
+python3 scripts/search.py "habeas data" --type juris              # habeas data cases (juris titles are party names)
 python3 scripts/search.py cybercrime --type ra
 ```
 NPC circulars and advisories (privacy.gov.ph), BSP AFASA rules, SEC lending MCs and SC notarial rules are not reliably on lawphil, and privacy.gov.ph blocks automated fetching. Confirm them with a web search before quoting numbers or dates.

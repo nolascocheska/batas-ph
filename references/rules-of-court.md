@@ -10,6 +10,18 @@ Scope:
 
 For courts and jurisdiction, see `legal-system.md` §8. Always confirm periods against the current rule text (`python3 scripts/search.py "A.M. No." --type other`, the SC E-Library, or the SC website), because the SC amends rules often. As of December 1, 2026.
 
+## Contents
+- [Key periods (quick table)](#key-periods-quick-table)
+- [Recent SC rules and issuances indexed from the SC E-Library (2023–2026)](#recent-sc-rules-and-issuances-indexed-from-the-sc-e-library-20232026)
+- [Current rules and SC procedural issuances (detail)](#current-rules-and-sc-procedural-issuances-detail)
+  - [2A. Core rules](#2a-core-rules)
+  - [2B. Special writs and protective rules](#2b-special-writs-and-protective-rules)
+  - [2C. Criminal process, warrants and plea bargaining](#2c-criminal-process-warrants-and-plea-bargaining)
+  - [2D. First-level courts: summary procedure and small claims](#2d-first-level-courts-summary-procedure-and-small-claims)
+  - [2E. Lawyers, judges and court personnel](#2e-lawyers-judges-and-court-personnel)
+  - [2F. Courts, technology and notarial practice](#2f-courts-technology-and-notarial-practice)
+  - [2G. Strategy, style and other items](#2g-strategy-style-and-other-items)
+
 ## Key periods (quick table)
 
 | Step | Period | Source |
