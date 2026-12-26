@@ -27,6 +27,20 @@ class Contract(unittest.TestCase):
         self.assertEqual(p.returncode, 1, p.stdout)
         self.assertIn("221029", p.stdout)
 
+    def test_wrong_year_in_a_filipino_date_is_a_problem(self):
+        p = check("Ayon sa *Republic v. Manalo*, G.R. No. 221029, Abril 24, 2019.\n")
+        self.assertEqual(p.returncode, 1, p.stdout)
+        self.assertIn("2019", p.stdout)
+
+    def test_wrong_year_in_a_day_first_date_is_a_problem(self):
+        p = check("*Republic v. Manalo*, G.R. No. 221029, 24 April 2019.\n")
+        self.assertEqual(p.returncode, 1, p.stdout)
+
+    def test_right_year_in_filipino_and_day_first_dates_passes(self):
+        p = check("*Republic v. Manalo* (G.R. No. 221029, Abril 24, 2018).\n"
+                  "*Tañada v. Tuvera*, G.R. No. L-63915, 29 December 1986.\n")
+        self.assertEqual(p.returncode, 0, p.stdout)
+
     def test_unknown_decision_is_a_problem(self):
         p = check("*People v. Nobody*, G.R. No. 999999, Jan. 5, 2020.\n")
         self.assertEqual(p.returncode, 1, p.stdout)
