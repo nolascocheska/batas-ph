@@ -10,7 +10,8 @@ What it checks:
   G.R. Nos.  "G.R. No. 221029, Apr. 24, 2018", "GR No. L-63915", "G.R. Nos. 1 & 2", "G.R. Blg. 1",
              e-filing numbers ("G.R. No. E-00411"),
              and Markdown tables with a "G.R. No." column. The number must exist; the year must
-             match when a date follows; and the case name written before it ("*Republic v. Manalo*
+             match when a date follows (month or day first, English or Filipino: "Apr. 24, 2018",
+             "24 April 2018", "Abril 24, 2018"); and the case name written before it ("*Republic v. Manalo*
              (G.R. No. ...") must share a party name with the index title. That last check catches
              a real G.R. No. attached to the wrong case, the most damaging citation error.
   Statutes   RA, PD, BP, Commonwealth Act and Act numbers must exist in their indexes. An Executive
@@ -38,15 +39,27 @@ except ImportError:  # pragma: no cover - the name check is skipped if the modul
 HERE = os.path.dirname(os.path.abspath(__file__))
 INDEX = os.path.join(os.path.dirname(HERE), "data", "indexes")
 
-MONTHS = {}
-for _i, _names in enumerate([("jan", "january"), ("feb", "february"), ("mar", "march"),
-                             ("apr", "april"), ("may",), ("jun", "june"), ("jul", "july"),
-                             ("aug", "august"), ("sep", "sept", "september"), ("oct", "october"),
-                             ("nov", "november"), ("dec", "december")], 1):
+MONTHS = {}  # English, then Filipino ("Abril 24, 2018"), month names
+for _i, _names in enumerate([("jan", "january", "enero"), ("feb", "february", "pebrero", "febrero"),
+                             ("mar", "march", "marso"), ("apr", "april", "abril"), ("may", "mayo"),
+                             ("jun", "june", "hunyo"), ("jul", "july", "hulyo"), ("aug", "august", "agosto"),
+                             ("sep", "sept", "september", "setyembre", "septiyembre", "setiyembre"),
+                             ("oct", "october", "oktubre"), ("nov", "november", "nobyembre"),
+                             ("dec", "december", "disyembre", "disiyembre")], 1):
     for _n in _names:
         MONTHS[_n] = _i
 MON = "|".join(sorted(MONTHS, key=len, reverse=True))
-DATE = re.compile(rf"\b({MON})\.?\s+\d{{1,2}},?\s+((?:18|19|20)\d\d)\b", re.I)
+DATE = re.compile(rf"\b({MON})\.?\s+\d{{1,2}},?\s+((?:18|19|20)\d\d)\b", re.I)  # April 24, 2018
+DATE_DMY = re.compile(rf"\b\d{{1,2}}\s+({MON})\.?,?\s+((?:18|19|20)\d\d)\b", re.I)  # 24 April 2018
+
+
+def find_date(s):
+    """The first date in s, month first or day first: (month number, year) or (None, None)."""
+    found = [m for m in (DATE.search(s), DATE_DMY.search(s)) if m]
+    if not found:
+        return None, None
+    m = min(found, key=lambda x: x.start())
+    return MONTHS[m.group(1).lower()], m.group(2)
 GR = re.compile(r"\bG\.?\s?R\.?\s?(?:Nos?\.?|Blg\.?)\s*((?:L-|E-)?\d[\d-]*)", re.I)
 ITALIC = re.compile(r"\*([^*\n]{3,160})\*|(?<![\w])_([^_\n]{3,160})_(?![\w])")
 VERSUS = re.compile(r"\s(?:v\.|vs\.?|versus|laban sa)\s", re.I)
@@ -212,11 +225,9 @@ def table_citations(lines):
                         if m and case_col is not None and case_col < len(cells):
                             case = re.sub(r"[*_]", "", cells[case_col]).strip()
                         if m and date_col is not None and date_col < len(cells):
-                            dm = DATE.search(cells[date_col])
+                            month, year = find_date(cells[date_col])
                             ym = re.search(r"\b(?:18|19|20)\d\d\b", cells[date_col])
-                            if dm:
-                                month, year = MONTHS[dm.group(1).lower()], dm.group(2)
-                            elif ym:
+                            if not year and ym:
                                 year = ym.group(0)
                     if m:
                         case = case if case and VERSUS.search(f" {case} ") else None
@@ -291,9 +302,7 @@ def main(argv):
             # a date belongs to this citation if it follows within 100 chars, before any other G.R.
             tail = text[m.end(): m.end() + 100].split("\n")[0]
             nxt = GR.search(tail)
-            dm = DATE.search(tail[: nxt.start()] if nxt else tail)
-            year = dm.group(2) if dm else None
-            month = MONTHS[dm.group(1).lower()] if dm else None
+            month, year = find_date(tail[: nxt.start()] if nxt else tail)
             check_gr(line_no, num, year, month, case_before(text, m.start(), line_start))
 
         for line_no, num, year, month, case in table_citations(lines):
