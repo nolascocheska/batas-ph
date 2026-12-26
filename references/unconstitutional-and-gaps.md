@@ -14,6 +14,14 @@ Use Part 1 when someone asks whether a law is "valid", "illegal", "unlawful" or 
 
 ---
 
+## Contents
+- [PART 1 — Laws, provisions and issuances declared unconstitutional or void](#part-1--laws-provisions-and-issuances-declared-unconstitutional-or-void)
+  - [1A. Statutes and statutory provisions](#1a-statutes-and-statutory-provisions)
+  - [1B. Executive, administrative and local issuances, and official acts](#1b-executive-administrative-and-local-issuances-and-official-acts)
+  - [1C. Items asked about but not confirmed](#1c-items-asked-about-but-not-confirmed)
+  - [1D. Key doctrines on invalidity (short)](#1d-key-doctrines-on-invalidity-short)
+- [PART 2 — Legal gaps and the reform agenda (as of December 2026)](#part-2--legal-gaps-and-the-reform-agenda-as-of-december-2026)
+
 ## PART 1 — Laws, provisions and issuances declared unconstitutional or void
 
 ### 1A. Statutes and statutory provisions

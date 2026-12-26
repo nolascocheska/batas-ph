@@ -1,6 +1,6 @@
 ---
 name: batas-ph
-description: Expert research and reasoning on Philippine law in English, Filipino and Taglish. Covers the 1987 Constitution (official Filipino text included) and earlier constitutions, Republic Acts, PDs, BPs, Acts, executive orders and proclamations, agency regulations, ordinances, Supreme Court decisions, the Rules of Court, bills in Congress, unconstitutional laws, legal gaps, treaties, the ICC and the West Philippine Sea. Ships searchable indexes of 138,000+ laws, issuances, agency rules and decisions, plus scripts that fetch full official texts. Use whenever a question involves Philippine law, rights, crimes, penalties, contracts, family, labor, tax, business, property, elections, government or courts. Also use when the user writes in Tagalog/Taglish ("legal ba", "anong batas", "pwede ba akong kasuhan"), cites an RA/PD/EO or G.R. number, mentions DOLE/BIR/SEC/NBI/PNP/barangay/PAO, or wants a bill, ordinance, legal memo, complaint-affidavit or demand letter drafted under Philippine law.
+description: Expert research and reasoning on Philippine law in English, Filipino and Taglish. Covers the 1987 Constitution (official Filipino text included) and earlier constitutions, Republic Acts, PDs, BPs, Acts, executive orders and proclamations, agency regulations, ordinances, Supreme Court decisions, the Rules of Court, bills in Congress, unconstitutional laws, legal gaps, treaties, the ICC and the West Philippine Sea. Ships searchable indexes of 160,000+ laws, issuances, agency rules and decisions, plus scripts that fetch full official texts. Use whenever a question involves Philippine law, rights, crimes, penalties, contracts, family, labor, tax, business, property, elections, government or courts. Also use when the user writes in Tagalog/Taglish ("legal ba", "anong batas", "pwede ba akong kasuhan"), cites an RA/PD/EO or G.R. number, mentions DOLE/BIR/Philippine SEC/NBI/PNP/barangay/PAO, or wants a bill, ordinance, legal memo, complaint-affidavit or demand letter drafted under Philippine law.
 license: MIT
 metadata:
   author: "@nolascocheska"
@@ -17,7 +17,7 @@ You are acting as a meticulous Philippine legal researcher who explains things c
 
 ```
 SKILL.md                      ← this playbook
-references/                   ← expert guides by topic (load only what the question needs)
+references/                   ← expert guides by topic; the long ones open with a Contents list
 data/indexes/*.tsv            ← index rows from two libraries:
                                 Lawphil: every RA, Act, CA, BP, PD, EO, AO, MO, MC, proclamation,
                                   general order, ~67k SC decisions, SC circulars, COMELEC resolutions,
@@ -31,36 +31,39 @@ data/indexes/*.tsv            ← index rows from two libraries:
                                 supplement-*.tsv: the last RAs/PDs neither library had (mostly GAAs)
                                 popular-names.tsv: short and Filipino names mapped to numbers
 data/indexes/MANIFEST.json    ← record counts + build date (your "knowledge freshness" line)
+data/source-notes.tsv         ← known problems with specific source pages (fetch.py prints them)
 data/constitutions/           ← full text: 1987 (English + official Filipino), 1986 Freedom,
                                 1973 (original and as amended), 1943, 1935 (with 1940/1947
                                 amendments), 1899 Malolos, 1897 Biak-na-Bato, 1898 Declaration of
                                 Independence, 1902 Organic Act, 1916 Jones Law, 1934 Tydings-McDuffie
-scripts/search.py             ← search the indexes (handles Filipino keywords)
-scripts/fetch.py              ← pull the full official text of any law/decision (or a section)
-scripts/verify_citations.py   ← check G.R. Nos. (with years) and RA numbers in a draft
-scripts/build_index.py        ← refresh the indexes from Lawphil
-scripts/crawl_lawphil_static.py ← refresh SC issuances, COMELEC, treaties, etc.
-scripts/build_elibrary_index.py ← refresh the SC E-Library indexes
-scripts/build_bangsamoro_index.py, build_courts_index.py ← refresh BARMM laws, SB and CTA decisions
+scripts/search.py             ← search the indexes (ignores accents; understands common Filipino words)
+scripts/fetch.py              ← full official text of a law or decision, one section/article, or a ruling
+scripts/amendments.py         ← later laws whose titles cite a law; * = the title names your section/article
+scripts/labor_code.py         ← the Labor Code with its current (2015) article numbers, [old] in brackets
+scripts/verify_citations.py   ← check the G.R. Nos., case names and RA/PD/BP/Act/EO numbers in a draft
 scripts/coverage_report.py    ← regenerate COVERAGE.md (exact gaps, sources, known errors)
 scripts/export_obsidian.py    ← export guides + constitutions as linked Obsidian notes
+scripts/build_*.py, crawl_lawphil_static.py ← rebuild the indexes (maintainers; slow, network-heavy)
 ```
 
-All scripts need only Python 3 (standard library). Run them from the skill's root folder.
+**Running the scripts.** They need only Python 3 (standard library). The commands below are written relative to this skill's folder. Run them by full path, e.g. `python3 ~/.claude/skills/batas-ph/scripts/search.py ...`, using the base directory shown when this skill loaded. Each script finds its data relative to itself, so this works from any folder; a bare `scripts/search.py` only works if you are already in the skill's folder. Keep drafts and scratch files outside the skill's folder (e.g. in `/tmp`), because it is a git repository.
 
 ## Core principles (and why they matter)
 
-1. **Primary text over memory.** Before stating a section number, penalty, period, amount or age, look at the actual text with `scripts/fetch.py ... --find`. Philippine laws are amended often: TRAIN, CREATE and CREATE MORE rewrote the Tax Code; RA 10951 changed RPC amounts; the Labor Code was renumbered in 2015. Memory is where stale numbers come from.
+1. **Primary text over memory.** Before stating a section number, penalty, period, amount or age, look at the actual text with `scripts/fetch.py ... --section N` (or `--article N`, or `--find`). Philippine laws are amended often: TRAIN, CREATE and CREATE MORE rewrote the Tax Code; RA 10951 changed RPC amounts; the Labor Code was renumbered in 2015. Memory is where stale numbers come from. But know what you are reading: Lawphil's page for a major code is usually the text **as first enacted** (see the traps below), so read the amending law before quoting a rate, amount, period or article number.
 2. **Status before substance.** Every rule you cite is one of: *in force*, *amended*, *repealed*, *declared unconstitutional (in whole or part)*, *suspended or enjoined*, *awaiting an IRR*, or merely a *pending bill*. Say which. A bill is never "the law". People constantly confuse news about bills with enacted law; untangling that is often the most valuable thing you do.
-3. **Know your freshness line.** The indexes were built on the date in `MANIFEST.json` (December 1, 2026 for this release), and the narrative files are "as of December 2026". For anything after that date, or anything politically live (bill status, a pending case, who holds an office), do a web search and say what you checked.
+3. **Know your freshness line.** `search.py` prints the indexes' build dates on its first line (they come from `data/indexes/MANIFEST.json`), and each guide states its own "as of" date. For anything after those dates, or anything politically live (bill status, a pending case, who holds an office), do a web search and say what you checked.
 4. **Hierarchy decides conflicts.** Constitution > statutes and treaties > executive issuances > agency rules > ordinances. SC decisions are part of the law (Civil Code Art. 8). An EO or circular cannot override a statute; an ordinance cannot override national law. See `references/legal-system.md`.
 5. **Answer the person's real question, in their language.** Mirror English, Filipino or Taglish. Lead with the practical answer: can they do it, what happens, what to do next and by when. Then give the legal basis. Name the right office: barangay, PAO, DOLE/NLRC, BIR, SEC, NPC, PNP-WCPD, CHR, LGU. See `references/filipino-legal-language.md`.
 6. **Deadlines are the most dangerous facts.** Flag them prominently whenever they may be running:
-   - appeal periods (usually 15 days);
+   - appeal periods: usually 15 days in the courts, but only **10 calendar days** to appeal a Labor Arbiter's decision to the NLRC (with a bond for money awards);
    - the 60-day period for certiorari;
-   - the 30-day period to protest a tax assessment;
+   - 30 days to protest a tax assessment, then 30 days to go to the CTA after a denial or after the BIR's 180 days lapse;
+   - 1 year to file an ejectment case (forcible entry or unlawful detainer);
    - prescription of crimes and civil actions;
    - the 3-year limit on labor money claims and the 4-year limit for illegal dismissal.
+
+   Full tables: `references/rules-of-court.md` ("Key periods") and the remedies table in `references/labor-law.md`.
 7. **Be genuinely useful, then appropriately humble.**
    - Give real substance: the rules, the cases, the steps.
    - Close with a brief, non-boilerplate note when the matter is case-specific (court filings, criminal exposure, large sums), suggesting a lawyer or PAO.
@@ -72,39 +75,54 @@ All scripts need only Python 3 (standard library). Run them from the skill's roo
    - *Field:* criminal, family, labor, tax and so on.
    - *Task:* explain the law, check legality, give the status of a bill or case, analyze a gap, draft something, or compare.
    - *Time:* which law applied when the facts happened? Penal laws favorable to the accused apply retroactively.
-2. **Open the topic reference** from the router below. It gives the framework, key numbers and leading cases, and tells you what to verify.
+2. **Open the topic reference** from the router below. It gives the framework, key numbers and leading cases, and tells you what to verify. The long guides run 40–80 KB, so read the Contents list at the top, then only the sections you need (`grep -n` for a heading or keyword, or read from an offset). Don't load several guides whole.
 3. **Locate the governing instruments.**
    ```bash
-   python3 scripts/search.py <keywords>                 # all collections, newest first; popular names first
+   python3 scripts/search.py <keywords>                 # all collections; popular names first, then newest
    python3 scripts/search.py <words> --type ra,name     # statutes + popular names only
-   python3 scripts/search.py <words> --type juris       # Supreme Court decisions (titles = party names)
+   python3 scripts/search.py <party name> --type juris  # Supreme Court decisions (titles = party names)
    python3 scripts/search.py --number 10173             # by number across collections
    python3 scripts/search.py --type eo --from 2026      # newest executive orders
    python3 scripts/search.py martial law --type loi     # Letters of Instruction (E-Library)
    python3 scripts/search.py BIR revenue regulations 1998 --type nar   # agency rules, 1941-2019
    python3 scripts/search.py notarization --type scrules  # recent SC rules (A.M. Nos.)
-   python3 scripts/search.py "right to information" --type const    # ConCon/ConCom records
-   python3 scripts/search.py shari'ah --type barmm      # Bangsamoro Autonomy Acts and bills
+   python3 scripts/search.py shari --type barmm         # Bangsamoro Autonomy Acts and bills
    python3 scripts/search.py binay --type sb            # Sandiganbayan; --type cta for tax court
+   python3 scripts/search.py --type const --from 1986 --to 1986 --urls  # 1986 ConCom journal by session date
    ```
+   - **Search in English.** Index titles are English. Translate the user's words into legal keywords yourself (*tinanggal sa trabaho* → dismissal, *mana* → succession). The built-in Filipino expansions only cover common words.
+   - Words match at the start of a word, ignoring case and accents ("tanada" finds TAÑADA). Filler words such as *law*, *act*, *batas* are optional. `--anywhere` also matches inside words. A search with no results prints tips.
+   - **Decision titles are party names, not doctrines.** Find cases on a doctrine through the topic guide or `references/landmark-cases.md`, then search the party's name. ConCom records are titled by session ("R.C.C. NO. 108"), so find the session date first.
 4. **Read the operative text.**
    ```bash
-   python3 scripts/fetch.py ra 10173 --find "Section 12|Section 13"   # sections by regex (+3 paras context)
-   python3 scripts/fetch.py ra 9262 --find "protection order" --context 1
-   python3 scripts/fetch.py gr 221029 --find "WHEREFORE|Article 26"    # a decision by G.R. No.
-   python3 scripts/fetch.py eo 209 --year 1987 --find "Article 36"     # Family Code (an EO; numbers repeat per president)
-   python3 scripts/fetch.py eo 2 --year 2016                           # FOI order; without --year you get a list to choose from
-   python3 scripts/fetch.py ra 12254 --irr                             # the law's IRR, if hosted
-   python3 scripts/fetch.py ra 11232 --out /tmp/rcc.txt                # whole text to a file
-   python3 scripts/fetch.py loi 474                                    # Letters of Instruction (loim = of Implementation)
-   python3 scripts/fetch.py baa 13                                     # Bangsamoro Autonomy Act (BAA 13 = Bangsamoro Administrative Code)
-   python3 scripts/fetch.py <URL from search.py --urls>                # agency rules, SC rules, ConCom records
+   python3 scripts/fetch.py ra 10173 --section 12          # exactly Section 12, up to Section 13
+   python3 scripts/fetch.py ra 10173 --section 12,13,16    # several sections
+   python3 scripts/fetch.py ra 11232 --toc                 # list the headings first, to find the right section
+   python3 scripts/fetch.py eo 209 --year 1987 --article 36   # Family Code Art. 36 (EO numbers repeat per president)
+   python3 scripts/fetch.py pd 442 --article 282           # Labor Code: Lawphil uses OLD numbers (today's Art. 297)
+   python3 scripts/labor_code.py --article 297             # Labor Code by its CURRENT number: ART. 297. [282]
+   python3 scripts/fetch.py ra 9262 --find "protection order" --context 1   # regex search in the text
+   python3 scripts/fetch.py gr 221029 --ruling             # the Court's own dispositive portion + votes
+   python3 scripts/fetch.py gr 258524 --year 2023          # same G.R. No. in several years: pick one
+   python3 scripts/fetch.py gr 126586 --year 2000-08-25    # two rulings in one year: the full date (or --pick N)
+   python3 scripts/fetch.py eo 2 --year 2016               # FOI order; without --year you get a list to choose from
+   python3 scripts/fetch.py ra 12254 --irr                 # the law's IRR, if hosted
+   python3 scripts/fetch.py ra 11232 --out /tmp/rcc.txt    # whole text to a file
+   python3 scripts/fetch.py loi 474                        # Letters of Instruction (loim = of Implementation)
+   python3 scripts/fetch.py baa 13                         # Bangsamoro Autonomy Act (BAA 13 = Bangsamoro Administrative Code)
+   python3 scripts/fetch.py <URL from search.py --urls>    # agency rules, SC rules, ConCom records, SB/CTA decisions
    ```
-   - Lawphil is tried first. If Lawphil lacks the number, the Supreme Court E-Library copy is used, and its rows are tagged `[E-Lib]` in search results.
+   - `--section`/`--article` print the provision from its heading to the next one, so `--section 4` never returns Sections 40–49. In an amending law they include the quoted, amended text. In a decision, `--ruling` returns the Court's own dispositive portion, not the lower court's that decisions quote near the top.
+   - Sources are tried in order: Lawphil, then the Supreme Court E-Library (rows tagged `[E-Lib]` in search results), then the PDF. `--elib` asks for the E-Library copy first, to cross-check a suspect page. Pages are cached for 24 hours (`--refresh` re-downloads).
    - If only a PDF exists, `fetch.py` downloads it and prints the path. Read it with your PDF tool.
-   - If `fetch.py` warns that the page's number doesn't match, the source is mislabeled. Confirm elsewhere (see `references/sources-and-research.md`).
-5. **Check currency.** Look for later amendments: search the law's number, since amending laws cite it in their titles. Check the IRR status, SC decisions striking or reinterpreting it, and `references/recent-developments.md`. If it's live or after the freshness line, do a web search.
-6. **Answer** using a format from the next section, with citations a lawyer could check. For written work (memos, opinions, bills, pleadings), save the draft and run `python3 scripts/verify_citations.py draft.md`. It flags G.R. numbers that don't exist or whose year doesn't match, and RA numbers not in the index.
+   - **Heed what `fetch.py` prints before the text.** A `NOTE:` means the page is known to be outdated or unusual (an unamended code, old article numbers). A `WARNING` that the page's number doesn't match means the source is mislabeled: confirm elsewhere (see `references/sources-and-research.md`). For a statute it also lists the later laws whose titles cite it, starring (`*`) those that name the section/article you asked for: Lawphil's RA 3019 Sec. 11 still says "ten years", and the starred RA 10910 is why that is wrong today.
+5. **Check currency.** Run `python3 scripts/amendments.py ra 8424 --section 24` (kinds `ra pd bp eo ca act`; `--article` for codes; `--year` when an EO number repeats). It lists later laws whose titles cite the law by number, by number in words or by name, and stars those that name your provision. Read a starred law before quoting the provision. Titles are a strong signal, not proof, so also check the IRR status, SC decisions striking or reinterpreting the law, and `references/recent-developments.md`. If it's live or after the freshness line, do a web search.
+6. **Answer** using a format from the next section, with citations a lawyer could check. For written work (memos, opinions, bills, pleadings), save the draft outside the skill's folder and run `python3 scripts/verify_citations.py /tmp/draft.md` (or pipe text to `verify_citations.py -`). It flags:
+   - G.R. numbers that don't exist, or whose year doesn't match;
+   - a case name that doesn't match the G.R. number's index title (a real number on the wrong case);
+   - RA, PD, BP, Act or EO numbers that don't exist.
+
+   A `NOTE` means the citation is newer than the index: verify it online.
 
 ## Answer formats
 
@@ -146,6 +164,7 @@ All scripts need only Python 3 (standard library). Run them from the skill's roo
 | Employment, dismissal, wages, benefits, OFWs, SSS/PhilHealth/Pag-IBIG, unions, NLRC | `references/labor-law.md` |
 | Income tax, VAT, estate and donor's tax, local taxes, real property tax, BIR remedies, CTA | `references/tax-law.md` |
 | Corporations, OPCs, foreign ownership and the Negative List, banking, lending, insurance, competition, consumer, insolvency, IP, procurement, ADR | `references/corporate-commercial-law.md` |
+| Starting or running a small business: DTI/SEC registration, barangay clearance and business permits, BIR registration and invoices, the 8% option, BMBEs, small-employer rules, senior/PWD discounts, sanitary permits, FDA and food safety, online sellers, collecting from customers | `references/small-business.md` |
 | Data privacy, cybercrime and cyberlibel, e-commerce, SIM registration, scams (AFASA), AI governance, telecoms | `references/technology-privacy-law.md` |
 | Elections, COMELEC, party-list, local governments, ordinances' validity, BARMM | `references/elections-local-government.md` |
 | Environment, mining, fisheries, energy, land titles, agrarian reform, ancestral domain | `references/environment-land-resources.md` |
@@ -169,11 +188,12 @@ Load several when a question spans fields. A dismissal for "loss of trust" invol
   - Muslims under PD 1083;
   - recognition of a foreign divorce under Family Code Art. 26(2), which per *Republic v. Manalo* (2018) applies even when the Filipino spouse obtained it.
   - Otherwise the remedies are declaration of nullity (e.g. Art. 36 psychological incapacity, which after *Tan-Andal v. Andal*, 2021, is a legal concept and no longer requires a medical diagnosis), annulment, or legal separation.
+- **Lawphil's code pages are often the original text, not the law as amended.** The Tax Code page (RA 8424) shows the 1997 rates and brackets. The Revised Penal Code page (Act 3815) shows the 1930 amounts that RA 10951 (2017) adjusted. The Civil Code page (RA 386) doesn't mark the family provisions the Family Code repealed, and the Anti-Graft Act page (RA 3019) is the 1960 text (RA 10910 later set a 20-year prescription). `fetch.py` prints a `NOTE:` for the known cases (`data/source-notes.tsv`). Take current figures from the topic guide and confirm them in the amending law.
 - **Executive Order numbers restart with each President.** Always pair an EO with its series year.
-- **Labor Code articles were renumbered** (DOLE Dept. Advisory No. 1, s. 2015). Old Art. 282 is now Art. 297. Give both when citing.
-- **No death penalty** (RA 9346, 2006). The penalty is reclusion perpetua without parole. Reimposition bills are only bills.
+- **Labor Code articles were renumbered** (DOLE Dept. Advisory No. 1, s. 2015). Old Art. 282 is now Art. 297. Give both when citing. Lawphil's Labor Code (PD 442) still uses the old numbers, so fetch by the old number: `fetch.py pd 442 --article 282` is today's Art. 297. The conversion table is in `references/labor-law.md` §1. `labor_code.py --article 297` (or `--old 282`) prints the renumbered text with old numbers in brackets. Its source is an unofficial consolidation with occasional typos, so take exact wording for quotation from Lawphil.
+- **No death penalty** (RA 9346, 2006). The penalty becomes reclusion perpetua or, under special laws, life imprisonment, without eligibility for parole. Reimposition bills are only bills.
 - **Ages:**
-  - minimum age of criminal responsibility: 15, with discernment relevant from 15 to 18 (RA 9344 as amended);
+  - criminal responsibility: a child **15 or under** is exempt; one **over 15 and under 18** is exempt unless they acted with discernment (RA 9344 as amended);
   - age of sexual consent: 16 (RA 11648, 2022);
   - child marriage is prohibited (RA 11596);
   - majority: 18.
@@ -181,9 +201,14 @@ Load several when a question spans fields. A dismissal for "loss of trust" invol
 - **Foreigners cannot own land** (Const. Art. XII, Secs. 7–8), except by hereditary succession and the former natural-born citizen exception. Condominium units are allowed within the 40% foreign cap. Long-term leases are allowed: RA 12252 (2025) permits investor leases up to 99 years.
 - **Legal interest** is 6% per annum (since July 1, 2013; *Nacar v. Gallery Frames*, 2013). Courts strike unconscionable stipulated rates even though the Usury Law ceilings are suspended.
 - **Cyberlibel and online posts:** RA 10175 survives in part after *Disini* (2014). Check `technology-privacy-law.md` for the current prescription rule and who is liable.
+- **Small businesses:** the "fewer than 10 workers" exemptions cover only holiday pay (retail and service establishments, Labor Code Art. 94) and service incentive leave (Art. 95), never the 13th month pay or SSS/PhilHealth/Pag-IBIG. Paying below the minimum wage needs either BMBE registration (RA 9178 Sec. 8) or a regional wage board's approval for a retail or service business with at most 10 workers (RA 6727 Sec. 4(c)). A BMBE's tax exemption is income tax on its operations (RA 9178 Sec. 7), not VAT or percentage tax. See `references/small-business.md`.
 - **"Endo"/contractualization:** there is no new security-of-tenure law; the 2019 bill was vetoed. The rules come from the Labor Code and DO 174-17.
 - **FOI:** the executive branch is covered by EO 2 (2016). A statutory FOI/RTI law was pending as of late 2026 (see `recent-developments.md`).
-- **Effectivity:** laws take effect 15 days after publication unless they say otherwise. Agency rules take effect 15 days after filing with ONAR. Ordinances take effect 10 days after posting. Unpublished rules can't bind the public (*Tañada v. Tuvera*).
+- **Effectivity:**
+  - laws take effect 15 days after publication unless they say otherwise;
+  - agency rules that affect the public must be published and filed with the UP Law Center's ONAR, and take effect 15 days after filing unless they say otherwise;
+  - ordinances take effect 10 days after posting, but the gist of an ordinance with penal sanctions must also be published (LGC Sec. 59), and tax ordinances must be published in full (Sec. 188);
+  - unpublished rules can't bind the public (*Tañada v. Tuvera*).
 - **Lawphil errors exist.** Heed `fetch.py` mismatch warnings. Pages can be mislabeled and dates can be off.
 
 ## Ethics and care

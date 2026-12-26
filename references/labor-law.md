@@ -226,7 +226,7 @@ Related statutes:
 ### Occupational safety and health: RA 11058 (2018), IRR DO 198-18
 - Employer duties: safe workplace, OSH program, safety officers and health personnel scaled to risk and size, training, PPE at no cost, reporting of accidents.
 - Worker rights: right to know (§5) and **right to refuse unsafe work** under imminent danger without reprisal (§6).
-- Penalty: administrative fine of up to **₱100,000 per day** until the violation is corrected, plus a separate ₱100,000 for concealment (§28).
+- Penalty: administrative fine of up to **₱100,000 per day** until the violation is corrected, plus a separate fine of up to ₱100,000 for concealment (§28).
 - Book IV standards: Arts. 162–171 [156–165]. OSH Standards (1978, as amended).
 
 ### Social insurance (as of December 2026)
@@ -300,7 +300,7 @@ Related statutes:
 |---|---|
 | Grounds | Bargaining deadlock or ULP only. No strikes over grievances/CBA interpretation (go to VA) or wage distortion |
 | Notice | **30 days** for bargaining deadlock; **15 days** for ULP. Union-busting dispenses with the cooling-off period, not the vote |
-| Vote | Majority of the bargaining unit by secret ballot. Report to NCMB **at least 7 days** before the strike |
+| Vote | Majority of the total union membership in the bargaining unit, by secret ballot (Art. 278(f) [263(f)]). Report to NCMB **at least 7 days** before the strike |
 | Assumption / certification | The DOLE Secretary may assume jurisdiction or certify to the NLRC in industries indispensable to national interest (Art. 278(g) [263(g)]). This is an automatic return-to-work order; defiance can cost employment |
 | Illegal strike | Union officers who knowingly join may be declared to have lost employment. Ordinary members lose it only for illegal acts (Art. 279(a) [264(a)]) |
 
@@ -315,7 +315,7 @@ Related statutes:
 | **DOLE Regional Director** | Visitorial and enforcement power over labor standards through inspection, with no amount cap where an employer-employee relationship still exists (Art. 128 as amended by RA 7730). Small money claims of **₱5,000 or less per claimant**, no reinstatement (Art. 129). Kasambahay cases | Arts. 128–129; RA 10361 §37 |
 | **Voluntary Arbitrator / Panel** | CBA interpretation and implementation, personnel policies, and anything the parties submit | Arts. 274–276 [261–262-A] |
 | **DOLE Secretary** | Assumption of jurisdiction; appeals of RD orders under Art. 128 | Arts. 128, 278(g) |
-| **ECC** | Appeals from SSS/GSIS denials of EC claims | Arts. 187 [181] |
+| **ECC** | Appeals from SSS/GSIS denials of EC claims | Art. 186 [180] |
 | **CSC** | Government employees (incl. GOCCs with original charters) | Const. Art. IX-B |
 
 **Appeal routes and periods**
@@ -510,8 +510,8 @@ Status as of December 2026, based on reports available through October 2026. Re-
 ## 18. Verify with
 
 ```bash
-# Labor Code text: lawphil uses OLD article numbers, so search both
-python3 scripts/fetch.py pd 442 --find "Article 297|Art. 282"          # just causes (old 282)
+# Labor Code text: lawphil uses the OLD (pre-2015) article numbers, so search those
+python3 scripts/fetch.py pd 442 --find "^Article 282\." --context 6    # just causes (new Art. 297)
 python3 scripts/fetch.py pd 442 --find "Article 283|Article 284" --context 2
 python3 scripts/fetch.py pd 442 --find "Article 291|Article 223"       # prescription; appeal
 python3 scripts/fetch.py pd 851                                          # 13th month pay
@@ -520,7 +520,7 @@ python3 scripts/fetch.py ra 11210 --find "one hundred five|solo parent"  # mater
 python3 scripts/fetch.py ra 11199 --find "Section 14-B|Contribution Rate" # SSS unemployment; rate schedule
 python3 scripts/fetch.py ra 10361 --find "Section 30|Section 32|Section 37"
 python3 scripts/fetch.py ra 12021 --find "Section 57|Section 59" --context 4
-python3 scripts/fetch.py ra 8042 --find "Section 10" --context 3
+python3 scripts/fetch.py ra 10022 --find "SEC\. 10\. Money Claims|twelve percent|life imprisonment" --context 1   # RA 8042 §§7, 10 as amended (ra 8042 shows the 1995 text)
 python3 scripts/fetch.py ra 11058 --find "Section 28|Refuse Unsafe"
 # Cases (by G.R. No.; the URL form always works)
 python3 scripts/fetch.py gr 166208 --find "first written notice" --context 2

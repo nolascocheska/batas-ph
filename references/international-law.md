@@ -13,6 +13,15 @@ As of December 1, 2026. A URL follows each fact. `[unverified]` marks items to r
 > Verification note from research: icc-cpi.int, pca-cpa.org, dfa.gov.ph, asean.org and ldr.senate.gov.ph blocked automated reading. ICC, PCA and DFA facts below come from court-record mirrors, the PCA press release, UN Treaty Collection status pages, and reputable news. Open the official pages in a browser when precision matters.
 > Verification pass of Dec 1, 2026: markers confirmed from a page actually read were removed; those left carry a short reason.
 
+## Contents
+1. [How international law enters Philippine law](#1-how-international-law-enters-philippine-law): constitutional text, doctrines, leading SC cases, *Pangilinan v. Cayetano* (withdrawal), 2023–2026 rulings
+2. [International Criminal Court (ICC)](#2-international-criminal-court-icc): membership and withdrawal, the drug-war situation, *Prosecutor v. Duterte*, dela Rosa, rejoining and cooperation, RA 9851
+3. [South China Sea / West Philippine Sea](#3-south-china-sea--west-philippine-sea): the 2016 arbitral award, RA 12064 (Maritime Zones), RA 12065 (Archipelagic Sea Lanes), new legal actions, ITLOS/ICJ advisory proceedings
+4. [International Court of Justice](#4-international-court-of-justice)
+5. [Treaties and agreements](#5-treaties-and-agreements): UN and criminal law, human rights, IHL and arms control, law of the sea and environment, trade/investment/IP, defense pacts, ASEAN
+6. [Where to look things up](#6-where-to-look-things-up)
+7. [Open items and items to re-verify](#7-open-items-and-items-to-re-verify)
+
 ## 1. How international law enters Philippine law
 
 ### 1.1 Constitutional text (1987 Constitution)

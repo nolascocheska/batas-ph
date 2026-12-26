@@ -19,13 +19,16 @@ It covers:
 | Path | What it is |
 |---|---|
 | `SKILL.md` | The playbook the agent follows: research method, answer formats, Philippine-specific traps, and a router to the guides |
-| `references/` | 20+ expert guides: legal system, legislative process, recent developments (2025–2026), constitutional and administrative law, criminal, civil and family, labor, tax, corporate and commercial, technology and privacy, elections and local government, environment and land, human rights and social legislation, immigration and citizenship, Rules of Court, landmark cases, unconstitutional laws and legal gaps, international law, sources, citation, Filipino legal language, drafting templates |
-| `data/indexes/` | Searchable indexes (TSV) of about **138,000 distinct documents** (204,000+ rows) from two libraries. From the **Lawphil Project:** every Republic Act, Act, Commonwealth Act, Batas Pambansa, PD, EO, AO, MO, MC, proclamation and general order, ~67,000 Supreme Court decisions (1901–2026), SC circulars, COMELEC resolutions and treaties. From the **Supreme Court E-Library:** Lawphil's missing laws (missing RAs went from 304 to 11 and PDs from 383 to 5), **1,450 Letters of Instruction**, **19,000+ agency rules** from the National Administrative Register (BSP, BIR, BOC, POEA, LTO, SEC, DENR…, 1941–2019), recent SC rules to 2026, and the 1934–35 and 1986 constitutional convention records. From the **Bangsamoro Parliament:** all 94 Bangsamoro Autonomy Acts and 213 regional bills. From the courts' own sites: about 4,000 **Sandiganbayan** decisions (2001–2024) and **Court of Tax Appeals** decisions. Supplements recover the last missing RAs and PDs, so Republic Acts are 12,327 of 12,327. Plus a curated popular-names table. See `COVERAGE.md` |
+| `references/` | 23 expert guides (the long ones open with a Contents list): legal system, legislative process, recent developments (2025–2026), constitutional and administrative law, criminal, civil and family, labor, tax, corporate and commercial, small business, technology and privacy, elections and local government, environment and land, human rights and social legislation, immigration and citizenship, Rules of Court, landmark cases, unconstitutional laws and legal gaps, international law, sources, citation, Filipino legal language, drafting templates |
+| `data/indexes/` | Searchable indexes (TSV) of about **160,000 distinct documents** (227,000+ rows) from two libraries. From the **Lawphil Project:** every Republic Act, Act, Commonwealth Act, Batas Pambansa, PD, EO, AO, MO, MC, proclamation and general order, ~67,000 Supreme Court decisions (1901–2026), SC circulars, COMELEC resolutions and treaties. From the **Supreme Court E-Library:** Lawphil's missing laws (missing RAs went from 304 to 11 and PDs from 383 to 5), **1,450 Letters of Instruction**, **19,000+ agency rules** from the National Administrative Register (BSP, BIR, BOC, POEA, LTO, SEC, DENR…, 1941–2019), recent SC rules to 2026, and the 1934–35 and 1986 constitutional convention records. From the **Bangsamoro Parliament:** all 94 Bangsamoro Autonomy Acts and 213 regional bills. From the courts' own sites: about 4,000 **Sandiganbayan** decisions (2001–2024) and **Court of Tax Appeals** decisions. Supplements recover the last missing RAs and PDs, so Republic Acts are 12,327 of 12,327. Plus a curated popular-names table. See `COVERAGE.md` |
 | `data/constitutions/` | Full texts of 13 charters: 1987 (English and official Filipino), 1986 Freedom Constitution, 1973 (original and as amended), 1943, 1935 (with the 1940/1947 amendments), 1899 Malolos, 1897 Biak-na-Bato, 1898 Declaration of Independence, 1902 Philippine Organic Act, 1916 Jones Law, 1934 Tydings–McDuffie Act |
-| `scripts/search.py` | Search the indexes (understands Filipino keywords and popular names) |
-| `scripts/fetch.py` | Fetch the full official text of any law, issuance or decision, or just one section |
-| `scripts/verify_citations.py` | Check G.R. numbers and RA numbers in a draft against the indexes |
-| `scripts/build_index.py`, `scripts/crawl_lawphil_static.py`, `scripts/build_elibrary_index.py` | Rebuild the indexes from Lawphil and the SC E-Library |
+| `data/source-notes.tsv` | Known problems with specific source pages (e.g. Lawphil's Tax Code is the 1997 text; its Labor Code uses the pre-2015 article numbers). `fetch.py` prints them as `NOTE:` lines |
+| `scripts/search.py` | Search the indexes. Words match at the start of a word, case and accents don't matter ("tanada" finds TAÑADA), and common Filipino words and popular names are understood |
+| `scripts/fetch.py` | Fetch the full official text of any law, issuance or decision, or just what you need: one section or article (`--section`, `--article`), the headings (`--toc`), or a decision's own dispositive portion and votes (`--ruling`) |
+| `scripts/verify_citations.py` | Check a draft's citations against the indexes: G.R. numbers, their dates and case names; RA, PD, BP, Act and EO numbers; and law names written next to a number (with `scripts/check_law_names.py`) |
+| `scripts/amendments.py` | List the later laws whose titles cite a statute (by number, by number in words, or by name), starring those that name a given section or article. Lawphil shows codes as first enacted, so this is the quick check before quoting a provision. `fetch.py` prints the same list above a statute's text |
+| `scripts/labor_code.py` | The Labor Code with its current (2015) article numbers and the old ones in brackets, by new number (`--article 297`), old number (`--old 282`) or keyword. Lawphil's copy keeps the old numbers |
+| `scripts/build_index.py`, `scripts/crawl_lawphil_static.py`, `scripts/build_elibrary_index.py`, `scripts/build_bangsamoro_index.py`, `scripts/build_courts_index.py` | Rebuild the indexes from Lawphil, the SC E-Library, the Bangsamoro Parliament, the Sandiganbayan and the CTA |
 | `scripts/coverage_report.py` | Regenerate `COVERAGE.md` (exact missing numbers, sources, known gaps) |
 | `scripts/export_obsidian.py` | Export the guides and constitutions as linked Obsidian notes |
 
@@ -66,21 +69,28 @@ python3 scripts/export_obsidian.py --out "/path/to/your/vault"
 ## Try it
 
 ```bash
-python3 scripts/search.py data privacy act
-python3 scripts/search.py diborsyo
-python3 scripts/fetch.py ra 10173 --find "Section 12"
-python3 scripts/fetch.py gr 221029 --find "WHEREFORE"
-python3 scripts/search.py --type ra --from 2026
+python3 scripts/search.py data privacy law          # popular names come first
+python3 scripts/search.py diborsyo                  # Filipino words work too
+python3 scripts/search.py tanada tuvera --type juris  # accents optional
+python3 scripts/fetch.py ra 10173 --section 12      # exactly Section 12
+python3 scripts/fetch.py gr 221029 --ruling         # the Court's dispositive portion + votes
+python3 scripts/amendments.py ra 8424 --section 24  # which later laws rewrote Tax Code Sec. 24
+python3 scripts/labor_code.py --article 297         # Labor Code by its current number
+python3 scripts/search.py --type ra --from 2026     # this year's Republic Acts
+printf 'Republic v. Manalo, G.R. No. 221029, Apr. 24, 2018' | python3 scripts/verify_citations.py -
 ```
+Run the scripts from the repository folder, or call them by full path from anywhere.
 
 ## Keep it current
 
-Laws change constantly. The indexes in this release were built on **December 1, 2026** (see `data/indexes/MANIFEST.json`). To refresh:
+Laws change constantly. Each index's build date is in `data/indexes/MANIFEST.json`, and `search.py` prints the range on its first line. To refresh:
 ```bash
-python3 scripts/build_index.py            # all API-backed collections, about 30–60 minutes
-python3 scripts/crawl_lawphil_static.py   # SC issuances, COMELEC resolutions, treaties, etc.
-python3 scripts/build_elibrary_index.py   # SC E-Library collections, about 1.5 hours
-python3 scripts/coverage_report.py        # refresh COVERAGE.md
+python3 scripts/build_index.py              # Lawphil's numbered collections and decisions, about 10–15 minutes
+python3 scripts/crawl_lawphil_static.py     # SC issuances, COMELEC resolutions, treaties, etc.
+python3 scripts/build_elibrary_index.py     # SC E-Library collections, about an hour
+python3 scripts/build_bangsamoro_index.py   # Bangsamoro Autonomy Acts and Parliament bills
+python3 scripts/build_courts_index.py       # Sandiganbayan and Court of Tax Appeals decisions
+python3 scripts/coverage_report.py          # rewrite COVERAGE.md (edit scripts/coverage_static.md for its prose)
 ```
 Update `references/recent-developments.md` when big things happen (new laws, major rulings, bills passed).
 

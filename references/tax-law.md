@@ -9,6 +9,8 @@ Scope: national internal revenue taxes under the NIRC of 1997 (RA 8424) as amend
 
 Section numbers are NIRC sections unless stated. Items that change over time are marked "as of December 2026".
 
+> **Text warning.** Lawphil's page for RA 8424 is the NIRC **as enacted in 1997**: `fetch.py ra 8424 --section 24` still shows the old schedule that starts "Not over P10,000" (5%–32%). Take current rates from this guide, then confirm them in the amending law's own section: TRAIN (RA 10963, 2017), CREATE (RA 11534, 2021), EOPT (RA 11976, 2024), RA 12023 (VAT on digital services, 2024), CREATE MORE (RA 12066, 2024) and CMEPA (RA 12214, 2025).
+
 ## Contents
 1. [Sources and amendment map](#1-sources-and-amendment-map)
 2. [Individual income tax](#2-individual-income-tax)
@@ -122,7 +124,7 @@ Section numbers are NIRC sections unless stated. Items that change over time are
 
 ## 4. Passive income and capital gains
 
-**Individuals, citizens and resident aliens** (Sec. 24(B)–(D) as amended by CMEPA; applies to instruments issued or transacted from July 1, 2025):
+**Individuals, citizens and resident aliens** (Sec. 24(B) as amended by CMEPA, which moved the old 24(C) and 24(D) into it; applies to instruments issued or transacted from July 1, 2025):
 
 | Income | Rate (final) |
 |---|---|
@@ -132,11 +134,11 @@ Section numbers are NIRC sections unless stated. Items that change over time are
 | Royalties | 20% (books, literary and musical works 10%) |
 | Unlisted shares: net capital gains | **15%** (domestic or foreign corporation shares; Sec. 24(B)(3) as amended by CMEPA, formerly 24(C)). Return within 30 days of each sale plus a final consolidated return by April 15 (Sec. 51) |
 | Listed shares (local or foreign exchange) | **Stock transaction tax 0.1%** of gross selling price (Sec. 127, CMEPA). DST-exempt (Sec. 199(e)) |
-| Real property held as capital asset | **6%** of the higher of gross selling price or FMV (zonal value or assessor's SMV) (Sec. 24(D)(1)) |
+| Real property held as capital asset | **6%** of the higher of gross selling price or FMV (zonal value or assessor's SMV) (Sec. 24(B)(4) as amended by CMEPA, formerly 24(D)(1)) |
 
-- **Principal residence exemption** (Sec. 24(D)(2)): CGT is exempt if the full proceeds buy or build a new principal residence within **18 months**. Available once every 10 years, with CGT in escrow meanwhile.
+- **Principal residence exemption** (Sec. 24(B)(4), formerly 24(D)(2)): CGT is exempt if the full proceeds buy or build a new principal residence within **18 months**. Available once every 10 years, with CGT in escrow meanwhile.
 - **Wash sales** (Sec. 38) and capital loss limits (Sec. 39) apply to non-final-taxed transactions.
-- **Corporations** (Sec. 27(D) / 28(A)(7)): interest **20%**. Intercorporate dividends from domestic corporations exempt. Unlisted shares 15%. Lands and buildings not used in business 6%. Royalties 20%.
+- **Corporations** (Sec. 27(D) / 28(A)(1)): interest **20%**. Intercorporate dividends from domestic corporations exempt. Unlisted shares 15%. Lands and buildings not used in business 6%. Royalties 20%.
 - **Foreign-sourced dividends** of domestic corporations are exempt if (CREATE):
   - reinvested in Philippine operations within the next taxable year; and
   - the corporation holds at least 20% of the foreign corporation for at least 2 years.
@@ -167,7 +169,7 @@ Section numbers are NIRC sections unless stated. Items that change over time are
 - **Framework** (Title XIII, Secs. 291–311, as amended by RA 12066):
   - The **Fiscal Incentives Review Board (FIRB)** sets policy and approves large projects.
   - **Investment Promotion Agencies** (BOI, PEZA, BCDA, freeport authorities, etc.) register projects listed in the **Strategic Investment Priority Plan (SIPP)**.
-  - IPAs approve projects with investment capital up to **₱15 billion**; the FIRB approves above that (Sec. 293 as amended).
+  - IPAs approve projects with investment capital up to **₱15 billion**; the FIRB approves above that (Sec. 297(B) as amended).
 
 | Incentive | Content | Section |
 |---|---|---|
